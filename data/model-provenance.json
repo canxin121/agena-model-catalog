@@ -22536,28 +22536,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "GPT-5",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -22566,28 +22548,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2024-09-30",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-07",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -22596,28 +22560,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": false,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Databricks",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -22626,16 +22572,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-07",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23645,28 +23582,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Small GPT-5 for responsive agents, coding help, and everyday automation",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-mini",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "GPT-5 Mini",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-mini",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23678,16 +23597,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-07",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-mini",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23696,28 +23606,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": false,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-mini",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Databricks",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-mini",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23726,16 +23618,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-07",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-mini",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23746,28 +23629,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "GPT-5 Nano",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23779,16 +23644,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-07",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23797,28 +23653,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": false,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Databricks",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -23827,16 +23665,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-07",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "databricks",
-          "source_id": "databricks-gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -29995,9 +29824,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.026",
-          "output_usd_per_million_tokens": "0.26",
-          "cache_read_usd_per_million_tokens": "0.0013"
+          "input_usd_per_million_tokens": "0.08",
+          "output_usd_per_million_tokens": "0.1",
+          "cache_read_usd_per_million_tokens": "0.006"
         },
         "source": {
           "upstream": "models.dev",
@@ -35576,7 +35405,7 @@
       "last_updated": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2026-06-23",
+        "value": "2026-11-05",
         "source": {
           "upstream": "models.dev",
           "provider": "volcengine",
@@ -56773,28 +56602,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Open flagship GLM for long-horizon coding agents and million-token context work",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "zai-coding-plan",
-          "source_id": "glm-5.2-highspeed",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "GLM-5.2 Highspeed",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "zai-coding-plan",
-          "source_id": "glm-5.2-highspeed",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -56821,16 +56632,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "zai-coding-plan",
-          "source_id": "glm-5.2-highspeed",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -63283,286 +63085,100 @@
     },
     "gpt-5": {
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 400000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "GPT-5",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "temperature": {
-            "value": "unsupported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2024-09-30",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "lifecycle": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "deprecated",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 272000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 128000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "OpenAI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": {
-          "input_usd_per_million_tokens": "1.25",
-          "output_usd_per_million_tokens": "10",
-          "cache_read_usd_per_million_tokens": "0.125"
-        },
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5",
-          "priority": 70,
-          "policy_rank": 0
-        }
-      },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "openai"
-        ],
-        "observations": [
-          {
-            "provider": "openai",
-            "source_id": "gpt-5"
-          }
-        ]
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "speed_modes": {
-        "kind": "derived_from_models.dev_experimental_modes",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
-      },
-      "verbosity_by_provider": {
-        "kind": "provider_scoped_verbosity_resolution",
-        "scope": "publisher_api_model",
-        "providers": {
-          "openai": {
-            "kind": "curated_provider_api_profile",
-            "value": {
-              "supported": true,
-              "levels": [
-                "low",
-                "medium",
-                "high"
-              ],
-              "provider_default": "medium"
-            },
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "gpt-5-chat": {
@@ -63886,273 +63502,100 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 400000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-mini",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "GPT-5 Mini",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "temperature": {
-            "value": "unsupported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2024-05-31",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-mini",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-mini",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "lifecycle": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "deprecated",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 272000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 128000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-mini",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "OpenAI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-mini",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
         "kind": "existing_catalog_or_pipeline_value"
       },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "openai"
-        ],
-        "observations": [
-          {
-            "provider": "openai",
-            "source_id": "gpt-5-mini"
-          }
-        ]
-      },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-mini",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "speed_modes": {
-        "kind": "derived_from_models.dev_experimental_modes",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
-      },
-      "verbosity_by_provider": {
-        "kind": "provider_scoped_verbosity_resolution",
-        "scope": "publisher_api_model",
-        "providers": {
-          "openai": {
-            "kind": "curated_provider_api_profile",
-            "value": {
-              "supported": true,
-              "levels": [
-                "low",
-                "medium",
-                "high"
-              ],
-              "provider_default": "medium"
-            },
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-mini",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "gpt-5-nano": {
@@ -64163,539 +63606,204 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 400000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-nano",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "abacus",
           "source_id": "gpt-5-nano",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "GPT-5 Nano",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "abacus",
           "source_id": "gpt-5-nano",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "temperature": {
-            "value": "unsupported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2024-05-31",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "abacus",
           "source_id": "gpt-5-nano",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "abacus",
           "source_id": "gpt-5-nano",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "lifecycle": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "deprecated",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-nano",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 272000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-nano",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 128000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-nano",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "abacus",
           "source_id": "gpt-5-nano",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "OpenAI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-nano",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-nano",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
         "kind": "existing_catalog_or_pipeline_value"
       },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "openai"
-        ],
-        "observations": [
-          {
-            "provider": "openai",
-            "source_id": "gpt-5-nano"
-          }
-        ]
-      },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "abacus",
           "source_id": "gpt-5-nano",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "speed_modes": {
-        "kind": "derived_from_models.dev_experimental_modes",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
-      },
-      "verbosity_by_provider": {
-        "kind": "provider_scoped_verbosity_resolution",
-        "scope": "publisher_api_model",
-        "providers": {
-          "openai": {
-            "kind": "curated_provider_api_profile",
-            "value": {
-              "supported": true,
-              "levels": [
-                "low",
-                "medium",
-                "high"
-              ],
-              "provider_default": "medium"
-            },
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-nano",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "gpt-5-pro": {
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 400000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Higher-accuracy GPT-5 tier for tough analysis, coding reviews, and planning",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "GPT-5 Pro",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "temperature": {
-            "value": "unsupported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2024-09-30",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-10-06",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "lifecycle": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "deprecated",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 272000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 272000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "OpenAI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "gpt-5-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
         "kind": "existing_catalog_or_pipeline_value"
       },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "openai"
-        ],
-        "observations": [
-          {
-            "provider": "openai",
-            "source_id": "gpt-5-pro"
-          }
-        ]
-      },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-10-06",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "gpt-5-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
-      },
-      "verbosity_by_provider": {
-        "kind": "provider_scoped_verbosity_resolution",
-        "scope": "publisher_api_model",
-        "providers": {
-          "openai": {
-            "kind": "curated_provider_api_profile",
-            "value": {
-              "supported": true,
-              "levels": [
-                "low",
-                "medium",
-                "high"
-              ],
-              "provider_default": "medium"
-            },
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "gpt-5-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "gpt-5-thinking": {
@@ -71177,6 +70285,299 @@
         }
       }
     },
+    "gpt-6-luna-healthcare": {
+      "context_window_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 1050000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "description": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "display_name": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "GPT-6 Luna Healthcare",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "features": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "temperature": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "tool_calling": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      },
+      "input": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "document": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "image": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "text": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      },
+      "knowledge_cutoff": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-05-18",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "last_updated": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-11",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "max_input_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 922000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "max_output_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 128000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "open_weights": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": false,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "origin": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "OpenAI",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "output_modalities": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "text"
+        ],
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "pricing": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "0.1",
+          "output_usd_per_million_tokens": "0.5",
+          "cache_read_usd_per_million_tokens": "0.01",
+          "cache_write_usd_per_million_tokens": "0.125",
+          "tiers": [
+            {
+              "tier_type": "context",
+              "size_tokens": 272000,
+              "input_usd_per_million_tokens": "0.2",
+              "output_usd_per_million_tokens": "0.75",
+              "cache_read_usd_per_million_tokens": "0.02",
+              "cache_write_usd_per_million_tokens": "0.25"
+            }
+          ]
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "provider_sources": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "openai"
+        ],
+        "observations": [
+          {
+            "provider": "openai",
+            "source_id": "gpt-6-luna-healthcare"
+          }
+        ]
+      },
+      "release_date": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-11",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6-luna-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "speed_modes": {
+        "kind": "derived_from_models.dev_experimental_modes",
+        "upstream": "models.dev",
+        "priority": 70
+      },
+      "thinking_modes": {
+        "kind": "derived_from_models.dev_reasoning_options",
+        "upstream": "models.dev",
+        "priority": 70
+      },
+      "verbosity_by_provider": {
+        "kind": "provider_scoped_verbosity_resolution",
+        "scope": "publisher_api_model",
+        "providers": {
+          "openai": {
+            "kind": "curated_provider_api_profile",
+            "value": {
+              "supported": true,
+              "levels": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "provider_default": "medium"
+            },
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6-luna-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      }
+    },
     "gpt-6-sol": {
       "context_window_tokens": {
         "kind": "upstream_field_observation",
@@ -72340,6 +71741,299 @@
               "upstream": "models.dev",
               "provider": "openai",
               "source_id": "gpt-6.1-terra",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      }
+    },
+    "gpt-6.1-terra-healthcare": {
+      "context_window_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 1050000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "description": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "display_name": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "GPT-6.1 Terra Healthcare",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "features": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "temperature": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "tool_calling": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      },
+      "input": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "document": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "image": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "text": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      },
+      "knowledge_cutoff": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-06-01",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "last_updated": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-11",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "max_input_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 922000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "max_output_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 128000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "open_weights": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": false,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "origin": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "OpenAI",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "output_modalities": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "text"
+        ],
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "pricing": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "1",
+          "output_usd_per_million_tokens": "5",
+          "cache_read_usd_per_million_tokens": "0.05",
+          "cache_write_usd_per_million_tokens": "1.25",
+          "tiers": [
+            {
+              "tier_type": "context",
+              "size_tokens": 272000,
+              "input_usd_per_million_tokens": "2",
+              "output_usd_per_million_tokens": "7.5",
+              "cache_read_usd_per_million_tokens": "0.1",
+              "cache_write_usd_per_million_tokens": "2.5"
+            }
+          ]
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "provider_sources": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "openai"
+        ],
+        "observations": [
+          {
+            "provider": "openai",
+            "source_id": "gpt-6.1-terra-healthcare"
+          }
+        ]
+      },
+      "release_date": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-11",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.1-terra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "speed_modes": {
+        "kind": "derived_from_models.dev_experimental_modes",
+        "upstream": "models.dev",
+        "priority": 70
+      },
+      "thinking_modes": {
+        "kind": "derived_from_models.dev_reasoning_options",
+        "upstream": "models.dev",
+        "priority": 70
+      },
+      "verbosity_by_provider": {
+        "kind": "provider_scoped_verbosity_resolution",
+        "scope": "publisher_api_model",
+        "providers": {
+          "openai": {
+            "kind": "curated_provider_api_profile",
+            "value": {
+              "supported": true,
+              "levels": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "provider_default": "medium"
+            },
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.1-terra-healthcare",
               "priority": 70,
               "policy_rank": 0
             }
@@ -73815,6 +73509,309 @@
               "upstream": "models.dev",
               "provider": "openai",
               "source_id": "gpt-6.3-astra",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      }
+    },
+    "gpt-6.3-astra-healthcare": {
+      "context_window_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 1050000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "description": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "display_name": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "GPT-6.3 Astra Healthcare",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "features": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "temperature": {
+            "value": "unsupported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "tool_calling": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      },
+      "input": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "audio": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "document": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "image": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          },
+          "text": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
+              "priority": 70,
+              "policy_rank": 0
+            }
+          }
+        }
+      },
+      "knowledge_cutoff": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-05-18",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "last_updated": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-11",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "max_input_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 922000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "max_output_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 128000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "open_weights": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": false,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "origin": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "OpenAI",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "output_modalities": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "text"
+        ],
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "pricing": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "8",
+          "output_usd_per_million_tokens": "40",
+          "cache_read_usd_per_million_tokens": "0.4",
+          "cache_write_usd_per_million_tokens": "10",
+          "tiers": [
+            {
+              "tier_type": "context",
+              "size_tokens": 272000,
+              "input_usd_per_million_tokens": "16",
+              "output_usd_per_million_tokens": "60",
+              "cache_read_usd_per_million_tokens": "0.8",
+              "cache_write_usd_per_million_tokens": "20"
+            }
+          ]
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "provider_sources": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "openai"
+        ],
+        "observations": [
+          {
+            "provider": "openai",
+            "source_id": "gpt-6.3-astra-healthcare"
+          }
+        ]
+      },
+      "release_date": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-11",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "openai",
+          "source_id": "gpt-6.3-astra-healthcare",
+          "priority": 70,
+          "policy_rank": 0
+        }
+      },
+      "speed_modes": {
+        "kind": "derived_from_models.dev_experimental_modes",
+        "upstream": "models.dev",
+        "priority": 70
+      },
+      "thinking_modes": {
+        "kind": "derived_from_models.dev_reasoning_options",
+        "upstream": "models.dev",
+        "priority": 70
+      },
+      "verbosity_by_provider": {
+        "kind": "provider_scoped_verbosity_resolution",
+        "scope": "publisher_api_model",
+        "providers": {
+          "openai": {
+            "kind": "curated_provider_api_profile",
+            "value": {
+              "supported": true,
+              "levels": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "provider_default": "medium"
+            },
+            "source": {
+              "upstream": "models.dev",
+              "provider": "openai",
+              "source_id": "gpt-6.3-astra-healthcare",
               "priority": 70,
               "policy_rank": 0
             }
@@ -99278,7 +99275,7 @@
       "description": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "Mistral reasoning model for transparent analysis, math, and complex decisions",
+        "value": "Balanced Mistral model for enterprise assistants, multilingual work, and tools",
         "source": {
           "upstream": "models.dev",
           "provider": "mistral",
@@ -99382,21 +99379,12 @@
         }
       },
       "knowledge_cutoff": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "2025-06",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "mistral",
-          "source_id": "magistral-medium-latest",
-          "priority": 70,
-          "policy_rank": 7
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2025-03-20",
+        "value": "2026-04-28",
         "source": {
           "upstream": "models.dev",
           "provider": "mistral",
@@ -99505,7 +99493,7 @@
       "release_date": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2025-03-17",
+        "value": "2026-04-28",
         "source": {
           "upstream": "models.dev",
           "provider": "mistral",
@@ -121784,262 +121772,109 @@
     },
     "o3": {
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 200000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "o3",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "o3",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "o3",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "temperature": {
-            "value": "unsupported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "document": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2024-06",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "o3",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-04-16",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "o3",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "lifecycle": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "deprecated",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 100000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "o3",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "OpenAI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": {
-          "input_usd_per_million_tokens": "2",
-          "output_usd_per_million_tokens": "8",
-          "cache_read_usd_per_million_tokens": "0.5"
-        },
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3",
-          "priority": 70,
-          "policy_rank": 0
-        }
-      },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "openai"
-        ],
-        "observations": [
-          {
-            "provider": "openai",
-            "source_id": "o3"
-          }
-        ]
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-04-16",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "302ai",
           "source_id": "o3",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "speed_modes": {
-        "kind": "derived_from_models.dev_experimental_modes",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "o3-deep-research": {
@@ -122265,246 +122100,97 @@
     },
     "o3-pro": {
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 200000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "High-effort o3 tier for difficult technical reasoning and careful answers",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "helicone",
           "source_id": "o3-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "o3-pro",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "temperature": {
-            "value": "unsupported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "openai",
-              "source_id": "o3-pro",
-              "priority": 70,
-              "policy_rank": 0
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2024-06",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "helicone",
           "source_id": "o3-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-06-10",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "helicone",
           "source_id": "o3-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "lifecycle": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "deprecated",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 100000,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "helicone",
           "source_id": "o3-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "OpenAI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": {
-          "input_usd_per_million_tokens": "20",
-          "output_usd_per_million_tokens": "80"
-        },
-        "source": {
-          "upstream": "models.dev",
-          "provider": "openai",
-          "source_id": "o3-pro",
-          "priority": 70,
-          "policy_rank": 0
-        }
-      },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "openai"
-        ],
-        "observations": [
-          {
-            "provider": "openai",
-            "source_id": "o3-pro"
-          }
-        ]
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2025-06-10",
         "source": {
           "upstream": "models.dev",
-          "provider": "openai",
+          "provider": "helicone",
           "source_id": "o3-pro",
-          "priority": 70,
+          "priority": 20,
           "policy_rank": 0
         }
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "o3-pro-2025-06-10": {

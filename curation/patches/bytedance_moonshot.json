@@ -232,11 +232,6 @@
      "display_name": "Off",
      "strategy": "disabled"
     },
-    "minimal": {
-     "display_name": "Think Minimal",
-     "strategy": "effort",
-     "effort": "minimal"
-    },
     "low": {
      "display_name": "Think Low",
      "strategy": "effort",
@@ -260,11 +255,6 @@
     "off": {
      "display_name": "Off",
      "strategy": "disabled"
-    },
-    "minimal": {
-     "display_name": "Think Minimal",
-     "strategy": "effort",
-     "effort": "minimal"
     },
     "low": {
      "display_name": "Think Low",

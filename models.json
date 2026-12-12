@@ -3574,9 +3574,6 @@
           "tool_calling"
         ]
       },
-      "provider_sources": [
-        "openai"
-      ],
       "lifecycle": "deprecated",
       "pricing": {
         "input_usd_per_million_tokens": "5",
@@ -5843,7 +5840,7 @@
       "description": "Flagship Claude model for deep reasoning, coding, and long-horizon agents",
       "knowledge_cutoff": "2025-05",
       "release_date": "2025-11-24",
-      "last_updated": "2025-11-01",
+      "last_updated": "2025-11-24",
       "open_weights": false,
       "output_modalities": [
         "text"
@@ -8285,9 +8282,6 @@
         ]
       },
       "max_input_tokens": 200000,
-      "provider_sources": [
-        "anthropic"
-      ],
       "lifecycle": "deprecated"
     },
     "claude-sonnet-4-5-20250929": {
@@ -8342,9 +8336,6 @@
           "tool_calling"
         ]
       },
-      "provider_sources": [
-        "anthropic"
-      ],
       "lifecycle": "deprecated"
     },
     "claude-sonnet-4-5-20250929-thinking": {
@@ -10094,7 +10085,8 @@
       },
       "provider_sources": [
         "mistral"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "codestral-embed": {
       "context_window_tokens": 8192,
@@ -10156,7 +10148,8 @@
       "max_input_tokens": 256000,
       "provider_sources": [
         "mistral"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "codex-auto-review": {
       "context_window_tokens": 1000000,
@@ -10788,8 +10781,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "2.5",
-        "output_usd_per_million_tokens": "10",
+        "input_usd_per_million_tokens": "0",
+        "output_usd_per_million_tokens": "0",
         "cache_read_usd_per_million_tokens": "1.25"
       },
       "display_name": "Command A Plus",
@@ -13953,10 +13946,7 @@
           "strategy": "effort",
           "effort": "high"
         }
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "deepseek-r1-0528": {
       "context_window_tokens": 163840,
@@ -13973,9 +13963,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "3",
-        "output_usd_per_million_tokens": "5",
-        "cache_read_usd_per_million_tokens": "0.163",
+        "input_usd_per_million_tokens": "0.5",
+        "output_usd_per_million_tokens": "2.15",
+        "cache_read_usd_per_million_tokens": "0.35",
         "cache_write_usd_per_million_tokens": "4"
       },
       "display_name": "DeepSeek-R1-0528",
@@ -13984,7 +13974,9 @@
         "supported": [
           "reasoning",
           "structured_output",
-          "temperature",
+          "temperature"
+        ],
+        "unsupported": [
           "tool_calling"
         ]
       },
@@ -14340,7 +14332,7 @@
     },
     "deepseek-v3": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 64000,
+      "context_window_tokens": 163840,
       "max_output_tokens": 8192,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
@@ -14351,8 +14343,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.4",
-        "output_usd_per_million_tokens": "1.3",
+        "input_usd_per_million_tokens": "0.32",
+        "output_usd_per_million_tokens": "0.89",
         "cache_read_usd_per_million_tokens": "0.07",
         "cache_write_usd_per_million_tokens": "0.27"
       },
@@ -14373,7 +14365,7 @@
           "text"
         ]
       },
-      "max_input_tokens": 64000,
+      "max_input_tokens": 163840,
       "provider_sources": [
         "huggingface"
       ]
@@ -14406,10 +14398,10 @@
       "max_input_tokens": 64000
     },
     "deepseek-v3.0324": {
-      "context_window_tokens": 163840,
-      "max_input_tokens": 163840,
-      "max_output_tokens": 163840,
-      "description": "DeepSeek chat model for instruction following, coding, and analysis",
+      "context_window_tokens": 131072,
+      "max_input_tokens": 131072,
+      "max_output_tokens": 131072,
+      "description": "March 2025 checkpoint of DeepSeek-V3 with improved reasoning and coding",
       "knowledge_cutoff": "2024-07",
       "release_date": "2025-03-24",
       "last_updated": "2025-03-24",
@@ -14418,20 +14410,20 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.27",
-        "output_usd_per_million_tokens": "1.12",
-        "cache_read_usd_per_million_tokens": "0.135"
+        "input_usd_per_million_tokens": "1",
+        "output_usd_per_million_tokens": "2.625",
+        "cache_read_usd_per_million_tokens": "0.02"
       },
       "display_name": "DeepSeek V3 0324",
       "origin": "DeepSeek",
       "features": {
         "supported": [
           "structured_output",
-          "temperature",
-          "tool_calling"
+          "temperature"
         ],
         "unsupported": [
-          "reasoning"
+          "reasoning",
+          "tool_calling"
         ]
       },
       "input": {
@@ -14445,8 +14437,8 @@
     },
     "deepseek-v3.1": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 131072,
-      "max_input_tokens": 131072,
+      "context_window_tokens": 163840,
+      "max_input_tokens": 163840,
       "max_output_tokens": 8192,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2025-08",
@@ -14459,8 +14451,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.27",
-        "output_usd_per_million_tokens": "1",
+        "input_usd_per_million_tokens": "0.25",
+        "output_usd_per_million_tokens": "0.95",
         "cache_read_usd_per_million_tokens": "0.13",
         "cache_write_usd_per_million_tokens": "0.56"
       },
@@ -14590,8 +14582,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.28",
-        "output_usd_per_million_tokens": "0.4",
+        "input_usd_per_million_tokens": "0.26",
+        "output_usd_per_million_tokens": "0.38",
         "cache_read_usd_per_million_tokens": "0.13",
         "cache_write_usd_per_million_tokens": "0.375"
       },
@@ -14977,9 +14969,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.14",
-        "output_usd_per_million_tokens": "0.28",
-        "cache_read_usd_per_million_tokens": "0.04",
+        "input_usd_per_million_tokens": "0.06",
+        "output_usd_per_million_tokens": "0.18",
+        "cache_read_usd_per_million_tokens": "0.015",
         "cache_write_usd_per_million_tokens": "0"
       },
       "display_name": "DeepSeek V4 Flash 0731",
@@ -15449,8 +15441,8 @@
       ]
     },
     "deepseek-v4-pro-0813": {
-      "context_window_tokens": 1000000,
-      "max_input_tokens": 1000000,
+      "context_window_tokens": 1048576,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 384000,
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "release_date": "2026-08-13",
@@ -15460,9 +15452,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1.32",
-        "output_usd_per_million_tokens": "3.96",
-        "cache_read_usd_per_million_tokens": "0.003625"
+        "input_usd_per_million_tokens": "0.55",
+        "output_usd_per_million_tokens": "2",
+        "cache_read_usd_per_million_tokens": "0.3"
       },
       "display_name": "DeepSeek V4 Pro 0813",
       "origin": "DeepSeek",
@@ -15741,8 +15733,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.3",
-        "output_usd_per_million_tokens": "1.2"
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.2",
+        "cache_read_usd_per_million_tokens": "0.02"
       },
       "input": {
         "supported": [
@@ -15817,8 +15810,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.3",
-        "output_usd_per_million_tokens": "1.2"
+        "input_usd_per_million_tokens": "0.026",
+        "output_usd_per_million_tokens": "0.26",
+        "cache_read_usd_per_million_tokens": "0.0013"
       },
       "provider_sources": [
         "huggingface"
@@ -16716,9 +16710,6 @@
           "effort": "high"
         }
       },
-      "provider_sources": [
-        "volcengine"
-      ],
       "lifecycle": "deprecated"
     },
     "doubao-seed-1-6-flash-250615": {
@@ -16820,9 +16811,6 @@
         ]
       },
       "max_input_tokens": 256000,
-      "provider_sources": [
-        "volcengine"
-      ],
       "lifecycle": "deprecated"
     },
     "doubao-seed-1-6-thinking-250715": {
@@ -16915,9 +16903,6 @@
       "max_input_tokens": 256000,
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
-      "provider_sources": [
-        "volcengine"
-      ],
       "lifecycle": "deprecated"
     },
     "doubao-seed-1-8-251215": {
@@ -17069,9 +17054,6 @@
           "effort": "max"
         }
       },
-      "provider_sources": [
-        "volcengine"
-      ],
       "lifecycle": "deprecated"
     },
     "doubao-seed-1.6": {
@@ -17432,9 +17414,6 @@
       },
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
-      "provider_sources": [
-        "volcengine"
-      ],
       "lifecycle": "deprecated"
     },
     "doubao-seed-2-0-lite-260215": {
@@ -17495,7 +17474,7 @@
       }
     },
     "doubao-seed-2-0-lite-260428": {
-      "context_window_tokens": 256000,
+      "context_window_tokens": 262144,
       "max_output_tokens": 131072,
       "description": "Cost-efficient ByteDance Seed 2.0 model for production chat, analysis, and structured generation",
       "release_date": "2026-02-14",
@@ -17513,14 +17492,14 @@
         "tiers": [
           {
             "tier_type": "context",
-            "size_tokens": 32000,
+            "size_tokens": 32768,
             "input_usd_per_million_tokens": "0.13359",
             "output_usd_per_million_tokens": "0.80154",
             "cache_read_usd_per_million_tokens": "0.02672"
           },
           {
             "tier_type": "context",
-            "size_tokens": 128000,
+            "size_tokens": 131072,
             "input_usd_per_million_tokens": "0.26718",
             "output_usd_per_million_tokens": "1.60308",
             "cache_read_usd_per_million_tokens": "0.05344"
@@ -17531,6 +17510,8 @@
       "origin": "ByteDance",
       "input": {
         "supported": [
+          "audio",
+          "document",
           "file",
           "image",
           "text",
@@ -17549,11 +17530,6 @@
         "off": {
           "display_name": "Off",
           "strategy": "disabled"
-        },
-        "minimal": {
-          "display_name": "Think Minimal",
-          "strategy": "effort",
-          "effort": "minimal"
         },
         "low": {
           "display_name": "Think Low",
@@ -17634,7 +17610,7 @@
       }
     },
     "doubao-seed-2-0-mini-260428": {
-      "context_window_tokens": 256000,
+      "context_window_tokens": 262144,
       "max_output_tokens": 131072,
       "description": "Lightweight ByteDance Seed 2.0 model for low-latency multimodal reasoning and high-volume tasks",
       "release_date": "2026-02-14",
@@ -17652,14 +17628,14 @@
         "tiers": [
           {
             "tier_type": "context",
-            "size_tokens": 32000,
+            "size_tokens": 32768,
             "input_usd_per_million_tokens": "0.05937",
             "output_usd_per_million_tokens": "0.59374",
             "cache_read_usd_per_million_tokens": "0.01187"
           },
           {
             "tier_type": "context",
-            "size_tokens": 128000,
+            "size_tokens": 131072,
             "input_usd_per_million_tokens": "0.11875",
             "output_usd_per_million_tokens": "1.18747",
             "cache_read_usd_per_million_tokens": "0.02375"
@@ -17670,6 +17646,8 @@
       "origin": "ByteDance",
       "input": {
         "supported": [
+          "audio",
+          "document",
           "file",
           "image",
           "text",
@@ -17688,11 +17666,6 @@
         "off": {
           "display_name": "Off",
           "strategy": "disabled"
-        },
-        "minimal": {
-          "display_name": "Think Minimal",
-          "strategy": "effort",
-          "effort": "minimal"
         },
         "low": {
           "display_name": "Think Low",
@@ -17791,9 +17764,9 @@
       "max_input_tokens": 256000
     },
     "doubao-seed-2-0-pro-260215": {
-      "context_window_tokens": 256000,
-      "max_input_tokens": 256000,
-      "max_output_tokens": 128000,
+      "context_window_tokens": 262144,
+      "max_input_tokens": 229376,
+      "max_output_tokens": 131072,
       "description": "Doubao Seed 2.0 Pro is ByteDance's high-capability multimodal LLM with a 256k context window, up to 128k output tokens, and configurable thinking effort.",
       "release_date": "2026-02-14",
       "last_updated": "2026-02-14",
@@ -17808,14 +17781,14 @@
         "tiers": [
           {
             "tier_type": "context",
-            "size_tokens": 32000,
+            "size_tokens": 32768,
             "input_usd_per_million_tokens": "0.71248",
             "output_usd_per_million_tokens": "3.56241",
             "cache_read_usd_per_million_tokens": "0.1425"
           },
           {
             "tier_type": "context",
-            "size_tokens": 128000,
+            "size_tokens": 131072,
             "input_usd_per_million_tokens": "1.42496",
             "output_usd_per_million_tokens": "7.12482",
             "cache_read_usd_per_million_tokens": "0.28499"
@@ -17836,6 +17809,7 @@
       },
       "input": {
         "supported": [
+          "document",
           "image",
           "text",
           "video"
@@ -17845,11 +17819,6 @@
         "off": {
           "display_name": "Off",
           "strategy": "disabled"
-        },
-        "minimal": {
-          "display_name": "Think Minimal",
-          "strategy": "effort",
-          "effort": "minimal"
         },
         "low": {
           "display_name": "Think Low",
@@ -17874,9 +17843,71 @@
       ],
       "lifecycle": "deprecated"
     },
+    "doubao-seed-2-1-lite-260915": {
+      "description": "Omnimodal ByteDance Seed 2.1 model with native text, vision, and audio understanding, 1M context, and improved coding and agent task completion",
+      "release_date": "2026-09-15",
+      "last_updated": "2026-09-15",
+      "open_weights": false,
+      "display_name": "Seed 2.1 Lite",
+      "origin": "ByteDance",
+      "context_window_tokens": 1048576,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "audio",
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "0.11977",
+        "output_usd_per_million_tokens": "0.40423",
+        "cache_read_usd_per_million_tokens": "0.02395"
+      },
+      "provider_sources": [
+        "volcengine"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        }
+      }
+    },
     "doubao-seed-2-1-pro-260628": {
-      "context_window_tokens": 1024000,
-      "max_output_tokens": 256000,
+      "context_window_tokens": 262144,
+      "max_output_tokens": 262144,
       "description": "Flagship ByteDance Seed 2.1 model for complex multimodal reasoning, coding, and agents",
       "release_date": "2026-06-23",
       "last_updated": "2026-06-23",
@@ -17895,6 +17926,7 @@
       },
       "input": {
         "supported": [
+          "document",
           "image",
           "text",
           "video"
@@ -17908,7 +17940,7 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 1024000,
+      "max_input_tokens": 262144,
       "thinking_modes": {
         "off": {
           "display_name": "Off",
@@ -17949,9 +17981,70 @@
         "volcengine"
       ]
     },
+    "doubao-seed-2-1-pro-260915": {
+      "description": "Flagship ByteDance Seed 2.1 model for complex multimodal reasoning, coding, and agents",
+      "release_date": "2026-06-23",
+      "last_updated": "2026-06-23",
+      "open_weights": false,
+      "display_name": "Seed 2.1 Pro",
+      "origin": "ByteDance",
+      "context_window_tokens": 1048576,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "0.8983",
+        "output_usd_per_million_tokens": "4.49149",
+        "cache_read_usd_per_million_tokens": "0.17966"
+      },
+      "provider_sources": [
+        "volcengine"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        }
+      }
+    },
     "doubao-seed-2-1-turbo-260628": {
-      "context_window_tokens": 256000,
-      "max_output_tokens": 256000,
+      "context_window_tokens": 262144,
+      "max_output_tokens": 262144,
       "description": "Faster ByteDance Seed 2.1 model for multimodal reasoning and latency-sensitive agent workflows",
       "release_date": "2026-06-23",
       "last_updated": "2026-06-23",
@@ -17970,6 +18063,7 @@
       },
       "input": {
         "supported": [
+          "document",
           "image",
           "text",
           "video"
@@ -17983,7 +18077,7 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 256000,
+      "max_input_tokens": 262144,
       "thinking_modes": {
         "off": {
           "display_name": "Off",
@@ -18412,8 +18506,8 @@
       }
     },
     "doubao-seed-character-260628": {
-      "context_window_tokens": 256000,
-      "max_output_tokens": 256000,
+      "context_window_tokens": 131072,
+      "max_output_tokens": 32768,
       "description": "ByteDance Seed model optimized for character-driven dialogue and consistent conversational behavior",
       "release_date": "2026-06-23",
       "last_updated": "2026-06-23",
@@ -18432,7 +18526,7 @@
         "tiers": [
           {
             "tier_type": "context",
-            "size_tokens": 32000,
+            "size_tokens": 32768,
             "input_usd_per_million_tokens": "0.17812",
             "output_usd_per_million_tokens": "0.8906",
             "cache_read_usd_per_million_tokens": "0.02375"
@@ -18441,6 +18535,7 @@
       },
       "input": {
         "supported": [
+          "document",
           "image",
           "text",
           "video"
@@ -18454,7 +18549,7 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 256000,
+      "max_input_tokens": 131072,
       "thinking_modes": {
         "minimal": {
           "display_name": "Think Minimal",
@@ -18558,8 +18653,8 @@
       "max_input_tokens": 256000
     },
     "doubao-seed-evolving": {
-      "context_window_tokens": 1024000,
-      "max_output_tokens": 256000,
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 262144,
       "description": "Rolling ByteDance Seed model for rapidly updated reasoning, coding, and agent capabilities",
       "release_date": "2026-06-23",
       "last_updated": "2026-06-23",
@@ -18578,6 +18673,7 @@
       },
       "input": {
         "supported": [
+          "document",
           "image",
           "text",
           "video"
@@ -18591,7 +18687,7 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 1024000,
+      "max_input_tokens": 1048576,
       "thinking_modes": {
         "off": {
           "display_name": "Off",
@@ -18627,6 +18723,41 @@
           "strategy": "effort",
           "effort": "max"
         }
+      },
+      "provider_sources": [
+        "volcengine"
+      ]
+    },
+    "doubao-seed-translation-250915": {
+      "description": "ByteDance Seed 7B multilingual translation model covering 28 languages, with 4K context",
+      "release_date": "2025-09-15",
+      "last_updated": "2025-09-15",
+      "open_weights": false,
+      "display_name": "Seed Translation",
+      "origin": "ByteDance",
+      "context_window_tokens": 4000,
+      "max_input_tokens": 1000,
+      "max_output_tokens": 3000,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "temperature"
+        ],
+        "unsupported": [
+          "reasoning",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.17989",
+        "output_usd_per_million_tokens": "0.53966"
       },
       "provider_sources": [
         "volcengine"
@@ -20486,13 +20617,13 @@
       "lifecycle": "deprecated"
     },
     "gemini-2.5-flash-image": {
-      "context_window_tokens": 32768,
-      "max_input_tokens": 32768,
+      "context_window_tokens": 65536,
+      "max_input_tokens": 65536,
       "max_output_tokens": 32768,
       "description": "Nano Banana image model for fast generation, edits, and character-consistent assets",
-      "knowledge_cutoff": "2024-06",
-      "release_date": "2025-08-26",
-      "last_updated": "2025-08-26",
+      "knowledge_cutoff": "2025-06",
+      "release_date": "2025-10-02",
+      "last_updated": "2025-10-02",
       "open_weights": false,
       "output_modalities": [
         "text",
@@ -20551,8 +20682,8 @@
       "max_output_tokens": 65536,
       "description": "Lean Gemini 2.5 lane for cheap multimodal traffic and quick agents",
       "knowledge_cutoff": "2025-01",
-      "release_date": "2025-06-17",
-      "last_updated": "2025-06-17",
+      "release_date": "2025-07-22",
+      "last_updated": "2025-07-22",
       "open_weights": false,
       "output_modalities": [
         "text"
@@ -21197,9 +21328,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1.25",
-        "output_usd_per_million_tokens": "10",
-        "cache_read_usd_per_million_tokens": "0.125",
+        "input_usd_per_million_tokens": "0.75",
+        "output_usd_per_million_tokens": "3.75",
+        "cache_read_usd_per_million_tokens": "0.075",
         "cache_write_usd_per_million_tokens": "0.434",
         "tiers": [
           {
@@ -22409,7 +22540,8 @@
           "document",
           "file",
           "image",
-          "text"
+          "text",
+          "video"
         ]
       },
       "features": {
@@ -23442,9 +23574,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "2",
-        "output_usd_per_million_tokens": "10",
-        "cache_read_usd_per_million_tokens": "0.1"
+        "input_usd_per_million_tokens": "4",
+        "output_usd_per_million_tokens": "20",
+        "cache_read_usd_per_million_tokens": "0.2"
       },
       "input": {
         "supported": [
@@ -23483,7 +23615,8 @@
       "max_input_tokens": 1048576,
       "provider_sources": [
         "google"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "gemini-4-carbon": {
       "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
@@ -23516,9 +23649,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "2",
-        "output_usd_per_million_tokens": "10",
-        "cache_read_usd_per_million_tokens": "0.1"
+        "input_usd_per_million_tokens": "4",
+        "output_usd_per_million_tokens": "20",
+        "cache_read_usd_per_million_tokens": "0.2"
       },
       "provider_sources": [
         "google"
@@ -23738,8 +23871,8 @@
       "max_output_tokens": 1,
       "description": "Embedding model for semantic search, retrieval, clustering, and ranking pipelines",
       "knowledge_cutoff": "2025-05",
-      "release_date": "2025-05-20",
-      "last_updated": "2025-05-20",
+      "release_date": "2025-07-14",
+      "last_updated": "2025-07-14",
       "open_weights": false,
       "output_modalities": [
         "text"
@@ -24373,9 +24506,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.05",
-        "output_usd_per_million_tokens": "0.1",
-        "cache_read_usd_per_million_tokens": "0.1003"
+        "input_usd_per_million_tokens": "0.04",
+        "output_usd_per_million_tokens": "0.05",
+        "cache_read_usd_per_million_tokens": "0.02"
       },
       "display_name": "Gemma 3 4B IT",
       "origin": "Google",
@@ -24390,11 +24523,11 @@
       "features": {
         "supported": [
           "structured_output",
-          "temperature",
-          "tool_calling"
+          "temperature"
         ],
         "unsupported": [
-          "reasoning"
+          "reasoning",
+          "tool_calling"
         ]
       },
       "provider_sources": [
@@ -25121,10 +25254,10 @@
     "glm-4-32b-0414-128k": {
       "context_window_tokens": 128000,
       "max_output_tokens": 16384,
-      "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
+      "description": "32B GLM-4 foundation model tuned for instruction following, code generation, function calling and search-based Q&A",
       "release_date": "2025-04-14",
       "last_updated": "2025-04-14",
-      "open_weights": false,
+      "open_weights": true,
       "output_modalities": [
         "text"
       ],
@@ -25132,7 +25265,7 @@
         "input_usd_per_million_tokens": "0.1",
         "output_usd_per_million_tokens": "0.1"
       },
-      "display_name": "GLM-4 32B (0414-128k)",
+      "display_name": "GLM-4-32B-0414-128K",
       "origin": "Zhipu AI",
       "features": {
         "supported": [
@@ -25149,7 +25282,10 @@
           "text"
         ]
       },
-      "max_input_tokens": 128000
+      "max_input_tokens": 128000,
+      "provider_sources": [
+        "zai"
+      ]
     },
     "glm-4-5-flash": {
       "context_window_tokens": 200000,
@@ -25647,7 +25783,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "zai",
         "zhipuai"
       ],
@@ -25706,7 +25841,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "zai",
         "zhipuai"
       ],
@@ -26008,7 +26142,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "zai",
         "zhipuai"
       ],
@@ -26064,7 +26197,7 @@
     },
     "glm-4.6": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 204800,
+      "context_window_tokens": 202752,
       "max_input_tokens": 200000,
       "max_output_tokens": 131072,
       "description": "Late GLM-4 workhorse for coding agents, reasoning, and structured tasks",
@@ -26248,8 +26381,8 @@
       }
     },
     "glm-4.6v": {
-      "context_window_tokens": 128000,
-      "max_input_tokens": 128000,
+      "context_window_tokens": 131072,
+      "max_input_tokens": 131072,
       "max_output_tokens": 32768,
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
       "knowledge_cutoff": "2025-04",
@@ -26301,7 +26434,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "zai",
         "zhipuai"
       ],
@@ -26309,7 +26441,7 @@
       "assistant_reasoning_field": "reasoning_content"
     },
     "glm-4.6v-flash": {
-      "context_window_tokens": 128000,
+      "context_window_tokens": 131072,
       "max_output_tokens": 32768,
       "description": "Lightweight GLM vision model for visual reasoning, documents, and multimodal agents",
       "knowledge_cutoff": "2025-01-01",
@@ -26360,9 +26492,8 @@
           }
         }
       },
-      "max_input_tokens": 128000,
+      "max_input_tokens": 131072,
       "provider_sources": [
-        "huggingface",
         "zai",
         "zhipuai"
       ],
@@ -26423,7 +26554,7 @@
     },
     "glm-4.7": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 204800,
+      "context_window_tokens": 202752,
       "max_input_tokens": 131000,
       "max_output_tokens": 131072,
       "description": "Mature GLM model for dependable coding, reasoning, and structured agent tasks",
@@ -26484,8 +26615,8 @@
       ]
     },
     "glm-4.7-flash": {
-      "context_window_tokens": 200000,
-      "max_input_tokens": 200000,
+      "context_window_tokens": 202752,
+      "max_input_tokens": 202752,
       "max_output_tokens": 131072,
       "description": "Budget GLM lane for fast coding help, routing, and everyday automation",
       "knowledge_cutoff": "2025-04",
@@ -26586,7 +26717,7 @@
       }
     },
     "glm-4.7-flashx": {
-      "context_window_tokens": 200000,
+      "context_window_tokens": 202752,
       "max_output_tokens": 131072,
       "description": "Efficient GLM model for fast reasoning, coding, and agent workflows",
       "knowledge_cutoff": "2025-04",
@@ -26635,7 +26766,7 @@
           }
         }
       },
-      "max_input_tokens": 200000,
+      "max_input_tokens": 202752,
       "provider_sources": [
         "zai",
         "zhipuai"
@@ -26726,7 +26857,7 @@
     },
     "glm-5": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 204800,
+      "context_window_tokens": 202752,
       "max_input_tokens": 200000,
       "max_output_tokens": 131072,
       "description": "General GLM flagship for coding, analysis, and tool-heavy engineering workflows",
@@ -26889,13 +27020,13 @@
       "max_input_tokens": 1000000
     },
     "glm-5-turbo": {
-      "context_window_tokens": 200000,
-      "max_input_tokens": 200000,
+      "context_window_tokens": 202752,
+      "max_input_tokens": 202752,
       "max_output_tokens": 131072,
       "description": "Faster GLM-5 lane for coding agents that need lower latency",
       "knowledge_cutoff": "2025-01-01",
-      "release_date": "2026-03-16",
-      "last_updated": "2026-03-16",
+      "release_date": "2026-03-15",
+      "last_updated": "2026-03-15",
       "open_weights": false,
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
@@ -26947,8 +27078,8 @@
     },
     "glm-5.1": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 200000,
-      "max_input_tokens": 200000,
+      "context_window_tokens": 202752,
+      "max_input_tokens": 202752,
       "max_output_tokens": 131072,
       "description": "Strong GLM coding model for agentic engineering, terminals, and repository generation",
       "knowledge_cutoff": "2025-04",
@@ -26998,7 +27129,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "zai",
         "zhipuai"
       ]
@@ -27087,8 +27217,8 @@
       "max_input_tokens": 1000000,
       "max_output_tokens": 131072,
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
-      "release_date": "2026-06-13",
-      "last_updated": "2026-06-13",
+      "release_date": "2026-06-16",
+      "last_updated": "2026-06-16",
       "open_weights": true,
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
@@ -28226,6 +28356,124 @@
         "zhipuai"
       ]
     },
+    "glm-5.3-flashx-legal": {
+      "description": "GLM-5.3-FlashX tuned for legal workflows: legal research, contract review and document drafting",
+      "release_date": "2026-11-02",
+      "last_updated": "2026-11-02",
+      "open_weights": false,
+      "display_name": "GLM-5.3-FlashX-Legal",
+      "origin": "Zhipu AI",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "0.37",
+        "output_usd_per_million_tokens": "1.25",
+        "cache_read_usd_per_million_tokens": "0.075",
+        "cache_write_usd_per_million_tokens": "0"
+      },
+      "provider_sources": [
+        "zai",
+        "zhipuai"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1000000
+    },
+    "glm-5.4": {
+      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "release_date": "2026-11-23",
+      "last_updated": "2026-11-23",
+      "open_weights": false,
+      "display_name": "GLM-5.4",
+      "origin": "Zhipu AI",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "1.4",
+        "output_usd_per_million_tokens": "4.4",
+        "cache_read_usd_per_million_tokens": "0.26",
+        "cache_write_usd_per_million_tokens": "0"
+      },
+      "provider_sources": [
+        "zai",
+        "zhipuai"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1000000
+    },
     "glm-5:thinking": {
       "context_window_tokens": 200000,
       "max_input_tokens": 200000,
@@ -28354,12 +28602,12 @@
       "max_input_tokens": 1048575
     },
     "glm-5v-turbo": {
-      "context_window_tokens": 200000,
-      "max_input_tokens": 200000,
+      "context_window_tokens": 202752,
+      "max_input_tokens": 202752,
       "max_output_tokens": 131072,
       "description": "Fast GLM vision model for screenshots, documents, and multimodal agent tasks",
-      "release_date": "2026-04-01",
-      "last_updated": "2026-04-01",
+      "release_date": "2026-04-02",
+      "last_updated": "2026-04-02",
       "open_weights": false,
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
@@ -29439,7 +29687,7 @@
       "max_input_tokens": 128000,
       "max_output_tokens": 32768,
       "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
-      "knowledge_cutoff": "2024-04",
+      "knowledge_cutoff": "2024-06",
       "release_date": "2025-04-14",
       "last_updated": "2025-04-14",
       "open_weights": false,
@@ -29496,7 +29744,7 @@
       "max_input_tokens": 1047576,
       "max_output_tokens": 32768,
       "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
-      "knowledge_cutoff": "2024-04",
+      "knowledge_cutoff": "2024-06",
       "release_date": "2025-04-14",
       "last_updated": "2025-04-14",
       "open_weights": false,
@@ -29642,7 +29890,7 @@
       "max_input_tokens": 128000,
       "max_output_tokens": 16384,
       "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
-      "knowledge_cutoff": "2023-09",
+      "knowledge_cutoff": "2023-10",
       "release_date": "2024-05-13",
       "last_updated": "2024-08-06",
       "open_weights": false,
@@ -29750,7 +29998,7 @@
       "max_input_tokens": 128000,
       "max_output_tokens": 16384,
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
-      "knowledge_cutoff": "2023-09",
+      "knowledge_cutoff": "2023-10",
       "release_date": "2024-08-06",
       "last_updated": "2024-08-06",
       "open_weights": false,
@@ -29792,7 +30040,7 @@
       "max_input_tokens": 128000,
       "max_output_tokens": 16384,
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
-      "knowledge_cutoff": "2023-09",
+      "knowledge_cutoff": "2023-10",
       "release_date": "2024-11-20",
       "last_updated": "2024-11-20",
       "open_weights": false,
@@ -29868,7 +30116,7 @@
       "max_input_tokens": 128000,
       "max_output_tokens": 16384,
       "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
-      "knowledge_cutoff": "2023-09",
+      "knowledge_cutoff": "2023-10",
       "release_date": "2024-07-18",
       "last_updated": "2024-07-18",
       "open_weights": false,
@@ -30524,7 +30772,7 @@
       "max_input_tokens": 272000,
       "max_output_tokens": 128000,
       "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
-      "knowledge_cutoff": "2024-05-30",
+      "knowledge_cutoff": "2024-05-31",
       "release_date": "2025-08-07",
       "last_updated": "2025-08-07",
       "open_weights": false,
@@ -30629,7 +30877,7 @@
       "max_input_tokens": 272000,
       "max_output_tokens": 128000,
       "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
-      "knowledge_cutoff": "2024-05-30",
+      "knowledge_cutoff": "2024-05-31",
       "release_date": "2025-08-07",
       "last_updated": "2025-08-07",
       "open_weights": false,
@@ -33033,18 +33281,18 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "4",
-        "output_usd_per_million_tokens": "20",
-        "cache_read_usd_per_million_tokens": "0.4",
-        "cache_write_usd_per_million_tokens": "5",
+        "input_usd_per_million_tokens": "5",
+        "output_usd_per_million_tokens": "30",
+        "cache_read_usd_per_million_tokens": "0.5",
+        "cache_write_usd_per_million_tokens": "6.25",
         "tiers": [
           {
             "tier_type": "context",
             "size_tokens": 272000,
-            "input_usd_per_million_tokens": "8",
-            "output_usd_per_million_tokens": "30",
-            "cache_read_usd_per_million_tokens": "0.8",
-            "cache_write_usd_per_million_tokens": "10"
+            "input_usd_per_million_tokens": "10",
+            "output_usd_per_million_tokens": "45",
+            "cache_read_usd_per_million_tokens": "1",
+            "cache_write_usd_per_million_tokens": "12.5"
           }
         ]
       },
@@ -33382,18 +33630,18 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "4",
-        "output_usd_per_million_tokens": "20",
-        "cache_read_usd_per_million_tokens": "0.4",
-        "cache_write_usd_per_million_tokens": "5",
+        "input_usd_per_million_tokens": "5",
+        "output_usd_per_million_tokens": "30",
+        "cache_read_usd_per_million_tokens": "0.5",
+        "cache_write_usd_per_million_tokens": "6.25",
         "tiers": [
           {
             "tier_type": "context",
             "size_tokens": 272000,
-            "input_usd_per_million_tokens": "8",
-            "output_usd_per_million_tokens": "30",
-            "cache_read_usd_per_million_tokens": "0.8",
-            "cache_write_usd_per_million_tokens": "10"
+            "input_usd_per_million_tokens": "10",
+            "output_usd_per_million_tokens": "45",
+            "cache_read_usd_per_million_tokens": "1",
+            "cache_write_usd_per_million_tokens": "12.5"
           }
         ]
       },
@@ -33936,6 +34184,107 @@
         }
       }
     },
+    "gpt-6-astra-healthcare": {
+      "description": "GPT-6 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "knowledge_cutoff": "2026-04-30",
+      "release_date": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "open_weights": false,
+      "display_name": "GPT-6 Astra Healthcare",
+      "origin": "OpenAI",
+      "context_window_tokens": 1050000,
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "10",
+        "output_usd_per_million_tokens": "50",
+        "cache_read_usd_per_million_tokens": "1",
+        "tiers": [
+          {
+            "tier_type": "context",
+            "size_tokens": 272000,
+            "input_usd_per_million_tokens": "20",
+            "output_usd_per_million_tokens": "75",
+            "cache_read_usd_per_million_tokens": "2"
+          }
+        ]
+      },
+      "provider_sources": [
+        "openai"
+      ],
+      "verbosity_by_provider": {
+        "openai": {
+          "supported": true,
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "provider_default": "medium"
+        }
+      },
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "speed_modes": {
+        "fast": {
+          "display_name": "Fast",
+          "request_override": {
+            "body_patch": {
+              "service_tier": "priority"
+            }
+          }
+        },
+        "standard": {
+          "display_name": "Default"
+        },
+        "default": "standard"
+      }
+    },
     "gpt-6-luna": {
       "context_window_tokens": 1050000,
       "max_input_tokens": 922000,
@@ -34293,6 +34642,107 @@
         }
       }
     },
+    "gpt-6.1-sol-healthcare": {
+      "description": "GPT-6.1 Sol paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "knowledge_cutoff": "2026-04-30",
+      "release_date": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "open_weights": false,
+      "display_name": "GPT-6.1 Sol Healthcare",
+      "origin": "OpenAI",
+      "context_window_tokens": 1050000,
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "2",
+        "output_usd_per_million_tokens": "10",
+        "cache_read_usd_per_million_tokens": "0.1",
+        "tiers": [
+          {
+            "tier_type": "context",
+            "size_tokens": 272000,
+            "input_usd_per_million_tokens": "4",
+            "output_usd_per_million_tokens": "15",
+            "cache_read_usd_per_million_tokens": "0.2"
+          }
+        ]
+      },
+      "provider_sources": [
+        "openai"
+      ],
+      "verbosity_by_provider": {
+        "openai": {
+          "supported": true,
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "provider_default": "medium"
+        }
+      },
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "speed_modes": {
+        "fast": {
+          "display_name": "Fast",
+          "request_override": {
+            "body_patch": {
+              "service_tier": "priority"
+            }
+          }
+        },
+        "standard": {
+          "display_name": "Default"
+        },
+        "default": "standard"
+      }
+    },
     "gpt-6.1-terra": {
       "description": "Fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.",
       "knowledge_cutoff": "2026-06-01",
@@ -34533,6 +34983,109 @@
         }
       }
     },
+    "gpt-6.2-astra-healthcare": {
+      "description": "GPT-6.2 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "knowledge_cutoff": "2026-05-18",
+      "release_date": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "open_weights": false,
+      "display_name": "GPT-6.2 Astra Healthcare",
+      "origin": "OpenAI",
+      "context_window_tokens": 1050000,
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "8",
+        "output_usd_per_million_tokens": "40",
+        "cache_read_usd_per_million_tokens": "0.4",
+        "cache_write_usd_per_million_tokens": "10",
+        "tiers": [
+          {
+            "tier_type": "context",
+            "size_tokens": 272000,
+            "input_usd_per_million_tokens": "16",
+            "output_usd_per_million_tokens": "60",
+            "cache_read_usd_per_million_tokens": "0.8",
+            "cache_write_usd_per_million_tokens": "20"
+          }
+        ]
+      },
+      "provider_sources": [
+        "openai"
+      ],
+      "verbosity_by_provider": {
+        "openai": {
+          "supported": true,
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "provider_default": "medium"
+        }
+      },
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "speed_modes": {
+        "fast": {
+          "display_name": "Fast",
+          "request_override": {
+            "body_patch": {
+              "service_tier": "priority"
+            }
+          }
+        },
+        "standard": {
+          "display_name": "Default"
+        },
+        "default": "standard"
+      }
+    },
     "gpt-6.2-sol": {
       "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
       "knowledge_cutoff": "2026-06-01",
@@ -34654,6 +35207,213 @@
           ],
           "provider_default": "medium"
         }
+      }
+    },
+    "gpt-6.2-sol-healthcare": {
+      "description": "GPT-6.2 Sol paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "knowledge_cutoff": "2026-06-01",
+      "release_date": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "open_weights": false,
+      "display_name": "GPT-6.2 Sol Healthcare",
+      "origin": "OpenAI",
+      "context_window_tokens": 1050000,
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "2",
+        "output_usd_per_million_tokens": "10",
+        "cache_read_usd_per_million_tokens": "0.1",
+        "cache_write_usd_per_million_tokens": "2.5",
+        "tiers": [
+          {
+            "tier_type": "context",
+            "size_tokens": 272000,
+            "input_usd_per_million_tokens": "4",
+            "output_usd_per_million_tokens": "15",
+            "cache_read_usd_per_million_tokens": "0.2",
+            "cache_write_usd_per_million_tokens": "5"
+          }
+        ]
+      },
+      "provider_sources": [
+        "openai"
+      ],
+      "verbosity_by_provider": {
+        "openai": {
+          "supported": true,
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "provider_default": "medium"
+        }
+      },
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "speed_modes": {
+        "fast": {
+          "display_name": "Fast",
+          "request_override": {
+            "body_patch": {
+              "service_tier": "priority"
+            }
+          }
+        },
+        "standard": {
+          "display_name": "Default"
+        },
+        "default": "standard"
+      }
+    },
+    "gpt-6.3-astra": {
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "knowledge_cutoff": "2026-05-18",
+      "release_date": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "open_weights": false,
+      "display_name": "GPT-6.3 Astra",
+      "origin": "OpenAI",
+      "context_window_tokens": 1050000,
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "audio",
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "8",
+        "output_usd_per_million_tokens": "40",
+        "cache_read_usd_per_million_tokens": "0.4",
+        "cache_write_usd_per_million_tokens": "10",
+        "tiers": [
+          {
+            "tier_type": "context",
+            "size_tokens": 272000,
+            "input_usd_per_million_tokens": "16",
+            "output_usd_per_million_tokens": "60",
+            "cache_read_usd_per_million_tokens": "0.8",
+            "cache_write_usd_per_million_tokens": "20"
+          }
+        ]
+      },
+      "provider_sources": [
+        "openai"
+      ],
+      "verbosity_by_provider": {
+        "openai": {
+          "supported": true,
+          "levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "provider_default": "medium"
+        }
+      },
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "speed_modes": {
+        "fast": {
+          "display_name": "Fast",
+          "request_override": {
+            "body_patch": {
+              "service_tier": "priority"
+            }
+          }
+        },
+        "standard": {
+          "display_name": "Default"
+        },
+        "default": "standard"
       }
     },
     "gpt-audio": {
@@ -34801,18 +35561,18 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "4",
-        "output_usd_per_million_tokens": "20",
-        "cache_read_usd_per_million_tokens": "0.4",
-        "cache_write_usd_per_million_tokens": "5",
+        "input_usd_per_million_tokens": "5",
+        "output_usd_per_million_tokens": "30",
+        "cache_read_usd_per_million_tokens": "0.5",
+        "cache_write_usd_per_million_tokens": "6.25",
         "tiers": [
           {
             "tier_type": "context",
             "size_tokens": 272000,
-            "input_usd_per_million_tokens": "8",
-            "output_usd_per_million_tokens": "30",
-            "cache_read_usd_per_million_tokens": "0.8",
-            "cache_write_usd_per_million_tokens": "10"
+            "input_usd_per_million_tokens": "10",
+            "output_usd_per_million_tokens": "45",
+            "cache_read_usd_per_million_tokens": "1",
+            "cache_write_usd_per_million_tokens": "12.5"
           }
         ]
       },
@@ -34864,7 +35624,8 @@
       },
       "provider_sources": [
         "openai"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "gpt-daybreak-red-latest": {
       "context_window_tokens": 400000,
@@ -34935,7 +35696,8 @@
       },
       "provider_sources": [
         "openai"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "gpt-image-1": {
       "lifecycle": "deprecated",
@@ -35004,9 +35766,6 @@
           "tool_calling"
         ]
       },
-      "provider_sources": [
-        "openai"
-      ],
       "lifecycle": "deprecated"
     },
     "gpt-image-1.5": {
@@ -35042,9 +35801,6 @@
           "tool_calling"
         ]
       },
-      "provider_sources": [
-        "openai"
-      ],
       "lifecycle": "deprecated"
     },
     "gpt-image-2": {
@@ -35225,9 +35981,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.25",
-        "output_usd_per_million_tokens": "0.69",
-        "cache_read_usd_per_million_tokens": "0.032",
+        "input_usd_per_million_tokens": "0.03",
+        "output_usd_per_million_tokens": "0.15",
+        "cache_read_usd_per_million_tokens": "0.015",
         "cache_write_usd_per_million_tokens": "0.094"
       },
       "display_name": "GPT OSS 120B",
@@ -35342,9 +36098,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.5",
-        "cache_read_usd_per_million_tokens": "0.1",
+        "input_usd_per_million_tokens": "0.03",
+        "output_usd_per_million_tokens": "0.13",
+        "cache_read_usd_per_million_tokens": "0.03",
         "cache_write_usd_per_million_tokens": "0.06"
       },
       "display_name": "GPT OSS 20B",
@@ -35443,28 +36199,30 @@
       "lifecycle": "beta",
       "context_window_tokens": 131072,
       "max_input_tokens": 65536,
-      "max_output_tokens": 65536,
+      "max_output_tokens": 131072,
       "description": "Safety model for policy screening, moderation, and risk-aware routing workflows",
       "knowledge_cutoff": "2024-10",
       "release_date": "2025-10-29",
       "last_updated": "2025-10-29",
-      "open_weights": false,
+      "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.075",
-        "output_usd_per_million_tokens": "0.3",
+        "input_usd_per_million_tokens": "0.07",
+        "output_usd_per_million_tokens": "0.2",
         "cache_read_usd_per_million_tokens": "0.0375"
       },
-      "display_name": "OpenAI: gpt-oss-safeguard-20b",
+      "display_name": "GPT OSS Safeguard 20B",
       "origin": "OpenAI",
-      "features": [
-        "reasoning",
-        "tool_calling",
-        "structured_output",
-        "temperature"
-      ],
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
       "thinking_modes": {
         "low": {
           "display_name": "Think Low",
@@ -35481,7 +36239,15 @@
           "strategy": "effort",
           "effort": "high"
         }
-      }
+      },
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "provider_sources": [
+        "huggingface"
+      ]
     },
     "gpt-realtime-1.5": {
       "context_window_tokens": 0,
@@ -38801,7 +39567,7 @@
     "grok-imagine-video": {
       "context_window_tokens": 1024,
       "max_output_tokens": 0,
-      "description": "Image model for prompt-driven generation, editing, and visual design workflows",
+      "description": "Video model for text-to-video, image-to-video, video editing and extension with native synchronized audio",
       "release_date": "2026-01-28",
       "last_updated": "2026-01-28",
       "open_weights": false,
@@ -40050,10 +40816,7 @@
             }
           }
         }
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "hy3-preview": {
       "lifecycle": "deprecated",
@@ -40109,11 +40872,11 @@
       "description": "A next-generation multimodal productivity model with significantly enhanced Agent and complex task execution capabilities.",
       "release_date": "2026-11-04",
       "last_updated": "2026-11-04",
-      "open_weights": false,
+      "open_weights": true,
       "display_name": "Hy4",
       "origin": "Tencent",
       "context_window_tokens": 1048576,
-      "max_input_tokens": 983010,
+      "max_input_tokens": 983040,
       "max_output_tokens": 65536,
       "input": {
         "supported": [
@@ -40133,8 +40896,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.417",
-        "output_usd_per_million_tokens": "1.2505"
+        "input_usd_per_million_tokens": "0.834",
+        "output_usd_per_million_tokens": "2.501",
+        "cache_read_usd_per_million_tokens": "0.042"
       },
       "provider_sources": [
         "huggingface"
@@ -40155,7 +40919,7 @@
       "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
       "release_date": "2026-11-16",
       "last_updated": "2026-11-16",
-      "open_weights": false,
+      "open_weights": true,
       "display_name": "Hy4 flash",
       "origin": "Tencent",
       "context_window_tokens": 1048576,
@@ -40180,7 +40944,8 @@
       ],
       "pricing": {
         "input_usd_per_million_tokens": "0.035",
-        "output_usd_per_million_tokens": "0.1405"
+        "output_usd_per_million_tokens": "0.1405",
+        "cache_read_usd_per_million_tokens": "0.0015"
       },
       "provider_sources": [
         "huggingface"
@@ -40237,10 +41002,7 @@
           "strategy": "effort",
           "effort": "high"
         }
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "ideogram": {
       "context_window_tokens": 150,
@@ -40690,9 +41452,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1",
-        "output_usd_per_million_tokens": "4.05",
-        "cache_read_usd_per_million_tokens": "0.2125"
+        "input_usd_per_million_tokens": "1.2",
+        "output_usd_per_million_tokens": "5",
+        "cache_read_usd_per_million_tokens": "0.27"
       },
       "display_name": "Inkling",
       "origin": "Thinking Machines",
@@ -40737,16 +41499,17 @@
       },
       "provider_sources": [
         "huggingface"
-      ]
+      ],
+      "knowledge_cutoff": "2026-04"
     },
     "inkling-2-mini": {
-      "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
       "release_date": "2026-11-20",
       "last_updated": "2026-11-20",
       "open_weights": true,
       "display_name": "Inkling 2 Mini",
       "origin": "Thinking Machines",
-      "context_window_tokens": 262144,
+      "context_window_tokens": 1048576,
       "max_output_tokens": 65536,
       "input": {
         "supported": [
@@ -40768,8 +41531,9 @@
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
       "pricing": {
-        "input_usd_per_million_tokens": "0.12",
-        "output_usd_per_million_tokens": "0.5"
+        "input_usd_per_million_tokens": "0.06",
+        "output_usd_per_million_tokens": "0.24",
+        "cache_read_usd_per_million_tokens": "0.012"
       },
       "provider_sources": [
         "huggingface"
@@ -40805,7 +41569,8 @@
           "effort": "max"
         }
       },
-      "max_input_tokens": 262144
+      "max_input_tokens": 1048576,
+      "knowledge_cutoff": "2026-09"
     },
     "inkling-2-small": {
       "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
@@ -40815,7 +41580,7 @@
       "display_name": "Inkling 2 Small",
       "origin": "Thinking Machines",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 262144,
       "input": {
         "supported": [
           "image",
@@ -40834,8 +41599,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.3",
-        "output_usd_per_million_tokens": "1"
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.5",
+        "cache_read_usd_per_million_tokens": "0.03"
       },
       "provider_sources": [
         "huggingface"
@@ -40873,7 +41639,8 @@
       },
       "max_input_tokens": 1048576,
       "assistant_reasoning_interleaved": true,
-      "assistant_reasoning_field": "reasoning_content"
+      "assistant_reasoning_field": "reasoning_content",
+      "knowledge_cutoff": "2026-09"
     },
     "inkling-nvfp4": {
       "context_window_tokens": 1048576,
@@ -40946,7 +41713,7 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.5",
+        "input_usd_per_million_tokens": "0.45",
         "output_usd_per_million_tokens": "1.2",
         "cache_read_usd_per_million_tokens": "0.1"
       },
@@ -40992,7 +41759,8 @@
       },
       "provider_sources": [
         "huggingface"
-      ]
+      ],
+      "knowledge_cutoff": "2026-04"
     },
     "inkling-small:thinking": {
       "context_window_tokens": 524288,
@@ -41301,10 +42069,7 @@
           "text"
         ]
       },
-      "knowledge_cutoff": "2024-08-22",
-      "provider_sources": [
-        "ai21"
-      ]
+      "knowledge_cutoff": "2024-08-22"
     },
     "jamba-large-1.5": {
       "release_date": "2024-08-19",
@@ -41418,10 +42183,7 @@
           "text"
         ]
       },
-      "knowledge_cutoff": "2024-08-22",
-      "provider_sources": [
-        "ai21"
-      ]
+      "knowledge_cutoff": "2024-08-22"
     },
     "jamba-mini-1.5": {
       "release_date": "2024-08-19",
@@ -41992,10 +42754,7 @@
         "supported": [
           "text"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "kimi-k2-instruct-0711": {
       "context_window_tokens": 128000,
@@ -42061,10 +42820,7 @@
         "supported": [
           "text"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "kimi-k2-instruct-fast": {
       "context_window_tokens": 131072,
@@ -42152,10 +42908,7 @@
           "temperature",
           "tool_calling"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "kimi-k2-thinking-turbo": {
       "lifecycle": "deprecated",
@@ -42584,7 +43337,7 @@
       }
     },
     "kimi-k2.6": {
-      "lifecycle": "beta",
+      "lifecycle": "deprecated",
       "context_window_tokens": 262144,
       "max_input_tokens": 262144,
       "max_output_tokens": 262144,
@@ -42813,7 +43566,7 @@
       }
     },
     "kimi-k2.7-code": {
-      "lifecycle": "beta",
+      "lifecycle": "deprecated",
       "context_window_tokens": 262144,
       "max_input_tokens": 224000,
       "max_output_tokens": 262144,
@@ -42962,7 +43715,7 @@
       "context_window_tokens": 262144,
       "max_input_tokens": 262144,
       "max_output_tokens": 262144,
-      "description": "Coding-focused Kimi model, stronger on long-horizon repo work with less overthinking",
+      "description": "Lower-latency Kimi Code variant for interactive edits and coding-agent loops",
       "knowledge_cutoff": "2025-01",
       "release_date": "2026-06-12",
       "last_updated": "2026-06-12",
@@ -43013,7 +43766,8 @@
       "provider_sources": [
         "moonshotai",
         "moonshotai-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "kimi-k2.7-code-nitro": {
       "context_window_tokens": 200000,
@@ -43251,7 +44005,7 @@
       "context_window_tokens": 1048576,
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "description": "Multimodal Kimi model with 1M context and toggleable max-effort thinking for long-horizon agent work",
+      "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
       "release_date": "2026-07-16",
       "last_updated": "2026-07-16",
       "open_weights": true,
@@ -43494,7 +44248,7 @@
       "max_input_tokens": 1048576
     },
     "kimi-k3.1-pro-highspeed": {
-      "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+      "description": "Faster-serving Kimi K3.1 Pro with a 1M-token context window and always-on reasoning",
       "release_date": "2026-10-23",
       "last_updated": "2026-10-23",
       "open_weights": true,
@@ -44658,8 +45412,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.06",
-        "output_usd_per_million_tokens": "0.06",
+        "input_usd_per_million_tokens": "0.02",
+        "output_usd_per_million_tokens": "0.04",
         "cache_read_usd_per_million_tokens": "0.2",
         "cache_write_usd_per_million_tokens": "0.2"
       },
@@ -45042,15 +45796,12 @@
         "supported": [
           "text"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "llama-3.2-3b-instruct": {
-      "context_window_tokens": 80000,
-      "max_input_tokens": 80000,
-      "max_output_tokens": 80000,
+      "context_window_tokens": 131072,
+      "max_input_tokens": 131072,
+      "max_output_tokens": 131072,
       "description": "Small instruction-tuned Llama model for multilingual dialogue and agentic retrieval",
       "knowledge_cutoff": "2023-12",
       "release_date": "2024-09-25",
@@ -45062,8 +45813,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.0509",
-        "output_usd_per_million_tokens": "0.335",
+        "input_usd_per_million_tokens": "0.05",
+        "output_usd_per_million_tokens": "0.33",
         "cache_read_usd_per_million_tokens": "0.1",
         "cache_write_usd_per_million_tokens": "0.1"
       },
@@ -45079,11 +45830,11 @@
       "features": {
         "supported": [
           "structured_output",
-          "temperature",
-          "tool_calling"
+          "temperature"
         ],
         "unsupported": [
-          "reasoning"
+          "reasoning",
+          "tool_calling"
         ]
       },
       "provider_sources": [
@@ -45177,7 +45928,7 @@
       "lifecycle": "deprecated",
       "context_window_tokens": 131072,
       "max_input_tokens": 120000,
-      "max_output_tokens": 4096,
+      "max_output_tokens": 128000,
       "description": "Popular open Llama workhorse for multilingual chat, coding, and self-hosting",
       "knowledge_cutoff": "2023-12",
       "release_date": "2024-12-06",
@@ -45187,8 +45938,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.59",
-        "output_usd_per_million_tokens": "0.79",
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.32",
         "cache_read_usd_per_million_tokens": "0.065",
         "cache_write_usd_per_million_tokens": "0.299"
       },
@@ -45301,37 +46052,44 @@
       }
     },
     "llama-4-maverick-17b-128e-instruct": {
-      "context_window_tokens": 128000,
-      "max_output_tokens": 4096,
-      "description": "Open multimodal Llama model for strong reasoning and fast responses",
-      "knowledge_cutoff": "2024-02",
-      "release_date": "2025-04-01",
-      "last_updated": "2025-04-01",
+      "context_window_tokens": 524288,
+      "max_output_tokens": 16384,
+      "description": "Open multimodal Llama for strong reasoning with efficient everyday serving",
+      "knowledge_cutoff": "2024-08",
+      "release_date": "2025-04-05",
+      "last_updated": "2025-04-05",
       "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0",
-        "output_usd_per_million_tokens": "0"
+        "input_usd_per_million_tokens": "0.35",
+        "output_usd_per_million_tokens": "1",
+        "cache_read_usd_per_million_tokens": "0.17"
       },
-      "display_name": "Llama 4 Maverick 17b 128e Instruct",
-      "origin": "NVIDIA",
-      "input": [
-        "image",
-        "file"
-      ],
+      "display_name": "Llama 4 Maverick 17B Instruct",
+      "origin": "Meta",
+      "input": {
+        "supported": [
+          "file",
+          "image",
+          "text"
+        ]
+      },
       "features": {
         "supported": [
-          "tool_calling",
           "structured_output",
-          "temperature"
+          "temperature",
+          "tool_calling"
         ],
         "unsupported": [
           "reasoning"
         ]
       },
-      "max_input_tokens": 128000
+      "max_input_tokens": 524288,
+      "provider_sources": [
+        "huggingface"
+      ]
     },
     "llama-4-maverick-17b-instruct": {
       "context_window_tokens": 1048576,
@@ -45407,9 +46165,9 @@
       }
     },
     "llama-4-scout-17b-16e-instruct": {
-      "context_window_tokens": 128000,
-      "max_output_tokens": 8192,
-      "description": "Open multimodal Llama model for long-context analysis and efficient agents",
+      "context_window_tokens": 327680,
+      "max_output_tokens": 16384,
+      "description": "Open Llama with long-context vision for efficient multimodal agents",
       "knowledge_cutoff": "2024-08",
       "release_date": "2025-04-05",
       "last_updated": "2025-04-05",
@@ -45418,10 +46176,10 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.2",
-        "output_usd_per_million_tokens": "0.78"
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.3"
       },
-      "display_name": "Llama 4 Scout 17B 16E Instruct",
+      "display_name": "Llama 4 Scout 17B Instruct",
       "origin": "Meta",
       "input": {
         "supported": [
@@ -45433,14 +46191,17 @@
       "features": {
         "supported": [
           "structured_output",
-          "temperature",
-          "tool_calling"
+          "temperature"
         ],
         "unsupported": [
-          "reasoning"
+          "reasoning",
+          "tool_calling"
         ]
       },
-      "max_input_tokens": 128000
+      "max_input_tokens": 327680,
+      "provider_sources": [
+        "huggingface"
+      ]
     },
     "llama-4-scout-17b-instruct": {
       "context_window_tokens": 131072,
@@ -45504,7 +46265,8 @@
           "structured_output"
         ]
       },
-      "max_input_tokens": 131072
+      "max_input_tokens": 131072,
+      "knowledge_cutoff": "2023-12"
     },
     "llama-guard-4": {
       "context_window_tokens": 131072,
@@ -46059,7 +46821,7 @@
       "max_input_tokens": 0
     },
     "lyria-3-clip-preview": {
-      "context_window_tokens": 1048576,
+      "context_window_tokens": 131072,
       "max_output_tokens": 65536,
       "description": "Music generation model for short 30-second clips, loops, and previews from text or image prompts",
       "release_date": "2026-03-25",
@@ -46092,13 +46854,13 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 1048576,
+      "max_input_tokens": 131072,
       "provider_sources": [
         "google"
       ]
     },
     "lyria-3-pro-preview": {
-      "context_window_tokens": 1048576,
+      "context_window_tokens": 131072,
       "max_output_tokens": 65536,
       "description": "Music generation model for full-length songs from text or images with vocals and structure",
       "release_date": "2026-03-25",
@@ -46131,7 +46893,7 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 1048576,
+      "max_input_tokens": 131072,
       "provider_sources": [
         "google"
       ]
@@ -47523,10 +48285,6 @@
           }
         }
       },
-      "provider_sources": [
-        "huggingface",
-        "xiaomi"
-      ],
       "lifecycle": "deprecated"
     },
     "mimo-v2.5-pro": {
@@ -47583,10 +48341,6 @@
           }
         }
       },
-      "provider_sources": [
-        "huggingface",
-        "xiaomi"
-      ],
       "lifecycle": "deprecated"
     },
     "mimo-v2.5-pro-crof": {
@@ -47713,10 +48467,7 @@
           }
         }
       },
-      "max_input_tokens": 1048576,
-      "provider_sources": [
-        "xiaomi"
-      ]
+      "max_input_tokens": 1048576
     },
     "mimo-v2.5-pro:thinking": {
       "context_window_tokens": 1048576,
@@ -47918,6 +48669,128 @@
         "xiaomi"
       ]
     },
+    "mimo-v2.6-flash-mopd": {
+      "description": "MiMo Flash checkpoint distilled from domain teachers to cut repeated tool calls in agent workflows",
+      "release_date": "2026-09-27",
+      "last_updated": "2026-09-27",
+      "open_weights": true,
+      "display_name": "MiMo-V2.6-Flash-MOPD",
+      "origin": "Xiaomi",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.5",
+        "output_usd_per_million_tokens": "1",
+        "cache_read_usd_per_million_tokens": "0.05"
+      },
+      "provider_sources": [
+        "huggingface"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      },
+      "max_input_tokens": 1048576
+    },
+    "mimo-v2.6-flash-rl": {
+      "description": "MiMo Flash model for multimodal coding agents and long-context automation",
+      "release_date": "2026-09-22",
+      "last_updated": "2026-09-22",
+      "open_weights": true,
+      "display_name": "MiMo-V2.6-Flash",
+      "origin": "Xiaomi",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.14",
+        "output_usd_per_million_tokens": "0.28",
+        "cache_read_usd_per_million_tokens": "0.0028"
+      },
+      "provider_sources": [
+        "huggingface"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      },
+      "max_input_tokens": 1048576
+    },
     "mimo-v2.6-pro": {
       "context_window_tokens": 1048576,
       "max_output_tokens": 131072,
@@ -47958,12 +48831,74 @@
         "xiaomi"
       ]
     },
+    "mimo-v2.6-pro-rl": {
+      "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
+      "release_date": "2026-09-22",
+      "last_updated": "2026-09-22",
+      "open_weights": true,
+      "display_name": "MiMo-V2.6-Pro",
+      "origin": "Xiaomi",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.387",
+        "output_usd_per_million_tokens": "0.783",
+        "cache_read_usd_per_million_tokens": "0.00324"
+      },
+      "provider_sources": [
+        "huggingface"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      },
+      "max_input_tokens": 1048576
+    },
     "mimo-v2.6-pro-ultraspeed": {
       "context_window_tokens": 1048576,
       "max_output_tokens": 131072,
       "description": "MiMo pro model for strong multimodal reasoning and agent execution",
-      "release_date": "2026-09-21",
-      "last_updated": "2026-09-21",
+      "release_date": "2026-09-22",
+      "last_updated": "2026-09-22",
       "open_weights": true,
       "display_name": "MiMo-V2.6-Pro-UltraSpeed",
       "origin": "Xiaomi",
@@ -48247,10 +49182,7 @@
         "supported": [
           "text"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "minimax-m2": {
       "context_window_tokens": 204800,
@@ -48295,7 +49227,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "minimax",
         "minimax-cn"
       ],
@@ -48382,7 +49313,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "minimax",
         "minimax-cn"
       ]
@@ -48881,7 +49811,7 @@
       "lifecycle": "deprecated",
       "context_window_tokens": 1000000,
       "max_input_tokens": 512000,
-      "max_output_tokens": 512000,
+      "max_output_tokens": 524288,
       "description": "MiniMax multimodal model for long-context coding, perception, and agent planning",
       "knowledge_cutoff": "2025-01",
       "release_date": "2026-06-01",
@@ -49122,6 +50052,72 @@
         }
       },
       "knowledge_cutoff": "2025-01"
+    },
+    "minimax-m4": {
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "release_date": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "open_weights": false,
+      "display_name": "MiniMax-M4",
+      "origin": "MiniMax",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "structured_output",
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.8",
+        "output_usd_per_million_tokens": "3.1",
+        "cache_read_usd_per_million_tokens": "0.05"
+      },
+      "provider_sources": [
+        "minimax",
+        "minimax-cn"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1000000
     },
     "minimax-text-01": {
       "context_window_tokens": 1000000,
@@ -50421,9 +51417,9 @@
       "context_window_tokens": 1048576,
       "max_output_tokens": 262144,
       "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
-      "release_date": "2026-10-06",
-      "last_updated": "2026-10-06",
-      "open_weights": false,
+      "release_date": "2026-10-05",
+      "last_updated": "2026-10-05",
+      "open_weights": true,
       "display_name": "Mistral Large 4",
       "origin": "Mistral AI",
       "output_modalities": [
@@ -50565,9 +51561,9 @@
       "max_output_tokens": 262144,
       "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
       "knowledge_cutoff": "2024-11",
-      "release_date": "2026-10-06",
-      "last_updated": "2026-10-06",
-      "open_weights": false,
+      "release_date": "2026-10-05",
+      "last_updated": "2026-10-05",
+      "open_weights": true,
       "output_modalities": [
         "text"
       ],
@@ -50763,8 +51759,8 @@
       "context_window_tokens": 262144,
       "max_output_tokens": 262144,
       "description": "Balanced Mistral model for enterprise assistants, multilingual work, and tools",
-      "release_date": "2026-04-29",
-      "last_updated": "2026-04-29",
+      "release_date": "2026-04-28",
+      "last_updated": "2026-04-28",
       "open_weights": true,
       "output_modalities": [
         "text"
@@ -51104,8 +52100,8 @@
       "context_window_tokens": 262144,
       "max_output_tokens": 262144,
       "description": "Balanced Mistral model for enterprise assistants, multilingual work, and tools",
-      "release_date": "2026-04-29",
-      "last_updated": "2026-04-29",
+      "release_date": "2026-04-28",
+      "last_updated": "2026-04-28",
       "open_weights": true,
       "output_modalities": [
         "text"
@@ -52524,6 +53520,77 @@
       },
       "max_input_tokens": 1048576
     },
+    "muse-ember-1.1": {
+      "description": "Muse Ember 1.1 is Meta's efficient reasoning model for high-volume agent work: tool calls, coding subtasks, routing, extraction, and document and image understanding. It improves agentic task completion over Muse Ember 1.0.",
+      "release_date": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "open_weights": false,
+      "display_name": "Muse Ember 1.1",
+      "origin": "Muse",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 524288,
+      "input": {
+        "supported": [
+          "audio",
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.07",
+        "output_usd_per_million_tokens": "0.35",
+        "cache_read_usd_per_million_tokens": "0.002"
+      },
+      "provider_sources": [
+        "meta"
+      ],
+      "thinking_modes": {
+        "minimal": {
+          "display_name": "Think Minimal",
+          "strategy": "effort",
+          "effort": "minimal"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1048576
+    },
     "muse-glimmer-30b": {
       "context_window_tokens": 131072,
       "max_input_tokens": 131072,
@@ -53010,7 +54077,8 @@
       },
       "provider_sources": [
         "meta"
-      ]
+      ],
+      "lifecycle": "beta"
     },
     "mythomax-l2-13b": {
       "context_window_tokens": 4096,
@@ -55857,7 +56925,7 @@
       "max_input_tokens": 200000,
       "max_output_tokens": 100000,
       "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "knowledge_cutoff": "2024-05",
+      "knowledge_cutoff": "2024-06",
       "release_date": "2025-04-16",
       "last_updated": "2025-04-16",
       "open_weights": false,
@@ -56139,7 +57207,7 @@
       "max_input_tokens": 100000,
       "max_output_tokens": 100000,
       "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-      "knowledge_cutoff": "2024-05",
+      "knowledge_cutoff": "2024-06",
       "release_date": "2025-06-10",
       "last_updated": "2025-06-10",
       "open_weights": false,
@@ -61147,7 +62215,44 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
+    },
+    "qwen-flash-character": {
+      "description": "Fast, low-cost Qwen role-playing model for multilingual character chat",
+      "release_date": "2026-01-13",
+      "last_updated": "2026-01-13",
+      "open_weights": false,
+      "display_name": "Qwen Flash Character",
+      "origin": "Alibaba",
+      "context_window_tokens": 32768,
+      "max_output_tokens": 32768,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "temperature"
+        ],
+        "unsupported": [
+          "reasoning",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.05",
+        "output_usd_per_million_tokens": "0.4",
+        "cache_read_usd_per_million_tokens": "0.01"
+      },
+      "provider_sources": [
+        "alibaba"
+      ],
+      "max_input_tokens": 32768
     },
     "qwen-image": {
       "context_window_tokens": 8192,
@@ -61318,7 +62423,8 @@
       },
       "provider_sources": [
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen-math-plus": {
       "context_window_tokens": 4096,
@@ -61352,9 +62458,6 @@
         ]
       },
       "max_input_tokens": 4096,
-      "provider_sources": [
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-math-turbo": {
@@ -61389,9 +62492,6 @@
         ]
       },
       "max_input_tokens": 4096,
-      "provider_sources": [
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-max": {
@@ -61409,7 +62509,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "1.6",
         "output_usd_per_million_tokens": "6.4",
-        "cache_read_usd_per_million_tokens": "0.79985"
+        "cache_read_usd_per_million_tokens": "0.32"
       },
       "display_name": "Qwen Max",
       "origin": "Alibaba",
@@ -61431,7 +62531,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen-max-2025-01-25": {
       "context_window_tokens": 128000,
@@ -61500,6 +62601,76 @@
         ]
       },
       "max_input_tokens": 131072
+    },
+    "qwen-mt-flash": {
+      "description": "Fast, low-cost translation model across 92 languages with terminology and format control",
+      "release_date": "2025-11-11",
+      "last_updated": "2025-11-11",
+      "open_weights": false,
+      "display_name": "Qwen-MT Flash",
+      "origin": "Alibaba",
+      "context_window_tokens": 16384,
+      "max_output_tokens": 8192,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "temperature"
+        ],
+        "unsupported": [
+          "reasoning",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.16",
+        "output_usd_per_million_tokens": "0.49"
+      },
+      "provider_sources": [
+        "alibaba"
+      ],
+      "max_input_tokens": 16384
+    },
+    "qwen-mt-lite": {
+      "description": "Lightweight translation model across 32 languages for real-time, low-cost use",
+      "release_date": "2025-11-19",
+      "last_updated": "2025-11-19",
+      "open_weights": false,
+      "display_name": "Qwen-MT Lite",
+      "origin": "Alibaba",
+      "context_window_tokens": 16384,
+      "max_output_tokens": 8192,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "temperature"
+        ],
+        "unsupported": [
+          "reasoning",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.12",
+        "output_usd_per_million_tokens": "0.36"
+      },
+      "provider_sources": [
+        "alibaba"
+      ],
+      "max_input_tokens": 16384
     },
     "qwen-mt-plus": {
       "context_window_tokens": 16384,
@@ -61570,10 +62741,6 @@
         ]
       },
       "max_input_tokens": 16384,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-omni-turbo": {
@@ -61612,10 +62779,6 @@
         ]
       },
       "max_input_tokens": 32768,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-omni-turbo-realtime": {
@@ -61653,10 +62816,6 @@
         ]
       },
       "max_input_tokens": 32768,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-plus": {
@@ -61720,7 +62879,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen-plus-2025-07-28": {
       "context_window_tokens": 1000000,
@@ -61826,24 +62986,26 @@
       }
     },
     "qwen-plus-character": {
-      "context_window_tokens": 32768,
-      "max_output_tokens": 4096,
-      "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+      "context_window_tokens": 131072,
+      "max_output_tokens": 32768,
+      "description": "Qwen role-playing model for character chat with consistent personas and empathetic dialogue",
       "knowledge_cutoff": "2024-04",
-      "release_date": "2024-01",
-      "last_updated": "2024-01",
+      "release_date": "2026-01-30",
+      "last_updated": "2026-01-30",
       "open_weights": false,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.115",
-        "output_usd_per_million_tokens": "0.287"
+        "input_usd_per_million_tokens": "0.5",
+        "output_usd_per_million_tokens": "1.4",
+        "cache_read_usd_per_million_tokens": "0.1"
       },
       "display_name": "Qwen Plus Character",
       "origin": "Alibaba",
       "features": {
         "supported": [
+          "structured_output",
           "temperature"
         ],
         "unsupported": [
@@ -61856,8 +63018,9 @@
           "text"
         ]
       },
-      "max_input_tokens": 32768,
+      "max_input_tokens": 131072,
       "provider_sources": [
+        "alibaba",
         "alibaba-cn"
       ]
     },
@@ -61874,7 +63037,8 @@
       ],
       "pricing": {
         "input_usd_per_million_tokens": "0.5",
-        "output_usd_per_million_tokens": "1.4"
+        "output_usd_per_million_tokens": "1.4",
+        "cache_read_usd_per_million_tokens": "0.1"
       },
       "display_name": "Qwen Plus Character (Japanese)",
       "origin": "Alibaba",
@@ -61968,10 +63132,6 @@
           "text"
         ]
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-vl-max": {
@@ -62008,10 +63168,6 @@
         ]
       },
       "max_input_tokens": 131072,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen-vl-max-2025-01-25": {
@@ -62052,8 +63208,8 @@
       }
     },
     "qwen-vl-ocr": {
-      "context_window_tokens": 34096,
-      "max_output_tokens": 4096,
+      "context_window_tokens": 38192,
+      "max_output_tokens": 8192,
       "description": "OCR model for extracting structured text from documents and screenshots",
       "knowledge_cutoff": "2024-04",
       "release_date": "2024-10-28",
@@ -62083,7 +63239,7 @@
           "tool_calling"
         ]
       },
-      "max_input_tokens": 34096,
+      "max_input_tokens": 38192,
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
@@ -62122,10 +63278,6 @@
         ]
       },
       "max_input_tokens": 131072,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen2.5-14b-instruct": {
@@ -62197,19 +63349,19 @@
       "lifecycle": "deprecated"
     },
     "qwen2.5-72b-instruct": {
-      "context_window_tokens": 131072,
+      "context_window_tokens": 32768,
       "max_output_tokens": 8192,
-      "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+      "description": "Large open Qwen2.5 instruction model for chat, coding, math, structured output, and tool use",
       "knowledge_cutoff": "2024-04",
-      "release_date": "2024-09",
-      "last_updated": "2024-09",
+      "release_date": "2024-09-19",
+      "last_updated": "2024-09-19",
       "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1.4",
-        "output_usd_per_million_tokens": "5.6"
+        "input_usd_per_million_tokens": "0.36",
+        "output_usd_per_million_tokens": "0.4"
       },
       "display_name": "Qwen2.5 72B Instruct",
       "origin": "Alibaba",
@@ -62223,13 +63375,16 @@
           "reasoning"
         ]
       },
-      "max_input_tokens": 131072,
+      "max_input_tokens": 32768,
       "input": {
         "supported": [
           "text"
         ]
       },
-      "lifecycle": "deprecated"
+      "lifecycle": "deprecated",
+      "provider_sources": [
+        "huggingface"
+      ]
     },
     "qwen2.5-7b-instruct": {
       "context_window_tokens": 131072,
@@ -62326,7 +63481,7 @@
       "knowledge_cutoff": "2024-04"
     },
     "qwen2.5-coder-32b-instruct": {
-      "context_window_tokens": 131072,
+      "context_window_tokens": 32768,
       "max_input_tokens": 32000,
       "max_output_tokens": 8192,
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
@@ -62338,8 +63493,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.06",
-        "output_usd_per_million_tokens": "0.2",
+        "input_usd_per_million_tokens": "0.66",
+        "output_usd_per_million_tokens": "1",
         "cache_read_usd_per_million_tokens": "0.1003"
       },
       "display_name": "Qwen2.5-Coder-32B-Instruct",
@@ -62347,11 +63502,11 @@
       "features": {
         "supported": [
           "structured_output",
-          "temperature",
-          "tool_calling"
+          "temperature"
         ],
         "unsupported": [
-          "reasoning"
+          "reasoning",
+          "tool_calling"
         ]
       },
       "input": {
@@ -62535,10 +63690,6 @@
         ]
       },
       "max_input_tokens": 32768,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen2.5-vl-32b-instruct": {
@@ -62577,21 +63728,21 @@
       "max_input_tokens": 32000
     },
     "qwen2.5-vl-72b-instruct": {
-      "context_window_tokens": 131072,
+      "context_window_tokens": 128000,
       "max_input_tokens": 120000,
       "max_output_tokens": 8192,
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "knowledge_cutoff": "2024-04",
-      "release_date": "2024-09",
-      "last_updated": "2024-09",
+      "release_date": "2025-01-26",
+      "last_updated": "2025-01-26",
       "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "2.8",
-        "output_usd_per_million_tokens": "8.4",
-        "cache_read_usd_per_million_tokens": "0.025",
+        "input_usd_per_million_tokens": "0.8",
+        "output_usd_per_million_tokens": "1",
+        "cache_read_usd_per_million_tokens": "0.4",
         "cache_write_usd_per_million_tokens": "0.31"
       },
       "display_name": "Qwen2.5-VL 72B Instruct",
@@ -62608,14 +63759,17 @@
       "features": {
         "supported": [
           "structured_output",
-          "temperature",
-          "tool_calling"
+          "temperature"
         ],
         "unsupported": [
-          "reasoning"
+          "reasoning",
+          "tool_calling"
         ]
       },
-      "lifecycle": "deprecated"
+      "lifecycle": "deprecated",
+      "provider_sources": [
+        "huggingface"
+      ]
     },
     "qwen2.5-vl-7b-instruct": {
       "context_window_tokens": 131072,
@@ -62723,7 +63877,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3-coder": {
       "lifecycle": "deprecated",
@@ -62821,15 +63976,15 @@
       "max_output_tokens": 65536,
       "description": "Smaller Qwen coder for efficient local agents and repo-level fixes",
       "knowledge_cutoff": "2025-04",
-      "release_date": "2025-04",
-      "last_updated": "2025-04",
+      "release_date": "2025-07-31",
+      "last_updated": "2025-07-31",
       "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.45",
-        "output_usd_per_million_tokens": "2.25",
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.6",
         "cache_read_usd_per_million_tokens": "0.014",
         "cache_write_usd_per_million_tokens": "0.075",
         "tiers": [
@@ -62865,8 +64020,6 @@
         ]
       },
       "provider_sources": [
-        "alibaba",
-        "alibaba-cn",
         "huggingface"
       ],
       "lifecycle": "deprecated"
@@ -62876,16 +64029,16 @@
       "max_output_tokens": 65536,
       "description": "Open Qwen coding heavyweight for repository reasoning and agentic engineering",
       "knowledge_cutoff": "2025-04",
-      "release_date": "2025-04",
-      "last_updated": "2025-04",
+      "release_date": "2025-07-22",
+      "last_updated": "2025-07-22",
       "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1.5",
-        "output_usd_per_million_tokens": "7.5",
-        "cache_read_usd_per_million_tokens": "1",
+        "input_usd_per_million_tokens": "0.3",
+        "output_usd_per_million_tokens": "1",
+        "cache_read_usd_per_million_tokens": "0.1",
         "tiers": [
           {
             "tier_type": "context",
@@ -62920,8 +64073,6 @@
       },
       "max_input_tokens": 262144,
       "provider_sources": [
-        "alibaba",
-        "alibaba-cn",
         "huggingface"
       ],
       "lifecycle": "deprecated"
@@ -63025,7 +64176,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3-coder-next": {
       "context_window_tokens": 262144,
@@ -63040,9 +64192,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.2",
-        "output_usd_per_million_tokens": "1.5",
-        "cache_read_usd_per_million_tokens": "0.06",
+        "input_usd_per_million_tokens": "0.12",
+        "output_usd_per_million_tokens": "0.8",
+        "cache_read_usd_per_million_tokens": "0.07",
         "cache_write_usd_per_million_tokens": "0"
       },
       "display_name": "Qwen3-Coder-Next",
@@ -63101,10 +64253,6 @@
           "text"
         ]
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3-embedding-0.6b": {
@@ -63247,9 +64395,6 @@
         ]
       },
       "max_input_tokens": 53248,
-      "provider_sources": [
-        "alibaba"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3-max": {
@@ -63304,10 +64449,6 @@
       },
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3-max-2025-09-23": {
@@ -63547,8 +64688,8 @@
       "knowledge_cutoff": "2025-04"
     },
     "qwen3-next-80b-a3b-instruct": {
-      "context_window_tokens": 131072,
-      "max_input_tokens": 131072,
+      "context_window_tokens": 262144,
+      "max_input_tokens": 262144,
       "max_output_tokens": 32768,
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "knowledge_cutoff": "2025-04",
@@ -63559,12 +64700,12 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.5",
-        "output_usd_per_million_tokens": "2",
+        "input_usd_per_million_tokens": "0.09",
+        "output_usd_per_million_tokens": "1.1",
         "cache_read_usd_per_million_tokens": "0.05",
         "cache_write_usd_per_million_tokens": "0.05875"
       },
-      "display_name": "Qwen3-Next 80B-A3B Instruct",
+      "display_name": "Qwen3-Next-80B-A3B-Instruct",
       "origin": "Alibaba",
       "input": {
         "supported": [
@@ -63599,8 +64740,6 @@
         }
       },
       "provider_sources": [
-        "alibaba",
-        "alibaba-cn",
         "huggingface"
       ],
       "lifecycle": "deprecated"
@@ -63647,10 +64786,6 @@
           "effort": "high"
         }
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3-next-80b-a3b-thinking-fast": {
@@ -63814,7 +64949,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3-omni-flash-realtime": {
       "context_window_tokens": 65536,
@@ -63852,10 +64988,6 @@
         ]
       },
       "max_input_tokens": 65536,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3-reranker-0.6b": {
@@ -63988,14 +65120,10 @@
         }
       },
       "max_input_tokens": 131072,
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3-vl-235b-a22b-instruct": {
-      "context_window_tokens": 131072,
+      "context_window_tokens": 262144,
       "max_input_tokens": 128000,
       "max_output_tokens": 32768,
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -64007,8 +65135,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.3",
-        "output_usd_per_million_tokens": "1.5",
+        "input_usd_per_million_tokens": "0.2",
+        "output_usd_per_million_tokens": "0.88",
         "cache_read_usd_per_million_tokens": "0.11",
         "cache_write_usd_per_million_tokens": "0.2625"
       },
@@ -64077,10 +65205,7 @@
           "strategy": "effort",
           "effort": "high"
         }
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "qwen3-vl-30b-a3b": {
       "context_window_tokens": 131072,
@@ -64129,13 +65254,12 @@
         }
       },
       "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
+        "alibaba"
       ],
       "lifecycle": "deprecated"
     },
     "qwen3-vl-30b-a3b-instruct": {
-      "context_window_tokens": 131072,
+      "context_window_tokens": 262144,
       "max_output_tokens": 32768,
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "knowledge_cutoff": "2025-03-31",
@@ -64146,8 +65270,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.2",
-        "output_usd_per_million_tokens": "0.7"
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.6"
       },
       "display_name": "Qwen3 VL 30B A3B Instruct",
       "origin": "Alibaba",
@@ -64169,7 +65293,7 @@
           "reasoning"
         ]
       },
-      "max_input_tokens": 131072,
+      "max_input_tokens": 262144,
       "provider_sources": [
         "huggingface"
       ]
@@ -64288,38 +65412,45 @@
       "knowledge_cutoff": "2025-09"
     },
     "qwen3-vl-8b-instruct": {
-      "context_window_tokens": 131072,
+      "context_window_tokens": 262144,
       "max_output_tokens": 32768,
-      "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-      "release_date": "2025-10-14",
-      "last_updated": "2025-10-14",
-      "open_weights": false,
+      "description": "Compact open vision-language model for image and video understanding, documents, and visual agents",
+      "release_date": "2025-10-15",
+      "last_updated": "2025-10-15",
+      "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.117",
-        "output_usd_per_million_tokens": "0.455"
+        "input_usd_per_million_tokens": "0.25",
+        "output_usd_per_million_tokens": "0.75",
+        "cache_read_usd_per_million_tokens": "0.12"
       },
-      "display_name": "Qwen: Qwen3 VL 8B Instruct",
+      "display_name": "Qwen3 VL 8B Instruct",
       "origin": "Alibaba",
-      "input": [
-        "image",
-        "file",
-        "video"
-      ],
+      "input": {
+        "supported": [
+          "file",
+          "image",
+          "text",
+          "video"
+        ]
+      },
       "features": {
         "supported": [
-          "tool_calling",
           "structured_output",
-          "temperature"
+          "temperature",
+          "tool_calling"
         ],
         "unsupported": [
           "reasoning"
         ]
       },
-      "max_input_tokens": 131072,
-      "knowledge_cutoff": "2025-09"
+      "max_input_tokens": 262144,
+      "knowledge_cutoff": "2025-09",
+      "provider_sources": [
+        "huggingface"
+      ]
     },
     "qwen3-vl-8b-thinking": {
       "context_window_tokens": 131072,
@@ -64528,7 +65659,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3-vl-thinking": {
       "context_window_tokens": 131072,
@@ -64595,20 +65727,20 @@
       "knowledge_cutoff": "2025-03-31"
     },
     "qwen3.14b": {
-      "context_window_tokens": 131072,
-      "max_input_tokens": 41000,
-      "max_output_tokens": 8192,
-      "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+      "context_window_tokens": 40960,
+      "max_input_tokens": 40960,
+      "max_output_tokens": 32768,
+      "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
       "knowledge_cutoff": "2025-04",
-      "release_date": "2025-04",
-      "last_updated": "2025-04",
+      "release_date": "2025-04-28",
+      "last_updated": "2025-04-28",
       "open_weights": true,
       "output_modalities": [
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.35",
-        "output_usd_per_million_tokens": "1.4",
+        "input_usd_per_million_tokens": "0.12",
+        "output_usd_per_million_tokens": "0.24",
         "cache_read_usd_per_million_tokens": "0.04"
       },
       "display_name": "Qwen3 14B",
@@ -64642,8 +65774,7 @@
         ]
       },
       "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
+        "huggingface"
       ],
       "lifecycle": "deprecated"
     },
@@ -64780,11 +65911,6 @@
           }
         }
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn",
-        "huggingface"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3.235b-a22b-2507": {
@@ -64890,8 +66016,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.855",
-        "output_usd_per_million_tokens": "2.565",
+        "input_usd_per_million_tokens": "0.09",
+        "output_usd_per_million_tokens": "0.55",
         "cache_read_usd_per_million_tokens": "0.018",
         "cache_write_usd_per_million_tokens": "1.2"
       },
@@ -65009,10 +66135,7 @@
         "supported": [
           "text"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "qwen3.235b-a22b-thinking-2507-fast": {
       "lifecycle": "deprecated",
@@ -65157,9 +66280,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.09",
+        "input_usd_per_million_tokens": "0.1",
         "output_usd_per_million_tokens": "0.3",
-        "cache_read_usd_per_million_tokens": "0.01",
+        "cache_read_usd_per_million_tokens": "0.1",
         "cache_write_usd_per_million_tokens": "0.125"
       },
       "display_name": "Qwen3 30B-A3B Instruct 2507",
@@ -65235,13 +66358,13 @@
       }
     },
     "qwen3.32b": {
-      "context_window_tokens": 131072,
-      "max_input_tokens": 41000,
+      "context_window_tokens": 40960,
+      "max_input_tokens": 40960,
       "max_output_tokens": 16384,
       "description": "Dense open Qwen model for self-hosted chat, reasoning, and coding",
       "knowledge_cutoff": "2025-04",
-      "release_date": "2025-04",
-      "last_updated": "2025-04",
+      "release_date": "2025-04-28",
+      "last_updated": "2025-04-28",
       "open_weights": true,
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
@@ -65249,8 +66372,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.7",
-        "output_usd_per_million_tokens": "2.8",
+        "input_usd_per_million_tokens": "0.08",
+        "output_usd_per_million_tokens": "0.28",
         "cache_read_usd_per_million_tokens": "0.05",
         "cache_write_usd_per_million_tokens": "0.125"
       },
@@ -65287,8 +66410,6 @@
         }
       },
       "provider_sources": [
-        "alibaba",
-        "alibaba-cn",
         "huggingface"
       ],
       "lifecycle": "deprecated"
@@ -65514,8 +66635,9 @@
       },
       "provider_sources": [
         "alibaba",
-        "huggingface"
-      ]
+        "alibaba-cn"
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3.5-122b-a10b-nvfp4": {
       "context_window_tokens": 256144,
@@ -65656,8 +66778,10 @@
       },
       "provider_sources": [
         "alibaba",
+        "alibaba-cn",
         "huggingface"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3.5-27b:thinking": {
       "context_window_tokens": 260096,
@@ -65807,8 +66931,10 @@
       },
       "provider_sources": [
         "alibaba",
+        "alibaba-cn",
         "huggingface"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3.5-35b-a3b:thinking": {
       "context_window_tokens": 260096,
@@ -66113,9 +67239,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.17",
-        "output_usd_per_million_tokens": "0.25",
-        "cache_read_usd_per_million_tokens": "0.008",
+        "input_usd_per_million_tokens": "0.085",
+        "output_usd_per_million_tokens": "0.125",
+        "cache_read_usd_per_million_tokens": "0.0765",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",
@@ -66297,7 +67423,8 @@
       "provider_sources": [
         "alibaba",
         "alibaba-cn"
-      ]
+      ],
+      "lifecycle": "deprecated"
     },
     "qwen3.5-flash-02-23": {
       "context_window_tokens": 1000000,
@@ -66390,19 +67517,20 @@
       "knowledge_cutoff": "2025-04"
     },
     "qwen3.5-omni-flash": {
-      "context_window_tokens": 49152,
-      "max_input_tokens": 49152,
-      "max_output_tokens": 16384,
-      "description": "Omni-modal model for text, vision, audio, and multimodal agent tasks",
+      "context_window_tokens": 262144,
+      "max_input_tokens": 196608,
+      "max_output_tokens": 65536,
+      "description": "Faster, lower-cost Qwen3.5 omni model for text, image, audio and video understanding with text and speech output",
       "release_date": "2026-03-30",
       "last_updated": "2026-03-30",
       "open_weights": false,
       "output_modalities": [
-        "text"
+        "text",
+        "audio"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0",
-        "output_usd_per_million_tokens": "0"
+        "input_usd_per_million_tokens": "0.4",
+        "output_usd_per_million_tokens": "2.2"
       },
       "display_name": "Qwen3.5 Omni Flash",
       "origin": "Alibaba",
@@ -66418,26 +67546,34 @@
       "features": {
         "unsupported": [
           "reasoning",
-          "structured_output",
+          "structured_output"
+        ],
+        "supported": [
+          "temperature",
           "tool_calling"
         ]
       },
-      "knowledge_cutoff": "2025-04"
+      "knowledge_cutoff": "2025-04",
+      "provider_sources": [
+        "alibaba",
+        "alibaba-cn"
+      ]
     },
     "qwen3.5-omni-plus": {
-      "context_window_tokens": 983616,
-      "max_input_tokens": 983616,
+      "context_window_tokens": 262144,
+      "max_input_tokens": 196608,
       "max_output_tokens": 65536,
-      "description": "Omni-modal model for text, vision, audio, and multimodal agent tasks",
+      "description": "Qwen3.5 omni model for text, image, audio and video understanding with text and speech output",
       "release_date": "2026-03-30",
       "last_updated": "2026-03-30",
       "open_weights": false,
       "output_modalities": [
-        "text"
+        "text",
+        "audio"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0",
-        "output_usd_per_million_tokens": "0"
+        "input_usd_per_million_tokens": "1.4",
+        "output_usd_per_million_tokens": "8.3"
       },
       "display_name": "Qwen3.5 Omni Plus",
       "origin": "Alibaba",
@@ -66452,12 +67588,19 @@
       },
       "features": {
         "unsupported": [
-          "reasoning",
+          "reasoning"
+        ],
+        "supported": [
           "structured_output",
+          "temperature",
           "tool_calling"
         ]
       },
-      "knowledge_cutoff": "2025-04"
+      "knowledge_cutoff": "2025-04",
+      "provider_sources": [
+        "alibaba",
+        "alibaba-cn"
+      ]
     },
     "qwen3.5-plus": {
       "lifecycle": "deprecated",
@@ -66476,13 +67619,14 @@
         "input_usd_per_million_tokens": "0.4",
         "output_usd_per_million_tokens": "2.4",
         "cache_read_usd_per_million_tokens": "0",
-        "cache_write_usd_per_million_tokens": "0",
+        "cache_write_usd_per_million_tokens": "0.5",
         "tiers": [
           {
             "tier_type": "context",
             "size_tokens": 256000,
             "input_usd_per_million_tokens": "0.5",
-            "output_usd_per_million_tokens": "3"
+            "output_usd_per_million_tokens": "3",
+            "cache_write_usd_per_million_tokens": "0.625"
           }
         ]
       },
@@ -66750,6 +67894,7 @@
       "knowledge_cutoff": "2025-04",
       "provider_sources": [
         "alibaba",
+        "alibaba-cn",
         "huggingface"
       ]
     },
@@ -66910,6 +68055,7 @@
       },
       "provider_sources": [
         "alibaba",
+        "alibaba-cn",
         "huggingface"
       ]
     },
@@ -67158,10 +68304,6 @@
           }
         }
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen3.6-plus": {
@@ -67453,7 +68595,7 @@
     "qwen3.7-plus": {
       "context_window_tokens": 1000000,
       "max_input_tokens": 991808,
-      "max_output_tokens": 64000,
+      "max_output_tokens": 131072,
       "description": "Multimodal Qwen workhorse for long-context agents, visual inputs, and coding",
       "knowledge_cutoff": "2025-04",
       "release_date": "2026-06-02",
@@ -67465,18 +68607,18 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.4",
-        "output_usd_per_million_tokens": "1.6",
-        "cache_read_usd_per_million_tokens": "0.08",
-        "cache_write_usd_per_million_tokens": "0.5",
+        "input_usd_per_million_tokens": "0.276",
+        "output_usd_per_million_tokens": "1.101",
+        "cache_read_usd_per_million_tokens": "0.056",
+        "cache_write_usd_per_million_tokens": "0.344",
         "tiers": [
           {
             "tier_type": "context",
             "size_tokens": 256000,
-            "input_usd_per_million_tokens": "1.2",
-            "output_usd_per_million_tokens": "4.8",
-            "cache_read_usd_per_million_tokens": "0.24",
-            "cache_write_usd_per_million_tokens": "1.5"
+            "input_usd_per_million_tokens": "0.826",
+            "output_usd_per_million_tokens": "3.301",
+            "cache_read_usd_per_million_tokens": "0.166",
+            "cache_write_usd_per_million_tokens": "1.032"
           }
         ]
       },
@@ -67566,7 +68708,7 @@
       }
     },
     "qwen3.8-2.4t-a95b": {
-      "context_window_tokens": 262144,
+      "context_window_tokens": 1000000,
       "max_output_tokens": 131072,
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "release_date": "2026-08-12",
@@ -67576,9 +68718,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "2.5",
-        "output_usd_per_million_tokens": "6.25",
-        "cache_read_usd_per_million_tokens": "0.2"
+        "input_usd_per_million_tokens": "2",
+        "output_usd_per_million_tokens": "6",
+        "cache_read_usd_per_million_tokens": "0.25"
       },
       "display_name": "Qwen3.8 2.4T A95B",
       "origin": "Alibaba",
@@ -67624,8 +68766,8 @@
       ]
     },
     "qwen3.8-27b": {
-      "context_window_tokens": 262144,
-      "max_output_tokens": 32768,
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 131072,
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "release_date": "2026-08-14",
       "last_updated": "2026-08-14",
@@ -67636,8 +68778,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.4",
-        "output_usd_per_million_tokens": "3"
+        "input_usd_per_million_tokens": "0.04",
+        "output_usd_per_million_tokens": "1.35",
+        "cache_read_usd_per_million_tokens": "0.018"
       },
       "input": {
         "supported": [
@@ -67675,7 +68818,7 @@
           "effort": "xhigh"
         }
       },
-      "max_input_tokens": 262144,
+      "max_input_tokens": 1000000,
       "provider_sources": [
         "huggingface"
       ]
@@ -67695,10 +68838,10 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.15",
-        "output_usd_per_million_tokens": "0.47",
-        "cache_read_usd_per_million_tokens": "0.016",
-        "cache_write_usd_per_million_tokens": "0.2"
+        "input_usd_per_million_tokens": "0.113",
+        "output_usd_per_million_tokens": "0.382",
+        "cache_read_usd_per_million_tokens": "0.014",
+        "cache_write_usd_per_million_tokens": "0.177"
       },
       "input": {
         "supported": [
@@ -67737,6 +68880,60 @@
         "alibaba",
         "alibaba-cn"
       ]
+    },
+    "qwen3.8-flash-next": {
+      "lifecycle": "deprecated",
+      "description": "Open-weight experimental preview of the Qwen4 architecture: hybrid-attention MoE (125B total, 6B active) with vision encoder for coding, agent tasks, and image and video understanding",
+      "release_date": "2026-08-27",
+      "last_updated": "2026-08-27",
+      "open_weights": true,
+      "display_name": "Qwen3.8 Flash Next",
+      "origin": "Alibaba",
+      "context_window_tokens": 262144,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.5",
+        "cache_read_usd_per_million_tokens": "0.03"
+      },
+      "provider_sources": [
+        "huggingface"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      },
+      "max_input_tokens": 262144
     },
     "qwen3.8-max": {
       "context_window_tokens": 1000000,
@@ -68017,11 +69214,6 @@
           "text"
         ]
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn",
-        "huggingface"
-      ],
       "lifecycle": "deprecated"
     },
     "qwen35.122b-a10b": {
@@ -68220,6 +69412,132 @@
       "max_input_tokens": 262144,
       "knowledge_cutoff": "2025-04"
     },
+    "qwen4-max": {
+      "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
+      "release_date": "2026-11-16",
+      "last_updated": "2026-11-16",
+      "open_weights": false,
+      "display_name": "Qwen4 Max",
+      "origin": "Alibaba",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "1.413",
+        "output_usd_per_million_tokens": "4.24",
+        "cache_read_usd_per_million_tokens": "0.071",
+        "cache_write_usd_per_million_tokens": "1.767"
+      },
+      "provider_sources": [
+        "alibaba",
+        "alibaba-cn"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      },
+      "max_input_tokens": 1000000
+    },
+    "qwen4.35b-a3b": {
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "release_date": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "open_weights": true,
+      "display_name": "Qwen4 35B-A3B",
+      "origin": "Alibaba",
+      "context_window_tokens": 1000000,
+      "max_input_tokens": 991808,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "0.06",
+        "output_usd_per_million_tokens": "0.36",
+        "cache_read_usd_per_million_tokens": "0.003",
+        "cache_write_usd_per_million_tokens": "0.075"
+      },
+      "provider_sources": [
+        "alibaba",
+        "alibaba-cn",
+        "huggingface"
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      }
+    },
     "qwenlong-l1-32b": {
       "context_window_tokens": 128000,
       "max_input_tokens": 128000,
@@ -68348,10 +69666,6 @@
           "effort": "high"
         }
       },
-      "provider_sources": [
-        "alibaba",
-        "alibaba-cn"
-      ],
       "lifecycle": "deprecated"
     },
     "ray2": {
@@ -70898,10 +72212,79 @@
           "text"
         ]
       },
-      "max_input_tokens": 32768,
+      "max_input_tokens": 32768
+    },
+    "solar-mini-4-5": {
+      "description": "Upstage's cost-efficient compact model for agentic use",
+      "knowledge_cutoff": "2026-08",
+      "release_date": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "open_weights": false,
+      "display_name": "Solar Mini 4.5",
+      "origin": "Upstage",
+      "context_window_tokens": 524288,
+      "max_output_tokens": 131072,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.4",
+        "cache_read_usd_per_million_tokens": "0.01"
+      },
       "provider_sources": [
         "upstage"
-      ]
+      ],
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "minimal": {
+          "display_name": "Think Minimal",
+          "strategy": "effort",
+          "effort": "minimal"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 524288
     },
     "solar-mini4": {
       "description": "Upstage's compact, cost-efficient model for agentic use",
@@ -71041,10 +72424,7 @@
           "strategy": "effort",
           "effort": "high"
         }
-      },
-      "provider_sources": [
-        "upstage"
-      ]
+      }
     },
     "solar-pro3": {
       "context_window_tokens": 131072,
@@ -71093,10 +72473,7 @@
           "strategy": "effort",
           "effort": "high"
         }
-      },
-      "provider_sources": [
-        "upstage"
-      ]
+      }
     },
     "solar-pro4": {
       "context_window_tokens": 524288,
@@ -71208,7 +72585,7 @@
       "max_output_tokens": 4096,
       "description": "Fast web-grounded Sonar for current answers, citations, and lightweight retrieval",
       "knowledge_cutoff": "2025-09-01",
-      "release_date": "2024-01-01",
+      "release_date": "2025-01-21",
       "last_updated": "2025-09-01",
       "open_weights": false,
       "output_modalities": [
@@ -71311,7 +72688,7 @@
       "max_output_tokens": 8192,
       "description": "Deeper Sonar search model with broader retrieval and stronger synthesis",
       "knowledge_cutoff": "2025-09-01",
-      "release_date": "2024-01-01",
+      "release_date": "2025-01-21",
       "last_updated": "2025-09-01",
       "open_weights": false,
       "output_modalities": [
@@ -71751,6 +73128,45 @@
       },
       "lifecycle": "deprecated"
     },
+    "step-1o-turbo-vision": {
+      "description": "Fast StepFun vision model for image and video understanding with text output",
+      "release_date": "2025-01-21",
+      "last_updated": "2025-01-21",
+      "open_weights": false,
+      "display_name": "Step-1o Turbo Vision",
+      "origin": "StepFun",
+      "context_window_tokens": 32768,
+      "max_output_tokens": 32768,
+      "input": {
+        "supported": [
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "temperature",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "reasoning"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.36",
+        "output_usd_per_million_tokens": "1.15",
+        "cache_read_usd_per_million_tokens": "0.07"
+      },
+      "provider_sources": [
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "max_input_tokens": 32768
+    },
     "step-2-16k": {
       "context_window_tokens": 16384,
       "max_input_tokens": 16384,
@@ -72037,7 +73453,7 @@
       "context_window_tokens": 256000,
       "max_input_tokens": 256000,
       "max_output_tokens": 256000,
-      "description": "StepFun flash lane for quick multimodal reasoning and coding assistance",
+      "description": "StepFun flash lane for quick reasoning and coding assistance",
       "knowledge_cutoff": "2025-01",
       "release_date": "2026-01-29",
       "last_updated": "2026-02-13",
@@ -72082,7 +73498,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "stepfun",
         "stepfun-ai"
       ]
@@ -72091,11 +73506,11 @@
       "context_window_tokens": 256000,
       "max_input_tokens": 256000,
       "max_output_tokens": 256000,
-      "description": "StepFun flash model for efficient multimodal reasoning, coding, and tool use",
+      "description": "StepFun flash model for efficient reasoning, coding, and tool use",
       "knowledge_cutoff": "2025-01",
       "release_date": "2026-04-02",
       "last_updated": "2026-04-02",
-      "open_weights": true,
+      "open_weights": false,
       "assistant_reasoning_interleaved": true,
       "assistant_reasoning_field": "reasoning_content",
       "output_modalities": [
@@ -72195,7 +73610,6 @@
         }
       },
       "provider_sources": [
-        "huggingface",
         "stepfun",
         "stepfun-ai"
       ]
@@ -72234,6 +73648,73 @@
         "on": {
           "display_name": "Thinking",
           "strategy": "request_only"
+        }
+      }
+    },
+    "step-5": {
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "release_date": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "open_weights": false,
+      "display_name": "Step 5",
+      "origin": "StepFun",
+      "context_window_tokens": 1000000,
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 65536,
+      "input": {
+        "supported": [
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "1",
+        "output_usd_per_million_tokens": "2.7",
+        "cache_read_usd_per_million_tokens": "0.1"
+      },
+      "provider_sources": [
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
         }
       }
     },
@@ -72386,9 +73867,9 @@
       },
       "max_input_tokens": 0,
       "provider_sources": [
-        "stepfun",
-        "stepfun-ai"
-      ]
+        "stepfun"
+      ],
+      "lifecycle": "deprecated"
     },
     "stepaudio-2.5-asr": {
       "context_window_tokens": 0,
@@ -74704,7 +76185,7 @@
       ],
       "pricing": {
         "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.4",
+        "output_usd_per_million_tokens": "0.3",
         "cache_read_usd_per_million_tokens": "0.011"
       },
       "display_name": "Voxtral Small",
@@ -74744,7 +76225,7 @@
       ],
       "pricing": {
         "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.4"
+        "output_usd_per_million_tokens": "0.3"
       },
       "display_name": "Voxtral Small (latest)",
       "origin": "Mistral AI",

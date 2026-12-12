@@ -3,8 +3,8 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "32e77823e43dd1d5fcf7df7ba5b3c3e8f877a0328357b2cbf25deb2ff012828b",
-    "record_count": 326
+    "sha256": "97bc33badd61db42c29e433d07f7479d2fd12eb0e783f1a22035733eb91314a3",
+    "record_count": 330
   },
   "scope": "configured_route_limit_cap",
   "records": [
@@ -265,8 +265,8 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
-        "release_date": "2026-06-13",
-        "last_updated": "2026-06-13",
+        "release_date": "2026-06-16",
+        "last_updated": "2026-06-16",
         "modalities": {
           "input": [
             "text"
@@ -522,7 +522,7 @@
       "raw": {
         "id": "cline-pass/kimi-k3",
         "name": "Kimi K3",
-        "description": "Multimodal Kimi model with 1M context and toggleable max-effort thinking for long-horizon agent work",
+        "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
         "family": "kimi",
         "attachment": true,
         "reasoning": true,
@@ -620,109 +620,6 @@
           "cache_write": 2
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
-      }
-    },
-    {
-      "canonical_model_id": "mimo-v2.5",
-      "route_id": "cline-pass/mimo-v2.5",
-      "provider": "cline-pass",
-      "source_id": "cline-pass/mimo-v2.5",
-      "scope": "models.dev_route_limit_cap",
-      "priority": 70,
-      "fields": {
-        "context_window_tokens": 1048576,
-        "max_output_tokens": 131072
-      },
-      "raw": {
-        "id": "cline-pass/mimo-v2.5",
-        "name": "MiMo-V2.5",
-        "description": "Open MiMo model for multimodal coding agents and long-context automation",
-        "family": "mimo",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "tool_call": true,
-        "temperature": true,
-        "knowledge": "2024-12",
-        "release_date": "2026-04-22",
-        "last_updated": "2026-04-22",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "audio",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.14,
-          "output": 0.28,
-          "cache_read": 0.0028
-        },
-        "canonical_model_id": "xiaomi/mimo-v2.5"
-      }
-    },
-    {
-      "canonical_model_id": "mimo-v2.5-pro",
-      "route_id": "cline-pass/mimo-v2.5-pro",
-      "provider": "cline-pass",
-      "source_id": "cline-pass/mimo-v2.5-pro",
-      "scope": "models.dev_route_limit_cap",
-      "priority": 70,
-      "fields": {
-        "context_window_tokens": 1048576,
-        "max_output_tokens": 131072
-      },
-      "raw": {
-        "id": "cline-pass/mimo-v2.5-pro",
-        "name": "MiMo-V2.5-Pro",
-        "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-        "family": "mimo-pro",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "tool_call": true,
-        "temperature": true,
-        "knowledge": "2024-12",
-        "release_date": "2026-04-22",
-        "last_updated": "2026-04-22",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 1.74,
-          "output": 3.48,
-          "cache_read": 0.0145
-        },
-        "canonical_model_id": "xiaomi/mimo-v2.5-pro"
       }
     },
     {
@@ -850,7 +747,7 @@
       "priority": 70,
       "fields": {
         "context_window_tokens": 1048576,
-        "max_output_tokens": 512000
+        "max_output_tokens": 524288
       },
       "raw": {
         "id": "cline-pass/minimax-m3",
@@ -881,7 +778,7 @@
         "open_weights": true,
         "limit": {
           "context": 1048576,
-          "output": 512000
+          "output": 524288
         },
         "cost": {
           "input": 0.3,
@@ -1067,7 +964,7 @@
       "priority": 70,
       "fields": {
         "context_window_tokens": 1000000,
-        "max_output_tokens": 64000
+        "max_output_tokens": 131072
       },
       "raw": {
         "id": "cline-pass/qwen3.7-plus",
@@ -1083,7 +980,6 @@
         ],
         "tool_call": true,
         "temperature": true,
-        "knowledge": "2025-04",
         "release_date": "2026-06-02",
         "last_updated": "2026-06-02",
         "modalities": {
@@ -1099,7 +995,7 @@
         "open_weights": false,
         "limit": {
           "context": 1000000,
-          "output": 64000
+          "output": 131072
         },
         "cost": {
           "input": 0.4,

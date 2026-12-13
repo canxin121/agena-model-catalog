@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "19ff37ad87f55a22daed67eb35d77332980242f5641266f76563b8e9335c77c2",
+    "sha256": "3d450d5365028602abf83447359fcd6784491adcca3f47290dd4c25901aea1cf",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -8019,8 +8019,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0069,
-          "output": 2.61
+          "input": 0.5625,
+          "output": 1.8,
+          "cache_read": 0.105
         },
         "canonical_model_id": "zhipuai/glm-5.2"
       }
@@ -17370,8 +17371,8 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.12,
+          "input": 0.1,
+          "output": 0.28,
           "cache_read": 0.04
         },
         "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
@@ -22246,9 +22247,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.083,
+          "output": 0.122,
+          "cache_read": 0.075
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -22972,9 +22973,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.2,
-          "cache_read": 0.1
+          "input": 0.32,
+          "output": 3.2
         },
         "canonical_model_id": "alibaba/qwen3.6-27b"
       }

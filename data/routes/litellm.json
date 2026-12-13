@@ -3,9 +3,9 @@
   "source": {
     "id": "litellm",
     "status": "current",
-    "sha256": "f4277e6bb6d4f0295ee6824db69e615fb7eac9a6cff9582ab1041b396fbd7736",
-    "record_count": 7501,
-    "retrieved_at": "2026-12-12T03:09:06+00:00"
+    "sha256": "2f9ea8b298344c6878e44f5c3c9bceaaaeb75762986e44d5957002015864be63",
+    "record_count": 7502,
+    "retrieved_at": "2026-12-13T09:06:23+00:00"
   },
   "scope": "provider_route_reference",
   "records": [
@@ -201382,7 +201382,8 @@
         "input_cost_per_token": 1.5e-07,
         "litellm_provider": "mistral",
         "max_input_tokens": 8192,
-        "mode": "embedding"
+        "mode": "embedding",
+        "supports_embedding_dimensions": true
       }
     },
     {
@@ -201409,7 +201410,8 @@
         "input_cost_per_token": 1.5e-07,
         "litellm_provider": "mistral",
         "max_input_tokens": 8192,
-        "mode": "embedding"
+        "mode": "embedding",
+        "supports_embedding_dimensions": true
       }
     },
     {
@@ -245326,6 +245328,42 @@
         "supports_reasoning": true,
         "supports_response_schema": true,
         "supports_tool_choice": true
+      }
+    },
+    {
+      "route_id": "resetdata/deepseek/deepseek-v4.1-flash",
+      "provider": "resetdata",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "deepseek-v4.1-flash",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "input_usd_per_million_tokens": "0.1446",
+        "output_usd_per_million_tokens": "0.5784",
+        "cache_read_usd_per_million_tokens": "0.002905",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.resetdata.ai/models/overview"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 2.905e-09,
+        "input_cost_per_token": 1.446e-07,
+        "litellm_provider": "resetdata",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "mode": "chat",
+        "output_cost_per_token": 5.784e-07,
+        "source": "https://docs.resetdata.ai/models/overview",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
       }
     },
     {

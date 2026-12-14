@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "6f0cd9c7cb8a927cde49ae5da2b4871963fe9e30f4dc297daf3452c69ed42c93",
+      "snapshot_sha256": "1027cd63a0d1431a81eee1d9c62561f3b69e3144061f46e7e62210a354311d67",
       "snapshot_record_count": 330
     },
     {
@@ -74,9 +74,9 @@
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "efdbb841b60849b5251168bb034b321bbbba5b567b7528df490bb8fdf1f97999",
-      "snapshot_record_count": 466,
-      "last_successful_retrieval": "2026-12-14T00:54:04+00:00"
+      "snapshot_sha256": "5a2cc3ea3fa3c9495518114c1dbd558cc3a10fe18080e8abf3d0e6d00c944d6c",
+      "snapshot_record_count": 469,
+      "last_successful_retrieval": "2026-12-14T19:13:37+00:00"
     },
     {
       "id": "litellm",
@@ -94,9 +94,9 @@
       "published_snapshot": "data/routes/litellm.json",
       "selection": "route-level price and limit cross-check; no global fallback without explicit route mapping",
       "snapshot_status": "current",
-      "snapshot_sha256": "2f9ea8b298344c6878e44f5c3c9bceaaaeb75762986e44d5957002015864be63",
+      "snapshot_sha256": "f15a6754e80b4ad3710002bd04992e54934dd6906a7f6717afb1c2bb2d53ce67",
       "snapshot_record_count": 7502,
-      "last_successful_retrieval": "2026-12-13T09:06:23+00:00"
+      "last_successful_retrieval": "2026-12-14T19:13:37+00:00"
     },
     {
       "id": "codex-client",
@@ -132,14 +132,14 @@
     }
   ],
   "route_record_counts": {
-    "models.dev_allowlisted_observations": 400,
-    "models.dev_exact_id_fallback_candidates": 740,
+    "models.dev_allowlisted_observations": 403,
+    "models.dev_exact_id_fallback_candidates": 739,
     "models.dev_route_limit_caps": 19,
-    "openrouter": 466,
+    "openrouter": 469,
     "litellm": 7502
   },
   "artifact_record_counts": {
     "huggingface": 1024
   },
-  "model_provenance_count": 1938
+  "model_provenance_count": 1940
 }

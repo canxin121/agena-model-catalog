@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "6f0cd9c7cb8a927cde49ae5da2b4871963fe9e30f4dc297daf3452c69ed42c93",
+    "sha256": "1027cd63a0d1431a81eee1d9c62561f3b69e3144061f46e7e62210a354311d67",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -29158,68 +29158,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "tencent-tokenhub",
-        "source_id": "mimo-v2.5-pro",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "mimo-v2.5-pro",
-        "name": "MiMo-V2.5-Pro",
-        "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-        "family": "mimo-pro",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2024-12",
-        "release_date": "2026-04-22",
-        "last_updated": "2026-04-22",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.435,
-          "output": 0.87,
-          "cache_read": 0.0036
-        },
-        "canonical_model_id": "xiaomi/mimo-v2.5-pro"
-      }
-    },
-    {
-      "catalog_model_id": "mimo-v2.5-pro",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "tokenharbor",
         "source_id": "mimo-v2.5-pro",
         "priority": 20,
@@ -33690,9 +33628,9 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.24,
-          "cache_read": 0.015
+          "input": 0.069,
+          "output": 0.276,
+          "cache_read": 0.01725
         },
         "canonical_model_id": "amazon/nova-lite"
       }
@@ -33852,9 +33790,9 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.14,
-          "cache_read": 0.00875
+          "input": 0.04,
+          "output": 0.16,
+          "cache_read": 0.01
         },
         "canonical_model_id": "amazon/nova-micro"
       }
@@ -34017,9 +33955,9 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.8,
-          "output": 3.2,
-          "cache_read": 0.2
+          "input": 0.92,
+          "output": 3.68,
+          "cache_read": 0.23
         },
         "canonical_model_id": "amazon/nova-pro"
       }
@@ -44821,8 +44759,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.3
+          "input": 0.12,
+          "output": 0.35
         },
         "canonical_model_id": "mistral/voxtral-small-24b-2507"
       }

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "6f0cd9c7cb8a927cde49ae5da2b4871963fe9e30f4dc297daf3452c69ed42c93",
+    "sha256": "1027cd63a0d1431a81eee1d9c62561f3b69e3144061f46e7e62210a354311d67",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -1804,8 +1804,8 @@
       },
       "raw": {
         "id": "deepseek-flash",
-        "name": "DeepSeek V4.1 Flash 1017",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -1829,8 +1829,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -1851,7 +1851,7 @@
           "reasoning": 0.6,
           "cache_read": 0.003
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -2137,7 +2137,7 @@
       "raw": {
         "id": "deepseek-v4-flash",
         "name": "DeepSeek V4 Flash",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -2161,8 +2161,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -2184,7 +2184,7 @@
           "reasoning": 0.6,
           "cache_read": 0.003
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -2339,7 +2339,7 @@
       "raw": {
         "id": "deepseek-v4-flash-vision-exp",
         "name": "DeepSeek V4 Flash Vision Exp",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -2363,8 +2363,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -2386,7 +2386,7 @@
           "reasoning": 0.6,
           "cache_read": 0.003
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -2581,9 +2581,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.89,
-          "output": 1.5069,
-          "cache_read": 0.2
+          "input": 0.762212,
+          "output": 1.5625,
+          "cache_read": 0.29
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
       }
@@ -2779,6 +2779,71 @@
           "cache_read": 0.006
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+      }
+    },
+    {
+      "canonical_model_id": "deepseek-v4.1-flash-1214",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "huggingface",
+        "source_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "priority": 70,
+        "policy_rank": 26
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
+        "family": "deepseek-flash",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "knowledge": "2025-05",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.018,
+          "output": 0.45,
+          "cache_read": 0.0135
+        },
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -5836,9 +5901,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0675,
-          "output": 0.2025,
-          "cache_read": 0.03375
+          "input": 0.06,
+          "output": 0.26,
+          "cache_read": 0.03
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -17371,9 +17436,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.52,
-          "cache_read": 0.03
+          "input": 0.09,
+          "output": 0.45,
+          "cache_read": 0.0075
         },
         "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
       }
@@ -17424,7 +17489,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -17489,7 +17555,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -17506,6 +17573,138 @@
           "cache_read": 0.0449
         },
         "canonical_model_id": "minimax/MiniMax-M4"
+      }
+    },
+    {
+      "canonical_model_id": "minimax-m4-highspeed",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "minimax",
+        "source_id": "MiniMax-M4-Highspeed",
+        "priority": 70,
+        "policy_rank": 9
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "MiniMax-M4-Highspeed",
+        "name": "MiniMax-M4-Highspeed",
+        "description": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
+        "family": "minimax-m",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": false,
+        "temperature": false,
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 6.2,
+          "cache_read": 0.1
+        },
+        "canonical_model_id": "minimax/MiniMax-M4-Highspeed"
+      }
+    },
+    {
+      "canonical_model_id": "minimax-m4-highspeed",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "minimax-cn",
+        "source_id": "MiniMax-M4-Highspeed",
+        "priority": 70,
+        "policy_rank": 24
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "MiniMax-M4-Highspeed",
+        "name": "MiniMax-M4-Highspeed",
+        "description": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
+        "family": "minimax-m",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": false,
+        "temperature": false,
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.4981,
+          "output": 5.9925,
+          "cache_read": 0.0899
+        },
+        "canonical_model_id": "minimax/MiniMax-M4-Highspeed"
       }
     },
     {
@@ -18670,6 +18869,7 @@
           "context": 1048576,
           "output": 131072
         },
+        "status": "deprecated",
         "cost": {
           "input": 0.1,
           "output": 0.2,
@@ -18807,6 +19007,7 @@
           "context": 1048576,
           "output": 131072
         },
+        "status": "deprecated",
         "cost": {
           "input": 0.1,
           "output": 0.2,

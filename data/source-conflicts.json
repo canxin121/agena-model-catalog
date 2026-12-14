@@ -1329,7 +1329,7 @@
       "model_id": "deepseek-v4-flash",
       "field": "description",
       "winner": {
-        "value": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "value": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "source": {
           "upstream": "models.dev",
           "provider": "deepseek",
@@ -1340,7 +1340,7 @@
       },
       "candidates": [
         {
-          "value": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+          "value": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
           "source": {
             "upstream": "models.dev",
             "provider": "deepseek",
@@ -1366,7 +1366,7 @@
       "model_id": "deepseek-v4-flash",
       "field": "last_updated",
       "winner": {
-        "value": "2026-10-17",
+        "value": "2026-12-14",
         "source": {
           "upstream": "models.dev",
           "provider": "deepseek",
@@ -1377,7 +1377,7 @@
       },
       "candidates": [
         {
-          "value": "2026-10-17",
+          "value": "2026-12-14",
           "source": {
             "upstream": "models.dev",
             "provider": "deepseek",
@@ -1489,7 +1489,7 @@
       "model_id": "deepseek-v4-flash",
       "field": "release_date",
       "winner": {
-        "value": "2026-10-17",
+        "value": "2026-12-14",
         "source": {
           "upstream": "models.dev",
           "provider": "deepseek",
@@ -1500,7 +1500,7 @@
       },
       "candidates": [
         {
-          "value": "2026-10-17",
+          "value": "2026-12-14",
           "source": {
             "upstream": "models.dev",
             "provider": "deepseek",
@@ -1600,7 +1600,7 @@
       "model_id": "deepseek-v4-flash-vision-exp",
       "field": "description",
       "winner": {
-        "value": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "value": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "source": {
           "upstream": "models.dev",
           "provider": "deepseek",
@@ -1611,7 +1611,7 @@
       },
       "candidates": [
         {
-          "value": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+          "value": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
           "source": {
             "upstream": "models.dev",
             "provider": "deepseek",
@@ -1637,7 +1637,7 @@
       "model_id": "deepseek-v4-flash-vision-exp",
       "field": "last_updated",
       "winner": {
-        "value": "2026-10-17",
+        "value": "2026-12-14",
         "source": {
           "upstream": "models.dev",
           "provider": "deepseek",
@@ -1648,7 +1648,7 @@
       },
       "candidates": [
         {
-          "value": "2026-10-17",
+          "value": "2026-12-14",
           "source": {
             "upstream": "models.dev",
             "provider": "deepseek",
@@ -1760,7 +1760,7 @@
       "model_id": "deepseek-v4-flash-vision-exp",
       "field": "release_date",
       "winner": {
-        "value": "2026-10-17",
+        "value": "2026-12-14",
         "source": {
           "upstream": "models.dev",
           "provider": "deepseek",
@@ -1771,7 +1771,7 @@
       },
       "candidates": [
         {
-          "value": "2026-10-17",
+          "value": "2026-12-14",
           "source": {
             "upstream": "models.dev",
             "provider": "deepseek",
@@ -1901,9 +1901,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.89",
-            "output_usd_per_million_tokens": "1.5069",
-            "cache_read_usd_per_million_tokens": "0.2"
+            "input_usd_per_million_tokens": "0.762212",
+            "output_usd_per_million_tokens": "1.5625",
+            "cache_read_usd_per_million_tokens": "0.29"
           },
           "source": {
             "upstream": "models.dev",
@@ -2983,9 +2983,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.0675",
-            "output_usd_per_million_tokens": "0.2025",
-            "cache_read_usd_per_million_tokens": "0.03375"
+            "input_usd_per_million_tokens": "0.06",
+            "output_usd_per_million_tokens": "0.26",
+            "cache_read_usd_per_million_tokens": "0.03"
           },
           "source": {
             "upstream": "models.dev",
@@ -11882,16 +11882,6 @@
           "value": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
           "source": {
             "upstream": "models.dev",
-            "provider": "tencent-tokenhub",
-            "source_id": "mimo-v2.5-pro",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-          "source": {
-            "upstream": "models.dev",
             "provider": "tokenharbor",
             "source_id": "mimo-v2.5-pro",
             "priority": 20,
@@ -11950,16 +11940,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "requesty",
-            "source_id": "mimo-v2.5-pro",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "MiMo-V2.5-Pro",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "tencent-tokenhub",
             "source_id": "mimo-v2.5-pro",
             "priority": 20,
             "policy_rank": 0
@@ -12027,16 +12007,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "requesty",
-            "source_id": "mimo-v2.5-pro",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Tencent TokenHub",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "tencent-tokenhub",
             "source_id": "mimo-v2.5-pro",
             "priority": 20,
             "policy_rank": 0
@@ -13109,9 +13079,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.12",
-            "output_usd_per_million_tokens": "0.52",
-            "cache_read_usd_per_million_tokens": "0.03"
+            "input_usd_per_million_tokens": "0.09",
+            "output_usd_per_million_tokens": "0.45",
+            "cache_read_usd_per_million_tokens": "0.0075"
           },
           "source": {
             "upstream": "models.dev",
@@ -13166,6 +13136,55 @@
             "upstream": "models.dev",
             "provider": "minimax-cn",
             "source_id": "MiniMax-M4",
+            "priority": 70,
+            "policy_rank": 24
+          }
+        }
+      ],
+      "resolution": "highest field priority, then source policy order"
+    },
+    {
+      "model_id": "minimax-m4-highspeed",
+      "field": "pricing",
+      "winner": {
+        "value": {
+          "input_usd_per_million_tokens": "1.6",
+          "output_usd_per_million_tokens": "6.2",
+          "cache_read_usd_per_million_tokens": "0.1"
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "minimax",
+          "source_id": "MiniMax-M4-Highspeed",
+          "priority": 70,
+          "policy_rank": 9
+        }
+      },
+      "candidates": [
+        {
+          "value": {
+            "input_usd_per_million_tokens": "1.6",
+            "output_usd_per_million_tokens": "6.2",
+            "cache_read_usd_per_million_tokens": "0.1"
+          },
+          "source": {
+            "upstream": "models.dev",
+            "provider": "minimax",
+            "source_id": "MiniMax-M4-Highspeed",
+            "priority": 70,
+            "policy_rank": 9
+          }
+        },
+        {
+          "value": {
+            "input_usd_per_million_tokens": "1.4981",
+            "output_usd_per_million_tokens": "5.9925",
+            "cache_read_usd_per_million_tokens": "0.0899"
+          },
+          "source": {
+            "upstream": "models.dev",
+            "provider": "minimax-cn",
+            "source_id": "MiniMax-M4-Highspeed",
             "priority": 70,
             "policy_rank": 24
           }

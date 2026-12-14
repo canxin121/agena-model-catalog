@@ -63279,7 +63279,7 @@
     "qwen-plus-character-ja": {
       "context_window_tokens": 8192,
       "max_output_tokens": 512,
-      "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+      "description": "Qwen role-playing model for Japanese character chat with persona instruction following, topic advancement, and empathetic listening",
       "knowledge_cutoff": "2024-04",
       "release_date": "2024-01",
       "last_updated": "2024-01",
@@ -67491,9 +67491,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.083",
-        "output_usd_per_million_tokens": "0.122",
-        "cache_read_usd_per_million_tokens": "0.075",
+        "input_usd_per_million_tokens": "0.085",
+        "output_usd_per_million_tokens": "0.125",
+        "cache_read_usd_per_million_tokens": "0.0765",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

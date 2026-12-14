@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "3d450d5365028602abf83447359fcd6784491adcca3f47290dd4c25901aea1cf",
+    "sha256": "6f0cd9c7cb8a927cde49ae5da2b4871963fe9e30f4dc297daf3452c69ed42c93",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -8414,7 +8414,7 @@
         },
         "cost": {
           "input": 0.0356,
-          "output": 0.0784,
+          "output": 0.0815,
           "cache_read": 0.03
         },
         "canonical_model_id": "zhipuai/glm-5.3-flash"
@@ -17371,9 +17371,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.28,
-          "cache_read": 0.04
+          "input": 0.12,
+          "output": 0.52,
+          "cache_read": 0.03
         },
         "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
       }
@@ -19850,7 +19850,7 @@
       "raw": {
         "id": "qwen-plus-character-ja",
         "name": "Qwen Plus Character (Japanese)",
-        "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+        "description": "Qwen role-playing model for Japanese character chat with persona instruction following, topic advancement, and empathetic listening",
         "family": "qwen-plus",
         "attachment": false,
         "reasoning": false,
@@ -22247,9 +22247,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.083,
-          "output": 0.122,
-          "cache_read": 0.075
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }

@@ -3,9 +3,9 @@
   "source": {
     "id": "litellm",
     "status": "current",
-    "sha256": "f15a6754e80b4ad3710002bd04992e54934dd6906a7f6717afb1c2bb2d53ce67",
-    "record_count": 7502,
-    "retrieved_at": "2026-12-14T19:13:37+00:00"
+    "sha256": "d743ab3c68e0bfec1f68e51e9ed6f0784b2468fb02680b817067050c93b7bd14",
+    "record_count": 7504,
+    "retrieved_at": "2026-12-15T04:27:40+00:00"
   },
   "scope": "provider_route_reference",
   "records": [
@@ -275411,6 +275411,91 @@
       }
     },
     {
+      "route_id": "vertex_ai/gemini-transcribe-1",
+      "provider": "vertex_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "input_usd_per_million_tokens": "1.25",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      },
+      "raw": {
+        "input_cost_per_audio_token": 1.25e-06,
+        "input_cost_per_token": 1.25e-06,
+        "litellm_provider": "vertex_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "mode": "audio_transcription",
+        "output_cost_per_token": 7.5e-06,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supported_endpoints": [
+          "/v1/audio/transcriptions"
+        ],
+        "supported_modalities": [
+          "text",
+          "audio"
+        ],
+        "supported_output_modalities": [
+          "text"
+        ],
+        "supports_audio_input": true,
+        "supports_function_calling": false,
+        "supports_prompt_caching": false
+      }
+    },
+    {
+      "route_id": "vertex_ai/gemini-transcribe-live-1",
+      "provider": "vertex_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 32768,
+        "max_output_tokens": 8192,
+        "input_usd_per_million_tokens": "2.5",
+        "output_usd_per_million_tokens": "15",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      },
+      "raw": {
+        "input_cost_per_audio_token": 2.5e-06,
+        "input_cost_per_token": 2.5e-06,
+        "litellm_provider": "vertex_ai",
+        "max_input_tokens": 32768,
+        "max_output_tokens": 8192,
+        "mode": "audio_transcription",
+        "output_cost_per_token": 1.5e-05,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supported_endpoints": [
+          "/v1/realtime"
+        ],
+        "supported_modalities": [
+          "audio"
+        ],
+        "supported_output_modalities": [
+          "text"
+        ],
+        "supports_audio_input": true,
+        "supports_function_calling": false,
+        "supports_prompt_caching": false
+      }
+    },
+    {
       "route_id": "vertex_ai/gemma-4-26b-a4b-it",
       "provider": "vertex_ai",
       "scope": "provider_route_reference",
@@ -276942,7 +277027,7 @@
         "source_url": null
       },
       "raw": {
-        "alias_of": "vertex_ai/gemini-nano-banana-2.1"
+        "alias_of": "vertex_ai/gemini-nano-banana-3"
       }
     },
     {

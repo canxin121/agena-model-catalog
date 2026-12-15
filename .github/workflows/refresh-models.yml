@@ -2,9 +2,9 @@ name: Refresh model catalog
 
 on:
   schedule:
-    # Every 6 hours: 05:17, 11:17, 17:17, and 23:17 UTC+8.
-    # GitHub may delay scheduled runs; cron is evaluated in UTC.
-    - cron: "17 3,9,15,21 * * *"
+    # Every 2 hours at :23 UTC (01:23, 03:23, ..., 23:23 UTC+9 / 00:23, 02:23, ..., 22:23 UTC+8)
+    # so dropped GitHub cron ticks do not stall new model discovery for 18+ hours.
+    - cron: "23 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -52,7 +52,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore(catalog): refresh model sources"
-          git push origin HEAD:main
+          if ! git push origin HEAD:main; then
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
           echo "result=updated" >> "$GITHUB_OUTPUT"
           echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Write refresh summary

@@ -195,6 +195,44 @@ def restore_published_snapshot(source):
     return value, source_meta
 
 
+def missing_modelsdev_hf_repos(hf_value, selection):
+    """Return allowlisted models.dev HF repo IDs absent from a cached HF listing."""
+    models_dev_path = ROOT / ".cache" / "models.dev.json"
+    if not models_dev_path.is_file() or not isinstance(hf_value, dict):
+        return []
+    try:
+        models_dev = decode_json(models_dev_path.read_bytes(), "models.dev")
+    except Exception:
+        return []
+    hf_models = (models_dev.get("huggingface") or {}).get("models") or {}
+    if not isinstance(hf_models, dict):
+        return []
+    organizations = hf_value.get("organizations") or {}
+    cached_ids = {
+        row.get("id")
+        for rows in organizations.values()
+        if isinstance(rows, list)
+        for row in rows
+        if isinstance(row, dict) and isinstance(row.get("id"), str)
+    }
+    missing = set()
+    for spec in selection.get("huggingface_organizations", []):
+        organization = spec["id"]
+        prefixes = tuple(prefix.lower() for prefix in spec.get("prefixes", []))
+        for raw_id, model in hf_models.items():
+            if not isinstance(model, dict):
+                continue
+            source_id = model.get("id") or raw_id
+            namespace, separator, model_name = source_id.partition("/")
+            if not separator or namespace != organization:
+                continue
+            if prefixes and not model_name.lower().startswith(prefixes):
+                continue
+            if source_id not in cached_ids:
+                missing.add(source_id)
+    return sorted(missing)
+
+
 def main():
     force_refresh = "--force" in sys.argv[1:]
     registry = read_json(REGISTRY_PATH)
@@ -259,6 +297,13 @@ def main():
                         last_success = published_meta.get("retrieved_at")
             if value is not None:
                 try:
+                    if source_id == "huggingface":
+                        missing_hf = missing_modelsdev_hf_repos(value, selection)
+                        if missing_hf:
+                            preview = ", ".join(missing_hf[:5])
+                            raise ValueError(
+                                f"missing {len(missing_hf)} allowlisted models.dev repo(s): {preview}"
+                            )
                     count = validate_source(source, value)
                     snapshot_bytes = path.read_bytes()
                     statuses[source_id] = {

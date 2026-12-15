@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "1027cd63a0d1431a81eee1d9c62561f3b69e3144061f46e7e62210a354311d67",
+    "sha256": "6a2af749eaecb4b77bb6a17239f5f0c62e8b5895e484672aeee11c5268769b8a",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2581,7 +2581,7 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.762212,
+          "input": 0.75038,
           "output": 1.5625,
           "cache_read": 0.29
         },
@@ -2839,9 +2839,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.018,
-          "output": 0.45,
-          "cache_read": 0.0135
+          "input": 0.1,
+          "output": 0.39,
+          "cache_read": 0.002
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -5901,9 +5901,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.26,
-          "cache_read": 0.03
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -14809,9 +14809,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.5,
-          "cache_read": 0.3
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "canonical_model_id": "moonshotai/kimi-k3"
       }
@@ -22448,9 +22448,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.08,
+          "output": 0.117,
+          "cache_read": 0.072
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -25133,8 +25133,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.3
+          "input": 0.048,
+          "output": 0.288,
+          "cache_read": 0.0024
         },
         "canonical_model_id": "alibaba/qwen4-35b-a3b"
       }

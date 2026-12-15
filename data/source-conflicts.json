@@ -1901,7 +1901,7 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.762212",
+            "input_usd_per_million_tokens": "0.75038",
             "output_usd_per_million_tokens": "1.5625",
             "cache_read_usd_per_million_tokens": "0.29"
           },
@@ -2983,9 +2983,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.06",
-            "output_usd_per_million_tokens": "0.26",
-            "cache_read_usd_per_million_tokens": "0.03"
+            "input_usd_per_million_tokens": "0.0765",
+            "output_usd_per_million_tokens": "0.2295",
+            "cache_read_usd_per_million_tokens": "0.03825"
           },
           "source": {
             "upstream": "models.dev",
@@ -11218,9 +11218,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.45",
-            "output_usd_per_million_tokens": "3.5",
-            "cache_read_usd_per_million_tokens": "0.3"
+            "input_usd_per_million_tokens": "1.5",
+            "output_usd_per_million_tokens": "7.5",
+            "cache_read_usd_per_million_tokens": "0.15"
           },
           "source": {
             "upstream": "models.dev",
@@ -20068,8 +20068,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.04",
-            "output_usd_per_million_tokens": "0.3"
+            "input_usd_per_million_tokens": "0.048",
+            "output_usd_per_million_tokens": "0.288",
+            "cache_read_usd_per_million_tokens": "0.0024"
           },
           "source": {
             "upstream": "models.dev",
@@ -20382,16 +20383,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "empiriolabs",
-            "source_id": "step-3-7-flash",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Kenari",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "kenari",
             "source_id": "step-3-7-flash",
             "priority": 20,
             "policy_rank": 0

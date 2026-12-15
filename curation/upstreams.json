@@ -53,7 +53,7 @@
       },
       "selection": "curation/sources.json official organization and prefix allowlist",
       "max_page_size": 1000,
-      "refresh_interval_seconds": 604800,
+      "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json"
     },
     {
@@ -70,7 +70,7 @@
         "semantics": 90,
         "pricing": 90
       },
-      "refresh_interval_seconds": 43200,
+      "refresh_interval_seconds": 21600,
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields"
     },

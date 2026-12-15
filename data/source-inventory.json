@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "1027cd63a0d1431a81eee1d9c62561f3b69e3144061f46e7e62210a354311d67",
+      "snapshot_sha256": "6a2af749eaecb4b77bb6a17239f5f0c62e8b5895e484672aeee11c5268769b8a",
       "snapshot_record_count": 330
     },
     {
@@ -49,12 +49,12 @@
       },
       "selection": "curation/sources.json official organization and prefix allowlist",
       "max_page_size": 1000,
-      "refresh_interval_seconds": 604800,
+      "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json",
       "snapshot_status": "current",
-      "snapshot_sha256": "049130ff56060a5648efccc732deed36c5863fa44edce2182ea9184ada08517e",
-      "snapshot_record_count": 2394,
-      "last_successful_retrieval": "2026-12-12T03:09:06+00:00"
+      "snapshot_sha256": "cdbecf7b1b231b027d0a1a40e46d4edc7dfc8d865cddd1f4c882a4d64a94ee6d",
+      "snapshot_record_count": 2395,
+      "last_successful_retrieval": "2026-12-15T04:27:38+00:00"
     },
     {
       "id": "openrouter",
@@ -70,13 +70,13 @@
         "semantics": 90,
         "pricing": 90
       },
-      "refresh_interval_seconds": 43200,
+      "refresh_interval_seconds": 21600,
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "5a2cc3ea3fa3c9495518114c1dbd558cc3a10fe18080e8abf3d0e6d00c944d6c",
+      "snapshot_sha256": "c0cb47f93923b62c6c10d35f49dbfca4cc29a877ffae95307b4b850960b82f77",
       "snapshot_record_count": 469,
-      "last_successful_retrieval": "2026-12-14T19:13:37+00:00"
+      "last_successful_retrieval": "2026-12-15T04:27:39+00:00"
     },
     {
       "id": "litellm",
@@ -94,9 +94,9 @@
       "published_snapshot": "data/routes/litellm.json",
       "selection": "route-level price and limit cross-check; no global fallback without explicit route mapping",
       "snapshot_status": "current",
-      "snapshot_sha256": "f15a6754e80b4ad3710002bd04992e54934dd6906a7f6717afb1c2bb2d53ce67",
-      "snapshot_record_count": 7502,
-      "last_successful_retrieval": "2026-12-14T19:13:37+00:00"
+      "snapshot_sha256": "d743ab3c68e0bfec1f68e51e9ed6f0784b2468fb02680b817067050c93b7bd14",
+      "snapshot_record_count": 7504,
+      "last_successful_retrieval": "2026-12-15T04:27:40+00:00"
     },
     {
       "id": "codex-client",
@@ -133,13 +133,13 @@
   ],
   "route_record_counts": {
     "models.dev_allowlisted_observations": 403,
-    "models.dev_exact_id_fallback_candidates": 739,
+    "models.dev_exact_id_fallback_candidates": 738,
     "models.dev_route_limit_caps": 19,
     "openrouter": 469,
-    "litellm": 7502
+    "litellm": 7504
   },
   "artifact_record_counts": {
-    "huggingface": 1024
+    "huggingface": 1025
   },
   "model_provenance_count": 1940
 }

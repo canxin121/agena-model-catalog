@@ -5,7 +5,7 @@
 Self-maintained model catalog for the [Agena](https://github.com/canxin121/agena) LLM runtime.
 
 `models.json` is the canonical model-level catalog. A GitHub Actions refresh runs
-every six hours and fetches each independent source registered in
+every two hours and fetches each independent source registered in
 [`curation/upstreams.json`](curation/upstreams.json). The pipeline resolves
 model-level fields by field group, retains route and artifact observations in
 separate sidecars under `data/`, applies curated exceptions and route limits, then
@@ -197,10 +197,10 @@ the wire; the provider keeps its native default.
 
 ## Updating
 
-`.github/workflows/refresh-models.yml` runs the refresh four times a day and can also be
+`.github/workflows/refresh-models.yml` runs the refresh every two hours and can also be
 started manually from **Actions → Refresh model catalog → Run workflow** on
-`main`. Its schedule is **05:17, 11:17, 17:17, and 23:17 UTC+8**, every six hours
-(cron `17 3,9,15,21 * * *` in UTC); GitHub may delay the actual start.
+`main`. Its schedule is cron `23 */2 * * *` in UTC (every two hours at `:23`);
+GitHub may delay or drop individual scheduled ticks under high load.
 Changes to the workflow, scripts, or curation on `main` also trigger
 a refresh. The workflow uses the built-in `GITHUB_TOKEN` with `contents: write`,
 so no API keys or additional secrets are required.
@@ -299,7 +299,9 @@ The data pipeline is **fetch → discover → field-group merge → derive → c
    models.dev, Hugging Face, OpenRouter, and LiteLLM into `.cache/sources/`.
    OpenCode is recorded as a mirror and is not fetched twice. A failed optional
    source keeps its prior cache marked stale; models.dev is required for the
-   canonical catalog refresh. HF listings refresh weekly and LiteLLM daily;
+   canonical catalog refresh. HF listings and LiteLLM refresh daily, OpenRouter
+   refreshes every six hours, and HF also refreshes immediately when models.dev
+   adds a new allowlisted repository;
    `bash scripts/fetch_modelsdev.sh --force` forces optional-source refreshes.
 2. **discover** — `model_sources.py` selects first-party provider records and
    models from official Hugging Face organizations according to `curation/sources.json`.

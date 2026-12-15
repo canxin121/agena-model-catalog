@@ -15864,9 +15864,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.018",
-        "output_usd_per_million_tokens": "0.45",
-        "cache_read_usd_per_million_tokens": "0.0135"
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.39",
+        "cache_read_usd_per_million_tokens": "0.002"
       },
       "provider_sources": [
         "huggingface"
@@ -67619,9 +67619,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.085",
-        "output_usd_per_million_tokens": "0.125",
-        "cache_read_usd_per_million_tokens": "0.0765",
+        "input_usd_per_million_tokens": "0.08",
+        "output_usd_per_million_tokens": "0.117",
+        "cache_read_usd_per_million_tokens": "0.072",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

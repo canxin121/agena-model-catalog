@@ -14568,8 +14568,8 @@
     },
     "deepseek-v3.2": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 163840,
-      "max_input_tokens": 163840,
+      "context_window_tokens": 131072,
+      "max_input_tokens": 131072,
       "max_output_tokens": 65536,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
@@ -14582,9 +14582,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.26",
-        "output_usd_per_million_tokens": "0.38",
-        "cache_read_usd_per_million_tokens": "0.13",
+        "input_usd_per_million_tokens": "0.9",
+        "output_usd_per_million_tokens": "1.6",
+        "cache_read_usd_per_million_tokens": "0.1",
         "cache_write_usd_per_million_tokens": "0.375"
       },
       "display_name": "DeepSeek-V3.2",
@@ -15810,9 +15810,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.08",
-        "output_usd_per_million_tokens": "0.1",
-        "cache_read_usd_per_million_tokens": "0.006"
+        "input_usd_per_million_tokens": "0.045",
+        "output_usd_per_million_tokens": "0.27",
+        "cache_read_usd_per_million_tokens": "0.0025"
       },
       "provider_sources": [
         "huggingface"
@@ -15864,9 +15864,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.08",
-        "output_usd_per_million_tokens": "0.1",
-        "cache_read_usd_per_million_tokens": "0.006"
+        "input_usd_per_million_tokens": "0.05",
+        "output_usd_per_million_tokens": "0.3",
+        "cache_read_usd_per_million_tokens": "0.003"
       },
       "provider_sources": [
         "huggingface"
@@ -41327,9 +41327,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.035",
-        "output_usd_per_million_tokens": "0.1405",
-        "cache_read_usd_per_million_tokens": "0.0015"
+        "input_usd_per_million_tokens": "0.04",
+        "output_usd_per_million_tokens": "0.16",
+        "cache_read_usd_per_million_tokens": "0.0024"
       },
       "provider_sources": [
         "huggingface"
@@ -46322,9 +46322,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.32",
-        "cache_read_usd_per_million_tokens": "0.065",
+        "input_usd_per_million_tokens": "0.22",
+        "output_usd_per_million_tokens": "0.5",
+        "cache_read_usd_per_million_tokens": "0.11",
         "cache_write_usd_per_million_tokens": "0.299"
       },
       "display_name": "Llama-3.3-70B-Instruct",
@@ -72691,9 +72691,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.4",
-        "cache_read_usd_per_million_tokens": "0.01"
+        "input_usd_per_million_tokens": "0.03",
+        "output_usd_per_million_tokens": "0.12",
+        "cache_read_usd_per_million_tokens": "0.003"
       },
       "provider_sources": [
         "upstage"

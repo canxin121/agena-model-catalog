@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "c31363355a1c9d511a1709b6e7cfab6c7ea71b4f21ed588f5b4bc20b0c4ecfdb",
+    "sha256": "8f9893ecfc9814e1e53f18487094a4a7e1d2304d0b5f5dbba3c5b19f528b765a",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2104,13 +2104,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 163840,
+          "context": 131072,
           "output": 65536
         },
         "cost": {
-          "input": 0.26,
-          "output": 0.38,
-          "cache_read": 0.13
+          "input": 0.9,
+          "output": 1.6,
+          "cache_read": 0.1
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -2581,8 +2581,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5082,
+          "input": 0.79444,
+          "output": 1.5594,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -2774,9 +2774,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.1,
-          "cache_read": 0.006
+          "input": 0.045,
+          "output": 0.27,
+          "cache_read": 0.0025
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
       }
@@ -2839,9 +2839,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.1,
-          "cache_read": 0.006
+          "input": 0.05,
+          "output": 0.3,
+          "cache_read": 0.003
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -13874,9 +13874,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.1405,
-          "cache_read": 0.0015
+          "input": 0.04,
+          "output": 0.16,
+          "cache_read": 0.0024
         },
         "canonical_model_id": "tencent/hy4-flash"
       }
@@ -14210,7 +14210,8 @@
         },
         "cost": {
           "input": 0.6,
-          "output": 3
+          "output": 3,
+          "cache_read": 0.1
         },
         "canonical_model_id": "moonshotai/kimi-k2.5"
       }
@@ -14393,9 +14394,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.65,
-          "output": 3.41,
-          "cache_read": 0.15
+          "input": 0.57,
+          "output": 2.4,
+          "cache_read": 0.114
         },
         "canonical_model_id": "moonshotai/kimi-k2.6"
       }
@@ -15430,8 +15431,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.32
+          "input": 0.22,
+          "output": 0.5,
+          "cache_read": 0.11
         },
         "canonical_model_id": "meta/llama-3.3-70b-instruct"
       }
@@ -20101,7 +20103,7 @@
         "open_weights": false,
         "limit": {
           "context": 32768,
-          "output": 4096
+          "output": 32768
         },
         "cost": {
           "input": 0.115,
@@ -25342,9 +25344,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.01
+          "input": 0.03,
+          "output": 0.12,
+          "cache_read": 0.003
         },
         "canonical_model_id": "upstage/solar-mini-4-5"
       }

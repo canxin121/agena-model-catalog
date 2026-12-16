@@ -41327,9 +41327,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.04",
-        "output_usd_per_million_tokens": "0.16",
-        "cache_read_usd_per_million_tokens": "0.0024"
+        "input_usd_per_million_tokens": "0.035",
+        "output_usd_per_million_tokens": "0.1405",
+        "cache_read_usd_per_million_tokens": "0.0015"
       },
       "provider_sources": [
         "huggingface"
@@ -49142,9 +49142,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.14",
+        "input_usd_per_million_tokens": "0.3",
         "output_usd_per_million_tokens": "0.28",
-        "cache_read_usd_per_million_tokens": "0.0028"
+        "cache_read_usd_per_million_tokens": "0.05"
       },
       "provider_sources": [
         "huggingface"

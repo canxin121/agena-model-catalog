@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5dd3a207abec6dbe120301b0b7d46fda01fb8f8ddea262408e367c798f9d9c57",
+    "sha256": "c31363355a1c9d511a1709b6e7cfab6c7ea71b4f21ed588f5b4bc20b0c4ecfdb",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2581,9 +2581,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.62206,
-          "output": 1.5028,
-          "cache_read": 0.22
+          "input": 0.888188,
+          "output": 1.5082,
+          "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
       }
@@ -13874,9 +13874,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.16,
-          "cache_read": 0.0024
+          "input": 0.035,
+          "output": 0.1405,
+          "cache_read": 0.0015
         },
         "canonical_model_id": "tencent/hy4-flash"
       }
@@ -14393,9 +14393,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.57,
-          "output": 2.4,
-          "cache_read": 0.114
+          "input": 0.65,
+          "output": 3.41,
+          "cache_read": 0.15
         },
         "canonical_model_id": "moonshotai/kimi-k2.6"
       }
@@ -16181,9 +16181,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.3,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.05
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }

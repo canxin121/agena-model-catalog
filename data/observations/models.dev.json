@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "6a2af749eaecb4b77bb6a17239f5f0c62e8b5895e484672aeee11c5268769b8a",
+    "sha256": "5dd3a207abec6dbe120301b0b7d46fda01fb8f8ddea262408e367c798f9d9c57",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2581,9 +2581,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.75038,
-          "output": 1.5625,
-          "cache_read": 0.29
+          "input": 0.62206,
+          "output": 1.5028,
+          "cache_read": 0.22
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
       }
@@ -2839,9 +2839,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.39,
-          "cache_read": 0.002
+          "input": 0.08,
+          "output": 0.1,
+          "cache_read": 0.006
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -3403,6 +3403,77 @@
       }
     },
     {
+      "canonical_model_id": "doubao-seed-2-2-turbo-261215",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "volcengine",
+        "source_id": "doubao-seed-2-2-turbo-261215",
+        "priority": 70,
+        "policy_rank": 19
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "doubao-seed-2-2-turbo-261215",
+        "name": "Seed 2.2 Turbo",
+        "description": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
+        "family": "seed-turbo",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-12-15",
+        "last_updated": "2026-12-15",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.44765,
+          "output": 2.23823,
+          "cache_read": 0.02238,
+          "input_audio": 6.71468
+        },
+        "canonical_model_id": "bytedance-seed/seed-2.2-turbo"
+      }
+    },
+    {
       "canonical_model_id": "doubao-seed-character-260628",
       "scope": "publisher_api_model",
       "source": {
@@ -3515,8 +3586,8 @@
             "values": [
               "none",
               "low",
-              "medium",
-              "high"
+              "high",
+              "max"
             ]
           }
         ],
@@ -3527,11 +3598,12 @@
         "structured_output": true,
         "temperature": true,
         "release_date": "2026-06-23",
-        "last_updated": "2026-11-05",
+        "last_updated": "2026-12-16",
         "modalities": {
           "input": [
             "text",
             "image",
+            "audio",
             "video",
             "pdf"
           ],
@@ -3546,9 +3618,10 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.8906,
-          "output": 4.45301,
-          "cache_read": 0.17812
+          "input": 0.44765,
+          "output": 2.23823,
+          "cache_read": 0.02238,
+          "input_audio": 6.71468
         },
         "canonical_model_id": "bytedance-seed/seed-evolving"
       }
@@ -4027,6 +4100,7 @@
           "context": 1048576,
           "output": 65536
         },
+        "status": "beta",
         "cost": {
           "input": 0.5,
           "output": 3,
@@ -4360,6 +4434,7 @@
           "context": 131072,
           "output": 65536
         },
+        "status": "beta",
         "cost": {
           "input": 0.75,
           "output": 4.5,
@@ -4482,6 +4557,7 @@
           "context": 1048576,
           "output": 65536
         },
+        "status": "beta",
         "cost": {
           "input": 2,
           "output": 12,
@@ -4564,6 +4640,7 @@
           "context": 1048576,
           "output": 65536
         },
+        "status": "beta",
         "cost": {
           "input": 2,
           "output": 12,
@@ -4771,6 +4848,7 @@
           "context": 16384,
           "output": 16384
         },
+        "status": "beta",
         "cost": {
           "input": 3.5,
           "output": 21,
@@ -5901,9 +5979,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0765,
-          "output": 0.2295,
-          "cache_read": 0.03825
+          "input": 0.08,
+          "output": 0.22,
+          "cache_read": 0.045
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -8478,9 +8556,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0356,
-          "output": 0.0815,
-          "cache_read": 0.03
+          "input": 0.042,
+          "output": 0.184,
+          "cache_read": 0.041
         },
         "canonical_model_id": "zhipuai/glm-5.3-flash"
       }
@@ -13796,9 +13874,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.1405,
-          "cache_read": 0.0015
+          "input": 0.04,
+          "output": 0.16,
+          "cache_read": 0.0024
         },
         "canonical_model_id": "tencent/hy4-flash"
       }
@@ -14809,9 +14887,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.45,
+          "output": 3.5,
+          "cache_read": 0.3
         },
         "canonical_model_id": "moonshotai/kimi-k3"
       }
@@ -15562,6 +15640,7 @@
           "context": 131072,
           "output": 65536
         },
+        "status": "beta",
         "canonical_model_id": "google/lyria-3-clip-preview"
       }
     },
@@ -15611,6 +15690,7 @@
           "context": 131072,
           "output": 65536
         },
+        "status": "beta",
         "canonical_model_id": "google/lyria-3-pro-preview"
       }
     },
@@ -22448,9 +22528,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.117,
-          "cache_read": 0.072
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -26765,7 +26845,8 @@
         },
         "cost": {
           "input": 0.1,
-          "output": 0.3
+          "output": 0.3,
+          "cache_read": 0.01
         }
       }
     },
@@ -26817,7 +26898,8 @@
         },
         "cost": {
           "input": 0.1,
-          "output": 0.3
+          "output": 0.3,
+          "cache_read": 0.01
         }
       }
     }

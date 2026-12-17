@@ -64187,16 +64187,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "abacus",
-          "source_id": "gpt-5-nano",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
         "kind": "upstream_field_observation",
@@ -64204,7 +64195,7 @@
         "value": "GPT-5 Nano",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
@@ -64222,7 +64213,7 @@
         "value": "2024-05-31",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
@@ -64234,7 +64225,7 @@
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
@@ -64255,7 +64246,7 @@
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
@@ -64276,7 +64267,7 @@
         "value": "2025-08-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
@@ -121676,23 +121667,14 @@
         "value": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy",
         "source": {
           "upstream": "models.dev",
-          "provider": "venice",
+          "provider": "ezkielyna",
           "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
           "priority": 20,
           "policy_rank": 0
         }
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "NVIDIA Nemotron 3 Ultra",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "venice",
-          "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -121706,7 +121688,7 @@
         "value": "2025-09",
         "source": {
           "upstream": "models.dev",
-          "provider": "venice",
+          "provider": "ezkielyna",
           "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
           "priority": 20,
           "policy_rank": 0
@@ -121727,7 +121709,7 @@
         "value": true,
         "source": {
           "upstream": "models.dev",
-          "provider": "venice",
+          "provider": "ezkielyna",
           "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
           "priority": 20,
           "policy_rank": 0
@@ -121748,7 +121730,7 @@
         "value": "2026-06-04",
         "source": {
           "upstream": "models.dev",
-          "provider": "venice",
+          "provider": "ezkielyna",
           "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
           "priority": 20,
           "policy_rank": 0

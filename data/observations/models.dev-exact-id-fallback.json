@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "eb992931bb63369d5b3a99bc7614ee313626d66940b5e7df34458604e19fd121",
+    "sha256": "cd40f0f63b7ec7c23f385e0918b559115014548411f5380b742df04034e409c0",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -1167,8 +1167,8 @@
           "output": 30000
         },
         "cost": {
-          "input": 0.46,
-          "output": 2.42
+          "input": 1.08,
+          "output": 3.68
         },
         "canonical_model_id": "swiss-ai/apertus-70b"
       }
@@ -1708,8 +1708,8 @@
         },
         "status": "beta",
         "cost": {
-          "input": 0,
-          "output": 0
+          "input": 0.11,
+          "output": 0.22
         }
       }
     },
@@ -13807,8 +13807,8 @@
           "output": 100000
         },
         "cost": {
-          "input": 0.46,
-          "output": 2.42
+          "input": 0.43,
+          "output": 0.65
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -15388,9 +15388,10 @@
           "context": 96000,
           "output": 96000
         },
+        "status": "deprecated",
         "cost": {
-          "input": 2.31,
-          "output": 6
+          "input": 2.49,
+          "output": 7.47
         },
         "canonical_model_id": "zhipuai/glm-5.2"
       }
@@ -16854,63 +16855,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "abacus",
-        "source_id": "gpt-5",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-5",
-        "name": "GPT-5",
-        "description": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
-        "family": "gpt",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2024-09-30",
-        "release_date": "2025-08-07",
-        "last_updated": "2025-08-07",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "canonical_model_id": "openai/gpt-5"
-      }
-    },
-    {
-      "catalog_model_id": "gpt-5",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "aihubmix",
         "source_id": "gpt-5",
         "priority": 20,
@@ -18033,63 +17977,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "abacus",
-        "source_id": "gpt-5-mini",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
-        "family": "gpt-mini",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2024-05-31",
-        "release_date": "2025-08-07",
-        "last_updated": "2025-08-07",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
-        },
-        "canonical_model_id": "openai/gpt-5-mini"
-      }
-    },
-    {
-      "catalog_model_id": "gpt-5-mini",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "azure",
         "source_id": "gpt-5-mini",
         "priority": 20,
@@ -18875,63 +18762,6 @@
           "cache_read": 0.025
         },
         "canonical_model_id": "openai/gpt-5-mini"
-      }
-    },
-    {
-      "catalog_model_id": "gpt-5-nano",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "abacus",
-        "source_id": "gpt-5-nano",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-5-nano",
-        "name": "GPT-5 Nano",
-        "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
-        "family": "gpt-nano",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2024-05-31",
-        "release_date": "2025-08-07",
-        "last_updated": "2025-08-07",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.4,
-          "cache_read": 0.005
-        },
-        "canonical_model_id": "openai/gpt-5-nano"
       }
     },
     {
@@ -34605,6 +34435,73 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
+        "provider": "ezkielyna",
+        "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
+        "priority": 20,
+        "policy_rank": 0
+      },
+      "field_priorities": {
+        "identity": 20,
+        "descriptive": 20,
+        "limits": 0,
+        "capabilities": 0,
+        "semantics": 0,
+        "pricing": 0,
+        "modes": 0,
+        "artifact": 0
+      },
+      "raw": {
+        "id": "nvidia-nemotron-3-ultra-550b-a55b",
+        "name": "Nemotron 3 Ultra 550B A55B",
+        "description": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy",
+        "family": "nemotron-ultra",
+        "attachment": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "medium",
+              "high"
+            ]
+          },
+          {
+            "type": "budget_tokens"
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "knowledge": "2025-09",
+        "release_date": "2026-06-04",
+        "last_updated": "2026-06-04",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1.13125,
+          "output": 5.65625,
+          "cache_read": 0.339375
+        },
+        "canonical_model_id": "nvidia/nemotron-3-ultra-550b-a55b"
+      }
+    },
+    {
+      "catalog_model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+      "scope": "legacy_exact_id_fallback_candidate",
+      "source": {
+        "upstream": "models.dev",
         "provider": "venice",
         "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
         "priority": 20,
@@ -42120,8 +42017,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 1.1215,
-          "output": 4.7103
+          "input": 0.65,
+          "output": 3.68
         },
         "canonical_model_id": "alibaba/qwen3.5-122b-a10b"
       }

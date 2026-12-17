@@ -5594,16 +5594,6 @@
           "value": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
           "source": {
             "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
-          "source": {
-            "upstream": "models.dev",
             "provider": "aihubmix",
             "source_id": "gpt-5",
             "priority": 20,
@@ -5732,16 +5722,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "302ai",
-            "source_id": "gpt-5",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "GPT-5",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
             "source_id": "gpt-5",
             "priority": 20,
             "policy_rank": 0
@@ -5888,16 +5868,6 @@
           "value": "2024-09-30",
           "source": {
             "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "2024-09-30",
-          "source": {
-            "upstream": "models.dev",
             "provider": "aihubmix",
             "source_id": "gpt-5",
             "priority": 20,
@@ -6026,16 +5996,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "302ai",
-            "source_id": "gpt-5",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Abacus",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
             "source_id": "gpt-5",
             "priority": 20,
             "policy_rank": 0
@@ -6350,16 +6310,6 @@
           }
         },
         {
-          "value": "Small GPT-5 for responsive agents, coding help, and everyday automation",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5-mini",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
           "value": "Compact GPT model for low-latency assistance and high-volume workloads",
           "source": {
             "upstream": "models.dev",
@@ -6501,16 +6451,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "302ai",
-            "source_id": "gpt-5-mini",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "GPT-5 Mini",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
             "source_id": "gpt-5-mini",
             "priority": 20,
             "policy_rank": 0
@@ -6664,16 +6604,6 @@
           }
         },
         {
-          "value": "Abacus",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5-mini",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
           "value": "Azure",
           "source": {
             "upstream": "models.dev",
@@ -6800,26 +6730,16 @@
       "model_id": "gpt-5-nano",
       "field": "description",
       "winner": {
-        "value": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
+        "value": "Compact GPT model for low-latency assistance and high-volume workloads",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
         }
       },
       "candidates": [
-        {
-          "value": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5-nano",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
         {
           "value": "Compact GPT model for low-latency assistance and high-volume workloads",
           "source": {
@@ -6940,23 +6860,13 @@
         "value": "GPT-5 Nano",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
         }
       },
       "candidates": [
-        {
-          "value": "GPT-5 Nano",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5-nano",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
         {
           "value": "GPT-5 Nano",
           "source": {
@@ -7074,26 +6984,16 @@
       "model_id": "gpt-5-nano",
       "field": "origin",
       "winner": {
-        "value": "Abacus",
+        "value": "Azure",
         "source": {
           "upstream": "models.dev",
-          "provider": "abacus",
+          "provider": "azure",
           "source_id": "gpt-5-nano",
           "priority": 20,
           "policy_rank": 0
         }
       },
       "candidates": [
-        {
-          "value": "Abacus",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "abacus",
-            "source_id": "gpt-5-nano",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
         {
           "value": "Azure",
           "source": {
@@ -14895,6 +14795,80 @@
             "upstream": "models.dev",
             "provider": "edenai",
             "source_id": "nova-pro",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        }
+      ],
+      "resolution": "highest field priority, then source policy order"
+    },
+    {
+      "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+      "field": "display_name",
+      "winner": {
+        "value": "Nemotron 3 Ultra 550B A55B",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "ezkielyna",
+          "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "priority": 20,
+          "policy_rank": 0
+        }
+      },
+      "candidates": [
+        {
+          "value": "Nemotron 3 Ultra 550B A55B",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "ezkielyna",
+            "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        },
+        {
+          "value": "NVIDIA Nemotron 3 Ultra",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "venice",
+            "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        }
+      ],
+      "resolution": "highest field priority, then source policy order"
+    },
+    {
+      "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+      "field": "origin",
+      "winner": {
+        "value": "Ezkielyna",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "ezkielyna",
+          "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "priority": 20,
+          "policy_rank": 0
+        }
+      },
+      "candidates": [
+        {
+          "value": "Ezkielyna",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "ezkielyna",
+            "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        },
+        {
+          "value": "Venice AI",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "venice",
+            "source_id": "nvidia-nemotron-3-ultra-550b-a55b",
             "priority": 20,
             "policy_rank": 0
           }

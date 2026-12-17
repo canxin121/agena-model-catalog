@@ -3,9 +3,9 @@
   "source": {
     "id": "openrouter",
     "status": "current",
-    "sha256": "b26e3f8471b949f6e4c18ed1fdf1ee82eff593b3a4b252fa0da6a96468e70321",
-    "record_count": 472,
-    "retrieved_at": "2026-12-17T13:30:40+00:00"
+    "sha256": "2f9fbea52311beb47cfdc80b1a91b8900ecef5138e6271c8465a39f64fe634f0",
+    "record_count": 471,
+    "retrieved_at": "2026-12-17T23:41:53+00:00"
   },
   "scope": "openrouter_api_route",
   "records": [
@@ -10359,9 +10359,9 @@
       "fields": {
         "context_length_tokens": 163840,
         "max_input_tokens": null,
-        "max_output_tokens": 147456,
-        "input_usd_per_million_tokens": "0.26",
-        "output_usd_per_million_tokens": "0.38",
+        "max_output_tokens": 65536,
+        "input_usd_per_million_tokens": "0.28",
+        "output_usd_per_million_tokens": "0.42",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -10404,13 +10404,13 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000026",
-          "completion": "0.00000038",
-          "input_cache_read": "0.00000013"
+          "prompt": "0.00000028",
+          "completion": "0.00000042",
+          "input_cache_read": "0.000000028"
         },
         "top_provider": {
-          "context_length": 163840,
-          "max_completion_tokens": 147456,
+          "context_length": 131072,
+          "max_completion_tokens": 65536,
           "is_moderated": false
         },
         "per_request_limits": null,
@@ -11418,8 +11418,8 @@
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
         "max_output_tokens": 393216,
-        "input_usd_per_million_tokens": "0.888188",
-        "output_usd_per_million_tokens": "1.5082",
+        "input_usd_per_million_tokens": "0.84347",
+        "output_usd_per_million_tokens": "1.5381",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -11466,8 +11466,8 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000888188",
-          "completion": "0.0000015082",
+          "prompt": "0.00000084347",
+          "completion": "0.0000015381",
           "input_cache_read": "0.0000002"
         },
         "top_provider": {
@@ -12002,8 +12002,8 @@
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
         "max_output_tokens": 943718,
-        "input_usd_per_million_tokens": "0.045",
-        "output_usd_per_million_tokens": "0.25",
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.4",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -12053,9 +12053,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000045",
-          "completion": "0.00000025",
-          "input_cache_read": "0.0000000025"
+          "prompt": "0.0000001",
+          "completion": "0.0000004",
+          "input_cache_read": "0.000000002"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -21158,8 +21158,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 235929,
-        "input_usd_per_million_tokens": "0.09",
-        "output_usd_per_million_tokens": "0.27",
+        "input_usd_per_million_tokens": "0.0765",
+        "output_usd_per_million_tokens": "0.2295",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -21207,9 +21207,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000009",
-          "completion": "0.00000027",
-          "input_cache_read": "0.000000045"
+          "prompt": "0.0000000765",
+          "completion": "0.0000002295",
+          "input_cache_read": "0.00000003825"
         },
         "top_provider": {
           "context_length": 262144,
@@ -25837,114 +25837,6 @@
       }
     },
     {
-      "route_id": "meta/muse-spark-1.2-contributor",
-      "scope": "openrouter_api_route",
-      "catalog_model_id_candidate": "muse-spark-1.2-contributor",
-      "priority": {
-        "identity": 50,
-        "limits": 90,
-        "capabilities": 90,
-        "semantics": 90,
-        "pricing": 90
-      },
-      "fields": {
-        "context_length_tokens": 1048576,
-        "max_input_tokens": null,
-        "max_output_tokens": 943718,
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.2",
-        "supports_verbosity": null,
-        "supported_parameters": [
-          "include_reasoning",
-          "max_tokens",
-          "reasoning",
-          "reasoning_effort",
-          "repetition_penalty",
-          "response_format",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_p"
-        ]
-      },
-      "raw": {
-        "id": "meta/muse-spark-1.2-contributor",
-        "canonical_slug": "meta/muse-spark-1.2-contributor-20260805",
-        "hugging_face_id": null,
-        "is_open_weight": false,
-        "name": "Meta: Muse Spark 1.2 Contributor",
-        "created": 1787336476,
-        "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
-        "context_length": 1048576,
-        "architecture": {
-          "modality": "text+image+file+video->text",
-          "input_modalities": [
-            "text",
-            "image",
-            "video",
-            "file"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0.0000001",
-          "completion": "0.0000002",
-          "web_search": "0.0025",
-          "input_cache_read": "0.000000002"
-        },
-        "top_provider": {
-          "context_length": 1048576,
-          "max_completion_tokens": 943718,
-          "is_moderated": true
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "include_reasoning",
-          "max_tokens",
-          "reasoning",
-          "reasoning_effort",
-          "repetition_penalty",
-          "response_format",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_p"
-        ],
-        "default_parameters": {},
-        "supported_voices": null,
-        "knowledge_cutoff": null,
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/meta/muse-spark-1.2-contributor-20260805/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/chat/completions",
-          "/api/v1/completions",
-          "/api/v1/messages",
-          "/api/v1/responses"
-        ],
-        "reasoning": {
-          "mandatory": true,
-          "supported_efforts": [
-            "xhigh",
-            "high",
-            "medium",
-            "low",
-            "minimal"
-          ],
-          "default_effort": "medium"
-        }
-      }
-    },
-    {
       "route_id": "meta/muse-spark-1.3",
       "scope": "openrouter_api_route",
       "catalog_model_id_candidate": "muse-spark-1.3",
@@ -26004,13 +25896,12 @@
         "pricing": {
           "prompt": "0.00000125",
           "completion": "0.00000425",
-          "web_search": "0.0025",
           "input_cache_read": "0.00000015"
         },
         "top_provider": {
           "context_length": 1048576,
           "max_completion_tokens": 943718,
-          "is_moderated": true
+          "is_moderated": false
         },
         "per_request_limits": null,
         "supported_parameters": [
@@ -26187,115 +26078,6 @@
             "coding_agent_index": 37
           }
         },
-        "reasoning": {
-          "mandatory": true,
-          "supported_efforts": [
-            "max",
-            "xhigh",
-            "high",
-            "medium",
-            "low",
-            "minimal"
-          ],
-          "default_effort": "medium"
-        }
-      }
-    },
-    {
-      "route_id": "meta/muse-spark-1.3-contributor",
-      "scope": "openrouter_api_route",
-      "catalog_model_id_candidate": "muse-spark-1.3-contributor",
-      "priority": {
-        "identity": 50,
-        "limits": 90,
-        "capabilities": 90,
-        "semantics": 90,
-        "pricing": 90
-      },
-      "fields": {
-        "context_length_tokens": 1048576,
-        "max_input_tokens": null,
-        "max_output_tokens": 943718,
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.2",
-        "supports_verbosity": null,
-        "supported_parameters": [
-          "include_reasoning",
-          "max_tokens",
-          "reasoning",
-          "reasoning_effort",
-          "repetition_penalty",
-          "response_format",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_p"
-        ]
-      },
-      "raw": {
-        "id": "meta/muse-spark-1.3-contributor",
-        "canonical_slug": "meta/muse-spark-1.3-contributor-20260902",
-        "hugging_face_id": null,
-        "is_open_weight": false,
-        "name": "Meta: Muse Spark 1.3 Contributor",
-        "created": 1788381519,
-        "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
-        "context_length": 1048576,
-        "architecture": {
-          "modality": "text+image+file+video->text",
-          "input_modalities": [
-            "text",
-            "image",
-            "video",
-            "file"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0.0000001",
-          "completion": "0.0000002",
-          "web_search": "0.0025",
-          "input_cache_read": "0.000000002"
-        },
-        "top_provider": {
-          "context_length": 1048576,
-          "max_completion_tokens": 943718,
-          "is_moderated": true
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "include_reasoning",
-          "max_tokens",
-          "reasoning",
-          "reasoning_effort",
-          "repetition_penalty",
-          "response_format",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_p"
-        ],
-        "default_parameters": {},
-        "supported_voices": null,
-        "knowledge_cutoff": null,
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/meta/muse-spark-1.3-contributor-20260902/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/chat/completions",
-          "/api/v1/completions",
-          "/api/v1/messages",
-          "/api/v1/responses"
-        ],
         "reasoning": {
           "mandatory": true,
           "supported_efforts": [
@@ -27515,8 +27297,8 @@
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
         "max_output_tokens": 524288,
-        "input_usd_per_million_tokens": "0.15",
-        "output_usd_per_million_tokens": "0.6",
+        "input_usd_per_million_tokens": "0.075",
+        "output_usd_per_million_tokens": "0.3",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -27565,9 +27347,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000015",
+          "prompt": "0.000000075",
+          "completion": "0.0000003",
+          "input_cache_read": "0.0000000075",
           "overrides": [
             {
               "utc_start": 1500,
@@ -27934,21 +27716,30 @@
         "pricing": 90
       },
       "fields": {
-        "context_length_tokens": 1000000,
+        "context_length_tokens": 1048576,
         "max_input_tokens": null,
         "max_output_tokens": 524288,
         "input_usd_per_million_tokens": "0.8",
         "output_usd_per_million_tokens": "3.1",
         "supports_verbosity": null,
         "supported_parameters": [
+          "frequency_penalty",
           "include_reasoning",
+          "logit_bias",
+          "logprobs",
           "max_tokens",
+          "presence_penalty",
           "reasoning",
           "reasoning_effort",
+          "repetition_penalty",
           "response_format",
+          "stop",
+          "structured_outputs",
           "temperature",
           "tool_choice",
           "tools",
+          "top_k",
+          "top_logprobs",
           "top_p"
         ]
       },
@@ -27960,7 +27751,7 @@
         "name": "MiniMax: MiniMax M4",
         "created": 1796311489,
         "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
-        "context_length": 1000000,
+        "context_length": 1048576,
         "architecture": {
           "modality": "text+image+video->text",
           "input_modalities": [
@@ -27986,14 +27777,23 @@
         },
         "per_request_limits": null,
         "supported_parameters": [
+          "frequency_penalty",
           "include_reasoning",
+          "logit_bias",
+          "logprobs",
           "max_tokens",
+          "presence_penalty",
           "reasoning",
           "reasoning_effort",
+          "repetition_penalty",
           "response_format",
+          "stop",
+          "structured_outputs",
           "temperature",
           "tool_choice",
           "tools",
+          "top_k",
+          "top_logprobs",
           "top_p"
         ],
         "default_parameters": {},
@@ -28892,6 +28692,226 @@
             "decision_index": null,
             "coding_agent_index": null
           }
+        }
+      }
+    },
+    {
+      "route_id": "mistralai/mistral-5-flash",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 1048576,
+        "max_input_tokens": null,
+        "max_output_tokens": 262144,
+        "input_usd_per_million_tokens": "0.105",
+        "output_usd_per_million_tokens": "0.3",
+        "supports_verbosity": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "top_logprobs",
+          "top_p"
+        ]
+      },
+      "raw": {
+        "id": "mistralai/mistral-5-flash",
+        "canonical_slug": "mistralai/mistral-5-flash-20261217",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Mistral: Mistral 5 Flash",
+        "created": 1797522689,
+        "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Mistral",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.000000105",
+          "completion": "0.0000003",
+          "input_cache_read": "0.0000000125"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 262144,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/mistralai/mistral-5-flash-20261217/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true,
+          "default_enabled": true,
+          "supported_efforts": [
+            "max",
+            "high",
+            "low"
+          ],
+          "default_effort": "high"
+        }
+      }
+    },
+    {
+      "route_id": "mistralai/mistral-5-nano",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 1048576,
+        "max_input_tokens": null,
+        "max_output_tokens": 262144,
+        "input_usd_per_million_tokens": "0.0525",
+        "output_usd_per_million_tokens": "0.15",
+        "supports_verbosity": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "top_logprobs",
+          "top_p"
+        ]
+      },
+      "raw": {
+        "id": "mistralai/mistral-5-nano",
+        "canonical_slug": "mistralai/mistral-5-nano-20261217",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Mistral: Mistral 5 Nano",
+        "created": 1797522689,
+        "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Mistral",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.0000000525",
+          "completion": "0.00000015",
+          "input_cache_read": "0.00000000625"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 262144,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/mistralai/mistral-5-nano-20261217/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true,
+          "default_enabled": true,
+          "supported_efforts": [
+            "max",
+            "high",
+            "low"
+          ],
+          "default_effort": "high"
         }
       }
     },
@@ -32528,81 +32548,6 @@
           "/api/v1/completions",
           "/api/v1/messages",
           "/api/v1/responses"
-        ]
-      }
-    },
-    {
-      "route_id": "morph/morph-v3-fast:batch",
-      "scope": "openrouter_api_route",
-      "catalog_model_id_candidate": null,
-      "priority": {
-        "identity": 50,
-        "limits": 90,
-        "capabilities": 90,
-        "semantics": 90,
-        "pricing": 90
-      },
-      "fields": {
-        "context_length_tokens": 81920,
-        "max_input_tokens": null,
-        "max_output_tokens": 38000,
-        "input_usd_per_million_tokens": "0.4",
-        "output_usd_per_million_tokens": "0.6",
-        "supports_verbosity": null,
-        "supported_parameters": [
-          "max_tokens",
-          "stop",
-          "temperature"
-        ]
-      },
-      "raw": {
-        "id": "morph/morph-v3-fast:batch",
-        "canonical_slug": "morph/morph-v3-fast",
-        "hugging_face_id": "",
-        "is_open_weight": false,
-        "name": "Morph: Morph V3 Fast (batch)",
-        "created": 1751910002,
-        "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
-        "context_length": 81920,
-        "architecture": {
-          "modality": "text->text",
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0.0000004",
-          "completion": "0.0000006"
-        },
-        "top_provider": {
-          "context_length": 81920,
-          "max_completion_tokens": 38000,
-          "is_moderated": false
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "max_tokens",
-          "stop",
-          "temperature"
-        ],
-        "default_parameters": {
-          "temperature": null,
-          "top_p": null,
-          "frequency_penalty": null
-        },
-        "supported_voices": null,
-        "knowledge_cutoff": null,
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/morph/morph-v3-fast/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/batches"
         ]
       }
     },
@@ -52049,8 +51994,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 40960,
-        "input_usd_per_million_tokens": "0.076",
-        "output_usd_per_million_tokens": "0.112",
+        "input_usd_per_million_tokens": "0.085",
+        "output_usd_per_million_tokens": "0.125",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -52098,9 +52043,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000076",
-          "completion": "0.000000112",
-          "input_cache_read": "0.000000069"
+          "prompt": "0.000000085",
+          "completion": "0.000000125",
+          "input_cache_read": "0.0000000765"
         },
         "top_provider": {
           "context_length": 262144,
@@ -55685,8 +55630,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 235929,
-        "input_usd_per_million_tokens": "0.15",
-        "output_usd_per_million_tokens": "1.875",
+        "input_usd_per_million_tokens": "0.2",
+        "output_usd_per_million_tokens": "2.5",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -55731,9 +55676,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000015",
-          "completion": "0.000001875",
-          "input_cache_read": "0.0000000375"
+          "prompt": "0.0000002",
+          "completion": "0.0000025",
+          "input_cache_read": "0.00000005"
         },
         "top_provider": {
           "context_length": 262144,
@@ -59438,7 +59383,7 @@
         },
         "supported_voices": null,
         "knowledge_cutoff": null,
-        "expiration_date": null,
+        "expiration_date": "2026-12-24",
         "links": {
           "details": "/api/v1/models/thinkingmachines/inkling-small-20260730/endpoints"
         },
@@ -63960,8 +63905,8 @@
         "context_length_tokens": 202752,
         "max_input_tokens": null,
         "max_output_tokens": 131072,
-        "input_usd_per_million_tokens": "0.4",
-        "output_usd_per_million_tokens": "1.75",
+        "input_usd_per_million_tokens": "0.6",
+        "output_usd_per_million_tokens": "2.2",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -64004,9 +63949,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.0000004",
-          "completion": "0.00000175",
-          "input_cache_read": "0.00000008"
+          "prompt": "0.0000006",
+          "completion": "0.0000022",
+          "input_cache_read": "0.00000011"
         },
         "top_provider": {
           "context_length": 202752,
@@ -64043,7 +63988,7 @@
         },
         "supported_voices": null,
         "knowledge_cutoff": null,
-        "expiration_date": null,
+        "expiration_date": "2026-12-31",
         "links": {
           "details": "/api/v1/models/z-ai/glm-4.7-20251222/endpoints"
         },
@@ -65867,9 +65812,9 @@
       "fields": {
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 131072,
-        "input_usd_per_million_tokens": "0.074",
-        "output_usd_per_million_tokens": "0.24",
+        "max_output_tokens": 943718,
+        "input_usd_per_million_tokens": "0.042",
+        "output_usd_per_million_tokens": "0.184",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -65918,14 +65863,14 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000074",
-          "completion": "0.00000024",
-          "input_cache_read": "0.00000002"
+          "prompt": "0.000000042",
+          "completion": "0.000000184",
+          "input_cache_read": "0.000000041"
         },
         "top_provider": {
           "context_length": 1048576,
-          "max_completion_tokens": 131072,
-          "is_moderated": true
+          "max_completion_tokens": 943718,
+          "is_moderated": false
         },
         "per_request_limits": null,
         "supported_parameters": [
@@ -70565,9 +70510,9 @@
       "fields": {
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 131072,
-        "input_usd_per_million_tokens": "0.074",
-        "output_usd_per_million_tokens": "0.24",
+        "max_output_tokens": 943718,
+        "input_usd_per_million_tokens": "0.042",
+        "output_usd_per_million_tokens": "0.184",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -70620,14 +70565,14 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000074",
-          "completion": "0.00000024",
-          "input_cache_read": "0.00000002"
+          "prompt": "0.000000042",
+          "completion": "0.000000184",
+          "input_cache_read": "0.000000041"
         },
         "top_provider": {
           "context_length": 1048576,
-          "max_completion_tokens": 131072,
-          "is_moderated": true
+          "max_completion_tokens": 943718,
+          "is_moderated": false
         },
         "per_request_limits": null,
         "supported_parameters": [

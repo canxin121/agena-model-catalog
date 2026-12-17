@@ -26466,9 +26466,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "1",
-          "output_usd_per_million_tokens": "2.625",
-          "cache_read_usd_per_million_tokens": "0.02"
+          "input_usd_per_million_tokens": "0.67",
+          "output_usd_per_million_tokens": "1.75875",
+          "cache_read_usd_per_million_tokens": "0.0134"
         },
         "source": {
           "upstream": "models.dev",
@@ -103675,9 +103675,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.35",
+          "input_usd_per_million_tokens": "0.14",
           "output_usd_per_million_tokens": "0.28",
-          "cache_read_usd_per_million_tokens": "0.06"
+          "cache_read_usd_per_million_tokens": "0.0028"
         },
         "source": {
           "upstream": "models.dev",
@@ -116918,259 +116918,90 @@
     },
     "muse-spark-1.2-contributor": {
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 1048576,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows.",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "concentrate",
           "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "Muse Spark 1.2 Contributor",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "temperature": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "audio": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "document": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "video": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.2-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2026-08-05",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "concentrate",
           "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "lifecycle": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "deprecated",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "opencode-go",
           "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 131072,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "concentrate",
           "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "Muse",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": {
-          "input_usd_per_million_tokens": "0.1",
-          "output_usd_per_million_tokens": "0.2",
-          "cache_read_usd_per_million_tokens": "0.002"
-        },
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
-      },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "meta"
-        ],
-        "observations": [
-          {
-            "provider": "meta",
-            "source_id": "muse-spark-1.2-contributor"
-          }
-        ]
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2026-08-05",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "concentrate",
           "source_id": "muse-spark-1.2-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "thinking_modes": {
@@ -117433,265 +117264,103 @@
     },
     "muse-spark-1.3-contributor": {
       "context_window_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 1048576,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It improves long-horizon agent collaboration, instruction following, and coding efficiency relative to Muse Spark 1.2.",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "bothub",
           "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "display_name": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "Muse Spark 1.3 Contributor",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "bothub",
           "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "features": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "reasoning": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "structured_output": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "temperature": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "tool_calling": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "input": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "items": {
-          "audio": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "document": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "image": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          },
-          "video": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "meta",
-              "source_id": "muse-spark-1.3-contributor",
-              "priority": 70,
-              "policy_rank": 16
-            }
-          }
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2026-09-02",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "bothub",
           "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "lifecycle": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "deprecated",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "opencode-go",
           "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
       },
       "max_output_tokens": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": 131072,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": false,
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "bothub",
           "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "origin": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": "Muse",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "output_modalities": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "text"
-        ],
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "pricing": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": {
-          "input_usd_per_million_tokens": "0.1",
-          "output_usd_per_million_tokens": "0.2",
-          "cache_read_usd_per_million_tokens": "0.002"
-        },
-        "source": {
-          "upstream": "models.dev",
-          "provider": "meta",
-          "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
-        }
-      },
-      "provider_sources": {
-        "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
-        "value": [
-          "meta"
-        ],
-        "observations": [
-          {
-            "provider": "meta",
-            "source_id": "muse-spark-1.3-contributor"
-          }
-        ]
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
         "kind": "upstream_field_observation",
-        "scope": "publisher_api_model",
+        "scope": "legacy_exact_id_fallback",
         "value": "2026-09-02",
         "source": {
           "upstream": "models.dev",
-          "provider": "meta",
+          "provider": "bothub",
           "source_id": "muse-spark-1.3-contributor",
-          "priority": 70,
-          "policy_rank": 16
+          "priority": 20,
+          "policy_rank": 0
         }
       },
       "thinking_modes": {
-        "kind": "derived_from_models.dev_reasoning_options",
-        "upstream": "models.dev",
-        "priority": 70
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "muse-wonder-1.0": {
@@ -153564,6 +153233,227 @@
           "upstream": "models.dev",
           "provider": "sensenova",
           "source_id": "sensenova-6.8-flash-lite",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "thinking_modes": {
+        "kind": "derived_from_models.dev_reasoning_options",
+        "upstream": "models.dev",
+        "priority": 70
+      }
+    },
+    "sensenova-6.9-flash": {
+      "context_window_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 1048576,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "description": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "SenseNova multimodal agent model for office work and visual creation, with deep thinking, tool calling and long context",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "display_name": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "SenseNova 6.9 Flash",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "features": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "sensenova",
+              "source_id": "sensenova-6.9-flash",
+              "priority": 70,
+              "policy_rank": 20
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "sensenova",
+              "source_id": "sensenova-6.9-flash",
+              "priority": 70,
+              "policy_rank": 20
+            }
+          },
+          "temperature": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "sensenova",
+              "source_id": "sensenova-6.9-flash",
+              "priority": 70,
+              "policy_rank": 20
+            }
+          },
+          "tool_calling": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "sensenova",
+              "source_id": "sensenova-6.9-flash",
+              "priority": 70,
+              "policy_rank": 20
+            }
+          }
+        }
+      },
+      "input": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "image": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "sensenova",
+              "source_id": "sensenova-6.9-flash",
+              "priority": 70,
+              "policy_rank": 20
+            }
+          },
+          "text": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "sensenova",
+              "source_id": "sensenova-6.9-flash",
+              "priority": 70,
+              "policy_rank": 20
+            }
+          }
+        }
+      },
+      "last_updated": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-14",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "max_input_tokens": {
+        "kind": "existing_catalog_or_pipeline_value"
+      },
+      "max_output_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 393216,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "open_weights": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": false,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "origin": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "SenseNova",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "output_modalities": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "text"
+        ],
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "pricing": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "0.15",
+          "output_usd_per_million_tokens": "0.6",
+          "cache_read_usd_per_million_tokens": "0.015"
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
+          "priority": 70,
+          "policy_rank": 20
+        }
+      },
+      "provider_sources": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "sensenova"
+        ],
+        "observations": [
+          {
+            "provider": "sensenova",
+            "source_id": "sensenova-6.9-flash"
+          }
+        ]
+      },
+      "release_date": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-14",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "sensenova",
+          "source_id": "sensenova-6.9-flash",
           "priority": 70,
           "policy_rank": 20
         }

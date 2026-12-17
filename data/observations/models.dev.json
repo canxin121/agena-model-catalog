@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "66ff6b1aea346b8be530b99a77447a02daa16ebdc67e3e069a958e059b478159",
+    "sha256": "eb992931bb63369d5b3a99bc7614ee313626d66940b5e7df34458604e19fd121",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2002,9 +2002,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1,
-          "output": 2.625,
-          "cache_read": 0.02
+          "input": 0.67,
+          "output": 1.75875,
+          "cache_read": 0.0134
         },
         "canonical_model_id": "deepseek/deepseek-v3-0324"
       }
@@ -2581,8 +2581,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5082,
+          "input": 0.84347,
+          "output": 1.5381,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -8356,9 +8356,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
-          "output": 0.9,
-          "cache_read": 0.05
+          "input": 0.0698,
+          "output": 1.32
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -16183,9 +16182,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.35,
+          "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.06
+          "cache_read": 0.0028
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -18892,75 +18891,6 @@
       }
     },
     {
-      "canonical_model_id": "muse-spark-1.2-contributor",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "meta",
-        "source_id": "muse-spark-1.2-contributor",
-        "priority": 70,
-        "policy_rank": 16
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "muse-spark-1.2-contributor",
-        "name": "Muse Spark 1.2 Contributor",
-        "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows.",
-        "family": "muse-spark",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high",
-              "xhigh"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2026-08-05",
-        "last_updated": "2026-08-05",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
-        },
-        "canonical_model_id": "meta/muse-spark-1.2"
-      }
-    },
-    {
       "canonical_model_id": "muse-spark-1.3",
       "scope": "publisher_api_model",
       "source": {
@@ -19025,75 +18955,6 @@
           "input": 1.25,
           "output": 4.25,
           "cache_read": 0.15
-        },
-        "canonical_model_id": "meta/muse-spark-1.3"
-      }
-    },
-    {
-      "canonical_model_id": "muse-spark-1.3-contributor",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "meta",
-        "source_id": "muse-spark-1.3-contributor",
-        "priority": 70,
-        "policy_rank": 16
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "muse-spark-1.3-contributor",
-        "name": "Muse Spark 1.3 Contributor",
-        "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It improves long-horizon agent collaboration, instruction following, and coding efficiency relative to Muse Spark 1.2.",
-        "family": "muse-spark",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high",
-              "xhigh"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2026-09-02",
-        "last_updated": "2026-09-02",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
         },
         "canonical_model_id": "meta/muse-spark-1.3"
       }
@@ -20083,7 +19944,7 @@
       "raw": {
         "id": "qwen-plus-character",
         "name": "Qwen Plus Character",
-        "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+        "description": "Qwen role-playing model for character chat with consistent personas and empathetic dialogue",
         "family": "qwen-plus",
         "attachment": false,
         "reasoning": false,
@@ -22530,9 +22391,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.076,
+          "output": 0.112,
+          "cache_read": 0.069
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -25281,6 +25142,72 @@
           "output": 0,
           "cache_read": 0
         }
+      }
+    },
+    {
+      "canonical_model_id": "sensenova-6.9-flash",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "sensenova",
+        "source_id": "sensenova-6.9-flash",
+        "priority": 70,
+        "policy_rank": 20
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "sensenova-6.9-flash",
+        "name": "SenseNova 6.9 Flash",
+        "description": "SenseNova multimodal agent model for office work and visual creation, with deep thinking, tool calling and long context",
+        "family": "sensenova-flash",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          },
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
+        },
+        "canonical_model_id": "sensenova/sensenova-6.9-flash"
       }
     },
     {

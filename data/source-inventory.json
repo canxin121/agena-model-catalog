@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "66ff6b1aea346b8be530b99a77447a02daa16ebdc67e3e069a958e059b478159",
+      "snapshot_sha256": "eb992931bb63369d5b3a99bc7614ee313626d66940b5e7df34458604e19fd121",
       "snapshot_record_count": 330
     },
     {
@@ -52,9 +52,9 @@
       "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json",
       "snapshot_status": "current",
-      "snapshot_sha256": "7ff5503bde9e8279da7ca970708d57c74c70a614fd82f7914cc74f511bbddfab",
-      "snapshot_record_count": 2396,
-      "last_successful_retrieval": "2026-12-16T15:29:45+00:00"
+      "snapshot_sha256": "e0dc14689ba8b47938b7e4f4025c2d18e2eac3d0ea804a52d70ef202976f7ea5",
+      "snapshot_record_count": 2401,
+      "last_successful_retrieval": "2026-12-17T19:09:08+00:00"
     },
     {
       "id": "openrouter",
@@ -94,9 +94,9 @@
       "published_snapshot": "data/routes/litellm.json",
       "selection": "route-level price and limit cross-check; no global fallback without explicit route mapping",
       "snapshot_status": "current",
-      "snapshot_sha256": "2551c3da2a994582ff0b81acd65f9eaeed47e7c0f239a1e134a08af25d2c3633",
-      "snapshot_record_count": 7548,
-      "last_successful_retrieval": "2026-12-16T15:29:45+00:00"
+      "snapshot_sha256": "46ff675654e906bd049b01ac0a4d7949c99ffea6e67cf6a93c9a453bfa62f4d8",
+      "snapshot_record_count": 7602,
+      "last_successful_retrieval": "2026-12-17T19:09:08+00:00"
     },
     {
       "id": "codex-client",
@@ -132,14 +132,14 @@
     }
   ],
   "route_record_counts": {
-    "models.dev_allowlisted_observations": 404,
-    "models.dev_exact_id_fallback_candidates": 741,
+    "models.dev_allowlisted_observations": 403,
+    "models.dev_exact_id_fallback_candidates": 745,
     "models.dev_route_limit_caps": 19,
     "openrouter": 472,
-    "litellm": 7548
+    "litellm": 7602
   },
   "artifact_record_counts": {
     "huggingface": 1025
   },
-  "model_provenance_count": 1941
+  "model_provenance_count": 1942
 }

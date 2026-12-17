@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "4dd927a6e7fa898fe27e0c0c5c82a2ad2299ffdc03d3e035bfa5c46ea4c1e65c",
+    "sha256": "66ff6b1aea346b8be530b99a77447a02daa16ebdc67e3e069a958e059b478159",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2581,9 +2581,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.64403,
-          "output": 1.5804,
-          "cache_read": 0.21
+          "input": 0.888188,
+          "output": 1.5082,
+          "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
       }
@@ -8356,8 +8356,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0698,
-          "output": 1.32
+          "input": 0.25,
+          "output": 0.9,
+          "cache_read": 0.05
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -14888,9 +14889,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.5,
-          "cache_read": 0.3
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "canonical_model_id": "moonshotai/kimi-k3"
       }
@@ -16182,9 +16183,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.35,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.06
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -17517,9 +17518,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.09,
-          "output": 0.45,
-          "cache_read": 0.0075
+          "input": 0.0975,
+          "output": 0.39,
+          "cache_read": 0.00975
         },
         "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
       }
@@ -25214,9 +25215,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.268,
-          "cache_read": 0.0023
+          "input": 0.02,
+          "output": 0.15
         },
         "canonical_model_id": "alibaba/qwen4-35b-a3b"
       }

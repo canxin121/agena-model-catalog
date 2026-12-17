@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "8f9893ecfc9814e1e53f18487094a4a7e1d2304d0b5f5dbba3c5b19f528b765a",
+    "sha256": "4dd927a6e7fa898fe27e0c0c5c82a2ad2299ffdc03d3e035bfa5c46ea4c1e65c",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -9584,6 +9584,7 @@
           "context": 1000000,
           "output": 32768
         },
+        "status": "deprecated",
         "cost": {
           "input": 0.35,
           "output": 0.7,

@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "fce93195932927caf65abbf629b00a60bef62fba8e347f18bab20ab2f3fbfc4e",
+      "snapshot_sha256": "fe018e415c5cfc566fe7d12aa477d6133add3306cb2f5ac2cdd654fbd38829a3",
       "snapshot_record_count": 330
     },
     {
@@ -52,9 +52,9 @@
       "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json",
       "snapshot_status": "current",
-      "snapshot_sha256": "e0dc14689ba8b47938b7e4f4025c2d18e2eac3d0ea804a52d70ef202976f7ea5",
-      "snapshot_record_count": 2401,
-      "last_successful_retrieval": "2026-12-17T19:09:08+00:00"
+      "snapshot_sha256": "31cbb088841c3cd71806de786d9d45e4f4d9e99801872c409715186a7602d095",
+      "snapshot_record_count": 2402,
+      "last_successful_retrieval": "2026-12-18T23:46:18+00:00"
     },
     {
       "id": "openrouter",
@@ -94,9 +94,9 @@
       "published_snapshot": "data/routes/litellm.json",
       "selection": "route-level price and limit cross-check; no global fallback without explicit route mapping",
       "snapshot_status": "current",
-      "snapshot_sha256": "46ff675654e906bd049b01ac0a4d7949c99ffea6e67cf6a93c9a453bfa62f4d8",
-      "snapshot_record_count": 7602,
-      "last_successful_retrieval": "2026-12-17T19:09:08+00:00"
+      "snapshot_sha256": "b788647860344190e38b14b786a7e15cabd350bb14cd300afb8a434482adce5a",
+      "snapshot_record_count": 7629,
+      "last_successful_retrieval": "2026-12-18T23:46:18+00:00"
     },
     {
       "id": "codex-client",
@@ -136,7 +136,7 @@
     "models.dev_exact_id_fallback_candidates": 745,
     "models.dev_route_limit_caps": 19,
     "openrouter": 475,
-    "litellm": 7602
+    "litellm": 7629
   },
   "artifact_record_counts": {
     "huggingface": 1025

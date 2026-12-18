@@ -3,9 +3,9 @@
   "source": {
     "id": "litellm",
     "status": "current",
-    "sha256": "46ff675654e906bd049b01ac0a4d7949c99ffea6e67cf6a93c9a453bfa62f4d8",
-    "record_count": 7602,
-    "retrieved_at": "2026-12-17T19:09:08+00:00"
+    "sha256": "b788647860344190e38b14b786a7e15cabd350bb14cd300afb8a434482adce5a",
+    "record_count": 7629,
+    "retrieved_at": "2026-12-18T23:46:18+00:00"
   },
   "scope": "provider_route_reference",
   "records": [
@@ -10940,7 +10940,8 @@
           "search_context_size_low": 0.014,
           "search_context_size_medium": 0.014
         },
-        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+        "supports_service_tier": true
       }
     },
     {
@@ -10981,7 +10982,8 @@
           "search_context_size_low": 0.014,
           "search_context_size_medium": 0.014
         },
-        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+        "supports_service_tier": true
       }
     },
     {
@@ -14820,6 +14822,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -14884,6 +14887,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -14948,6 +14952,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -15012,6 +15017,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -15165,6 +15171,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_tool_choice": true,
         "supports_vision": true
       }
@@ -20372,6 +20379,49 @@
         "litellm_provider": "azure",
         "mode": "realtime",
         "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+        "successor_model": "azure/gpt-live-1.1",
+        "supported_endpoints": [
+          "/v1/live/sessions"
+        ],
+        "supported_modalities": [
+          "text",
+          "audio"
+        ],
+        "supported_output_modalities": [
+          "text",
+          "audio"
+        ],
+        "supports_audio_input": true,
+        "supports_audio_output": true,
+        "supports_function_calling": true
+      }
+    },
+    {
+      "route_id": "azure/gpt-live-1.1",
+      "provider": "azure",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+      },
+      "raw": {
+        "deprecation_date": "2027-02-19",
+        "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus2/models?api-version=2024-10-01",
+        "input_cost_per_second": 0.000833333333333,
+        "litellm_provider": "azure",
+        "mode": "realtime",
+        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
         "supported_endpoints": [
           "/v1/live/sessions"
         ],
@@ -24102,7 +24152,8 @@
           "search_context_size_low": 0.014,
           "search_context_size_medium": 0.014
         },
-        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+        "supports_service_tier": true
       }
     },
     {
@@ -24163,6 +24214,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -24207,7 +24259,8 @@
           "search_context_size_low": 0.014,
           "search_context_size_medium": 0.014
         },
-        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+        "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+        "supports_service_tier": true
       }
     },
     {
@@ -24268,6 +24321,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_service_tier": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -27821,8 +27875,10 @@
         "supported_output_modalities": [
           "text"
         ],
+        "supports_max_completion_tokens": false,
         "supports_native_streaming": true,
-        "supports_pdf_input": false
+        "supports_pdf_input": false,
+        "supports_stream_options": false
       }
     },
     {
@@ -34715,7 +34771,9 @@
         "output_cost_per_token": 4e-08,
         "source": "https://marketplace.microsoft.com/en/marketplace/apps/000-000.ministral-3b-2410-offer?tab=Overview",
         "supports_function_calling": true,
+        "supports_max_completion_tokens": false,
         "supports_pdf_input": false,
+        "supports_stream_options": false,
         "supports_tool_choice": true
       }
     },
@@ -34779,7 +34837,9 @@
         "output_cost_per_token": 1.5e-06,
         "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
         "supports_function_calling": true,
+        "supports_max_completion_tokens": false,
         "supports_pdf_input": false,
+        "supports_stream_options": false,
         "supports_tool_choice": true,
         "supports_vision": true
       }
@@ -34817,9 +34877,11 @@
         "source": "https://docs.mistral.ai/models/mistral-large-4-0",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_max_completion_tokens": true,
         "supports_pdf_input": false,
         "supports_reasoning": true,
         "supports_response_schema": true,
+        "supports_stream_options": true,
         "supports_tool_choice": true,
         "supports_vision": true
       }
@@ -34852,7 +34914,9 @@
         "output_cost_per_token": 6e-06,
         "source": "https://marketplace.microsoft.com/en/marketplace/apps/000-000.mistral-ai-large-2407-offer?tab=Overview",
         "supports_function_calling": true,
+        "supports_max_completion_tokens": false,
         "supports_pdf_input": false,
+        "supports_stream_options": false,
         "supports_tool_choice": true
       }
     },
@@ -34887,7 +34951,9 @@
         "output_cost_per_token": 2e-06,
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_max_completion_tokens": false,
         "supports_pdf_input": false,
+        "supports_stream_options": false,
         "supports_tool_choice": true
       }
     },
@@ -34927,8 +34993,10 @@
         "supported_output_modalities": [
           "text"
         ],
+        "supports_max_completion_tokens": true,
         "supports_pdf_input": false,
         "supports_response_schema": true,
+        "supports_stream_options": true,
         "supports_vision": true
       }
     },
@@ -34963,7 +35031,9 @@
         "output_cost_per_token": 1.5e-07,
         "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
         "supports_function_calling": true,
-        "supports_pdf_input": false
+        "supports_max_completion_tokens": false,
+        "supports_pdf_input": false,
+        "supports_stream_options": false
       }
     },
     {
@@ -35080,7 +35150,9 @@
         "mode": "chat",
         "output_cost_per_token": 3e-07,
         "supports_function_calling": true,
+        "supports_max_completion_tokens": false,
         "supports_pdf_input": false,
+        "supports_stream_options": false,
         "supports_tool_choice": true,
         "supports_vision": true
       }
@@ -80828,26 +80900,10 @@
         "input_cost_per_token_above_272k_tokens": 5.4e-07,
         "cache_creation_input_token_cost": 3.375e-07,
         "cache_creation_input_token_cost_above_272k_tokens": 6.75e-07,
-        "cache_creation_input_token_cost_above_272k_tokens_flex": 3.3e-07,
-        "cache_creation_input_token_cost_above_272k_tokens_priority": 1.32e-06,
-        "cache_creation_input_token_cost_flex": 1.65e-07,
-        "cache_creation_input_token_cost_priority": 6.6e-07,
         "cache_read_input_token_cost": 2.7e-08,
         "cache_read_input_token_cost_above_272k_tokens": 5.4e-08,
-        "cache_read_input_token_cost_above_272k_tokens_flex": 2.64e-08,
-        "cache_read_input_token_cost_above_272k_tokens_priority": 1.056e-07,
-        "cache_read_input_token_cost_flex": 1.32e-08,
-        "cache_read_input_token_cost_priority": 5.28e-08,
-        "input_cost_per_token_above_272k_tokens_flex": 2.64e-07,
-        "input_cost_per_token_above_272k_tokens_priority": 1.056e-06,
-        "input_cost_per_token_flex": 1.32e-07,
-        "input_cost_per_token_priority": 5.28e-07,
         "output_cost_per_token": 1.62e-06,
         "output_cost_per_token_above_272k_tokens": 2.43e-06,
-        "output_cost_per_token_above_272k_tokens_flex": 1.188e-06,
-        "output_cost_per_token_above_272k_tokens_priority": 4.752e-06,
-        "output_cost_per_token_flex": 7.92e-07,
-        "output_cost_per_token_priority": 3.168e-06,
         "search_context_cost_per_query": {
           "search_context_size_high": 0.0144,
           "search_context_size_low": 0.0144,
@@ -80905,26 +80961,10 @@
         "input_cost_per_token_above_272k_tokens": 5.4e-06,
         "cache_creation_input_token_cost": 3.375e-06,
         "cache_creation_input_token_cost_above_272k_tokens": 6.75e-06,
-        "cache_creation_input_token_cost_above_272k_tokens_flex": 3.3e-06,
-        "cache_creation_input_token_cost_above_272k_tokens_priority": 1.32e-05,
-        "cache_creation_input_token_cost_flex": 1.65e-06,
-        "cache_creation_input_token_cost_priority": 6.6e-06,
         "cache_read_input_token_cost": 2.7e-07,
         "cache_read_input_token_cost_above_272k_tokens": 5.4e-07,
-        "cache_read_input_token_cost_above_272k_tokens_flex": 2.64e-07,
-        "cache_read_input_token_cost_above_272k_tokens_priority": 1.056e-06,
-        "cache_read_input_token_cost_flex": 1.32e-07,
-        "cache_read_input_token_cost_priority": 5.28e-07,
-        "input_cost_per_token_above_272k_tokens_flex": 2.64e-06,
-        "input_cost_per_token_above_272k_tokens_priority": 1.056e-05,
-        "input_cost_per_token_flex": 1.32e-06,
-        "input_cost_per_token_priority": 5.28e-06,
         "output_cost_per_token": 1.62e-05,
         "output_cost_per_token_above_272k_tokens": 2.43e-05,
-        "output_cost_per_token_above_272k_tokens_flex": 1.188e-05,
-        "output_cost_per_token_above_272k_tokens_priority": 4.752e-05,
-        "output_cost_per_token_flex": 7.92e-06,
-        "output_cost_per_token_priority": 3.168e-05,
         "search_context_cost_per_query": {
           "search_context_size_high": 0.0144,
           "search_context_size_low": 0.0144,
@@ -93816,6 +93856,52 @@
       }
     },
     {
+      "route_id": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+      "provider": "databricks",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 384000,
+        "input_usd_per_million_tokens": "0.3",
+        "output_usd_per_million_tokens": "1.2",
+        "cache_read_usd_per_million_tokens": "0.006",
+        "cache_write_usd_per_million_tokens": "0.3",
+        "source_url": "https://api-docs.deepseek.com/quick_start/pricing"
+      },
+      "raw": {
+        "cache_creation_input_token_cost": 3e-07,
+        "cache_read_input_token_cost": 6e-09,
+        "input_cost_per_token": 3e-07,
+        "litellm_provider": "databricks",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 384000,
+        "metadata": {
+          "notes": "Databricks has not published a rate for DeepSeek V4.1 Flash 1214 Fast yet, so the prices are those of databricks/databricks-deepseek-v4-1-flash-1214, which are DeepSeek's own peak rates for DeepSeek-V4.1-Flash-1214 ($0.30 input, $1.20 output, $0.006 cache hit per 1M tokens), until the Databricks pricing page lists the endpoint. Databricks charges twice the regular rate for the 1017 Fast endpoint, so the published 1214 Fast rate may be higher. Cache writes are billed at the input rate, as on every Databricks row with no published cache write DBU."
+        },
+        "mode": "chat",
+        "output_cost_per_token": 1.2e-06,
+        "source": "https://api-docs.deepseek.com/quick_start/pricing",
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "supported_output_modalities": [
+          "text"
+        ],
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "databricks/databricks-deepseek-v4-flash-0731",
       "provider": "databricks",
       "scope": "provider_route_reference",
@@ -95116,7 +95202,7 @@
         "output_usd_per_million_tokens": "4.39999",
         "cache_read_usd_per_million_tokens": "0.25998",
         "cache_write_usd_per_million_tokens": "1.4",
-        "source_url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+        "source_url": "https://www.databricks.com/product/pricing/foundation-model-serving"
       },
       "raw": {
         "cache_creation_input_token_cost": 1.4e-06,
@@ -95130,13 +95216,13 @@
         "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
         "metadata": {
-          "notes": "Databricks has not published a rate for GLM 5.4 yet. Costs per token are inherited from databricks/databricks-glm-5-3 (the published 'GLM-5.2, 5.3' Global DBU rates times $0.070 per DBU) until the pricing page lists GLM 5.4. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+          "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU, from the pricing page's 'GLM-5.2, 5.3, 5.4' Pay Per Token row. The Priority Pay Per Token table lists only 'GLM-5.2, 5.3', so the '*_priority' costs are inherited from databricks/databricks-glm-5-3 until the page lists a Priority rate for GLM 5.4. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
         },
         "mode": "chat",
         "output_cost_per_token": 4.39999e-06,
         "output_cost_per_token_priority": 7.7e-06,
         "output_dbu_cost_per_token": 6.2857e-05,
-        "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+        "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
         "supported_modalities": [
           "text",
           "image"
@@ -116989,6 +117075,89 @@
         "output_cost_per_second_480p": 0.2205,
         "output_cost_per_second_720p": 0.473,
         "source": "https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video",
+        "supported_endpoints": [
+          "/v1/videos"
+        ],
+        "supported_modalities": [
+          "text"
+        ],
+        "supported_output_modalities": [
+          "video"
+        ]
+      }
+    },
+    {
+      "route_id": "fal_ai/bytedance/seedance-2.6/image-to-video",
+      "provider": "fal_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video"
+      },
+      "raw": {
+        "litellm_provider": "fal_ai",
+        "metadata": {
+          "comment": "fal bills $0.0226 per 1k tokens (720p), $0.0248 per 1k tokens (1080p), and $0.0100 per 1k tokens (4k) with tokens = h*w*seconds*24/1024; per second rates derived from that formula at 1280x720, 1920x1080, and 3840x2160; output_cost_per_second is the default resolution 720p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.48816,
+        "output_cost_per_second_1080p": 1.20528,
+        "output_cost_per_second_4k": 1.944,
+        "output_cost_per_second_720p": 0.48816,
+        "source": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video",
+        "supported_endpoints": [
+          "/v1/videos"
+        ],
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "supported_output_modalities": [
+          "video"
+        ]
+      }
+    },
+    {
+      "route_id": "fal_ai/bytedance/seedance-2.6/text-to-video",
+      "provider": "fal_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video"
+      },
+      "raw": {
+        "litellm_provider": "fal_ai",
+        "metadata": {
+          "comment": "fal bills $0.0226 per 1k tokens (720p), $0.0248 per 1k tokens (1080p), and $0.0100 per 1k tokens (4k) with tokens = h*w*seconds*24/1024; per second rates derived from that formula at 1280x720, 1920x1080, and 3840x2160; output_cost_per_second is the default resolution 720p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.48816,
+        "output_cost_per_second_1080p": 1.20528,
+        "output_cost_per_second_4k": 1.944,
+        "output_cost_per_second_720p": 0.48816,
+        "source": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video",
         "supported_endpoints": [
           "/v1/videos"
         ],
@@ -147424,6 +147593,37 @@
       }
     },
     {
+      "route_id": "fal_ai/pixelcut/expand",
+      "provider": "fal_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://fal.ai/models/pixelcut/expand"
+      },
+      "raw": {
+        "litellm_provider": "fal_ai",
+        "mode": "image_generation",
+        "output_cost_per_image": 0.02,
+        "source": "https://fal.ai/models/pixelcut/expand",
+        "supported_endpoints": [
+          "/v1/images/edits",
+          "/v1/images/generations"
+        ],
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "fal_ai/pixelcut/looping-video",
       "provider": "fal_ai",
       "scope": "provider_route_reference",
@@ -150915,9 +151115,10 @@
               "azure_ai",
               "bedrock",
               "bedrock_converse",
+              "databricks",
               "vertex_ai-anthropic_models"
             ],
-            "description": "Claude at version 5.1 or higher, in any id shape that contains claude-<family>-<major>-<minor>. The flag means the model accepts output_config on a message inside messages, which is how Claude Code sets effort per turn. On 2026-12-02 Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1 and Fable 5.2 answered 200 to such a message with the per-turn-control-2026-07-01 and mid-conversation-output-config-2026-07-01 betas on the Anthropic API, Bedrock InvokeModel (us-east-1) and Azure AI Foundry, and the three 5.5 models did on Vertex AI. Haiku 4.5, Opus 4.5 through 4.8, Sonnet 4.6, Sonnet 5 and Fable 5 answered 400 on every provider that served them. Opus 5 answered 200 on the Anthropic API and Vertex AI and 400 on Bedrock, so it is flagged on its own Anthropic and Vertex rows instead of here. A model without the flag has output_config removed from its messages when drop_params is on. A deployment overrides the flag with model_info supports_per_turn_effort.",
+            "description": "Claude at version 5.1 or higher, in any id shape that contains claude-<family>-<major>-<minor>. The flag means the model accepts output_config on a message inside messages, which is how Claude Code sets effort per turn. On 2026-12-02 Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1 and Fable 5.2 answered 200 to such a message with the per-turn-control-2026-07-01 and mid-conversation-output-config-2026-07-01 betas on the Anthropic API, Bedrock InvokeModel (us-east-1) and Azure AI Foundry, and the three 5.5 models did on Vertex AI. Haiku 4.5, Opus 4.5 through 4.8, Sonnet 4.6, Sonnet 5 and Fable 5 answered 400 on every provider that served them. Opus 5 answered 200 on the Anthropic API and Vertex AI and 400 on Bedrock, so it is flagged on its own Anthropic and Vertex rows instead of here. On 2026-12-15 Databricks' Anthropic Messages route answered the same way, 200 on Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1 and Fable 5.2 and 400 on Haiku 4.5, Opus 4.7, Opus 4.8, Sonnet 4.6, Sonnet 5 and Opus 5. A model without the flag has output_config removed from its messages when drop_params is on. A deployment overrides the flag with model_info supports_per_turn_effort.",
             "model_info": {
               "supports_per_turn_effort": true
             }
@@ -150982,14 +151183,14 @@
           },
           {
             "name": "gemini-implicit-caching-only",
-            "pattern": "^gemini/gemini-(?!.*(?:-tts|-image|-live|-audio|-embedding|-computer-use|-robotics|-transcribe|-translate))(?:[4-9]|[1-9][0-9]+)(?:[.-]|$)",
+            "pattern": "^gemini/gemini-(?!.*(?:-tts|-image|-live|-audio|-embedding|-computer-use|-robotics|-transcribe|-translate))(?:(?:[4-9]|[1-9][0-9]+)(?:[.-]|$)|helium(?:-|$))",
             "fill_missing_for_providers": [
               "gemini",
               "vertex_ai",
               "vertex_ai_beta",
               "vertex_ai-language-models"
             ],
-            "description": "Gemini 4 and later cache prompts implicitly and answer 400 to cachedContents creation on Vertex AI and Google AI Studio, so no explicit cache is created for them. Source check 2026-11-28: gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen and gemini-4-neon return INVALID_ARGUMENT 'does not support explicit context caching' on both, while gemini-3.8-flash and gemini-3.5-flash-lite create one. An exact entry that sets the flag wins over this rule.",
+            "description": "Gemini 4 and later, and Gemini Helium, cache prompts implicitly and answer 400 to cachedContents creation on Vertex AI and Google AI Studio, so no explicit cache is created for them. Source check 2026-11-28: gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen and gemini-4-neon return INVALID_ARGUMENT 'does not support explicit context caching' on both, while gemini-3.8-flash and gemini-3.5-flash-lite create one. Source check 2026-12-18: gemini-helium returns the same 400 on both. An exact entry that sets the flag wins over this rule.",
             "model_info": {
               "supports_explicit_context_caching": false
             }
@@ -160597,6 +160798,43 @@
       }
     },
     {
+      "route_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+      "provider": "fireworks_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "input_usd_per_million_tokens": "0.0375",
+        "output_usd_per_million_tokens": "0.15",
+        "cache_read_usd_per_million_tokens": "0.00075",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 7.5e-10,
+        "input_cost_per_token": 3.75e-08,
+        "litellm_provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "mode": "chat",
+        "output_cost_per_token": 1.5e-07,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
       "provider": "fireworks_ai",
       "scope": "provider_route_reference",
@@ -165251,7 +165489,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
-        "deprecation_date": "2026-12-18",
+        "deprecation_date": "2027-01-30",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "successor_model": "gemini/gemini-3.8-flash-tts",
         "input_cost_per_token": 5e-07,
@@ -168539,7 +168777,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
-        "deprecation_date": "2026-12-18",
+        "deprecation_date": "2027-01-30",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "successor_model": "gemini/gemini-3.8-flash-tts",
         "input_cost_per_token": 5e-07,
@@ -168680,7 +168918,7 @@
       },
       "raw": {
         "cache_read_input_token_cost": 1.25e-07,
-        "deprecation_date": "2026-12-18",
+        "deprecation_date": "2027-01-30",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "successor_model": "gemini/gemini-3.8-flash-tts",
         "input_cost_per_audio_token": 7e-07,
@@ -169445,7 +169683,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
-        "deprecation_date": "2026-12-18",
+        "deprecation_date": "2027-01-30",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "successor_model": "gemini/gemini-3.8-flash-tts",
         "input_cost_per_token": 1e-06,
@@ -170693,6 +170931,118 @@
       }
     },
     {
+      "route_id": "gemini/gemini-4-helium",
+      "provider": null,
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": null
+      },
+      "raw": {
+        "alias_of": "gemini/gemini-helium"
+      }
+    },
+    {
+      "route_id": "gemini/gemini-4-helium-eap",
+      "provider": "gemini",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_usd_per_million_tokens": "1.5",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": "0.075",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 7.5e-08,
+        "cache_read_input_token_cost_batches": 3.75e-08,
+        "cache_read_input_token_cost_flex": 3.75e-08,
+        "cache_read_input_token_cost_priority": 1.35e-07,
+        "google_maps_grounding_cost_per_query": 0.014,
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "litellm_provider": "gemini",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "prompt_cache_min_tokens": 4096.0,
+        "rpm": 2000.0,
+        "search_context_cost_per_query": {
+          "search_context_size_low": 0.014,
+          "search_context_size_medium": 0.014,
+          "search_context_size_high": 0.014
+        },
+        "search_free_requests": {
+          "count": 5000,
+          "period": "month",
+          "shared_group": "gemini-3"
+        },
+        "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+        "supported_endpoints": [
+          "/v1/chat/completions",
+          "/v1/completions"
+        ],
+        "supported_modalities": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "supported_output_modalities": [
+          "text"
+        ],
+        "supports_audio_input": true,
+        "supports_audio_output": false,
+        "supports_computer_use": true,
+        "supports_continuation": true,
+        "supports_function_calling": true,
+        "supports_logprobs": false,
+        "supports_minimal_reasoning_effort": true,
+        "supports_native_streaming": true,
+        "supports_parallel_function_calling": true,
+        "supports_pdf_input": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_system_messages": true,
+        "supports_tool_choice": true,
+        "supports_url_context": true,
+        "supports_video_input": true,
+        "supports_vision": true,
+        "supports_web_search": true,
+        "supports_search_tools_with_functions": true,
+        "supports_xhigh_reasoning_effort": true,
+        "tpm": 800000.0,
+        "web_search_billing_unit": "per_query"
+      }
+    },
+    {
       "route_id": "gemini/gemini-4-hydrogen",
       "provider": "gemini",
       "scope": "provider_route_reference",
@@ -171528,6 +171878,95 @@
         "supports_vision": true,
         "tpm": 250000,
         "rpm": 10
+      }
+    },
+    {
+      "route_id": "gemini/gemini-helium",
+      "provider": "gemini",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "gemini-helium",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_usd_per_million_tokens": "1.5",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": "0.075",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 7.5e-08,
+        "cache_read_input_token_cost_batches": 3.75e-08,
+        "cache_read_input_token_cost_flex": 3.75e-08,
+        "cache_read_input_token_cost_priority": 1.35e-07,
+        "google_maps_grounding_cost_per_query": 0.014,
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "litellm_provider": "gemini",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "prompt_cache_min_tokens": 4096.0,
+        "rpm": 2000.0,
+        "search_context_cost_per_query": {
+          "search_context_size_low": 0.014,
+          "search_context_size_medium": 0.014,
+          "search_context_size_high": 0.014
+        },
+        "search_free_requests": {
+          "count": 5000,
+          "period": "month",
+          "shared_group": "gemini-3"
+        },
+        "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+        "supported_endpoints": [
+          "/v1/chat/completions",
+          "/v1/completions"
+        ],
+        "supported_modalities": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "supported_output_modalities": [
+          "text"
+        ],
+        "supports_audio_input": true,
+        "supports_audio_output": false,
+        "supports_computer_use": true,
+        "supports_continuation": true,
+        "supports_function_calling": true,
+        "supports_logprobs": false,
+        "supports_minimal_reasoning_effort": true,
+        "supports_native_streaming": true,
+        "supports_parallel_function_calling": true,
+        "supports_pdf_input": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_system_messages": true,
+        "supports_tool_choice": true,
+        "supports_url_context": true,
+        "supports_video_input": true,
+        "supports_vision": true,
+        "supports_web_search": true,
+        "supports_search_tools_with_functions": true,
+        "supports_xhigh_reasoning_effort": true,
+        "tpm": 800000.0,
+        "web_search_billing_unit": "per_query"
       }
     },
     {
@@ -174218,6 +174657,43 @@
       }
     },
     {
+      "route_id": "github_copilot/gemini-helium",
+      "provider": "github_copilot",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "gemini-helium",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 200000,
+        "max_output_tokens": 65536,
+        "input_usd_per_million_tokens": "1.5",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": "0.075",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 7.5e-08,
+        "input_cost_per_token": 1.5e-06,
+        "litellm_provider": "github_copilot",
+        "max_input_tokens": 200000,
+        "max_output_tokens": 65536,
+        "mode": "chat",
+        "output_cost_per_token": 7.5e-06,
+        "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+        "supported_endpoints": [
+          "/v1/chat/completions"
+        ],
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_reasoning": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "github_copilot/gpt-3.5-turbo",
       "provider": "github_copilot",
       "scope": "provider_route_reference",
@@ -175602,7 +176078,7 @@
       "raw": {
         "cache_read_input_token_cost": 3e-07,
         "deprecation_date": "2026-12-18",
-        "deprecation_source": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+        "deprecation_source": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
         "input_cost_per_token": 3e-06,
         "litellm_provider": "github_copilot",
         "max_input_tokens": 917504,
@@ -175610,6 +176086,7 @@
         "mode": "chat",
         "output_cost_per_token": 1.5e-05,
         "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+        "successor_model": "github_copilot/kimi-k3.1-pro",
         "supported_endpoints": [
           "/v1/chat/completions"
         ],
@@ -175679,7 +176156,7 @@
         "source_url": null
       },
       "raw": {
-        "alias_of": "github_copilot/kimi-k3"
+        "alias_of": "github_copilot/kimi-k3.1-pro"
       }
     },
     {
@@ -190496,6 +190973,48 @@
       }
     },
     {
+      "route_id": "gpt-live-1.2",
+      "provider": "openai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://developers.openai.com/api/docs/pricing"
+      },
+      "raw": {
+        "input_cost_per_second": 0.000833333333333,
+        "litellm_provider": "openai",
+        "mode": "realtime",
+        "source": "https://developers.openai.com/api/docs/pricing",
+        "supported_endpoints": [
+          "/v1/live/sessions"
+        ],
+        "supported_modalities": [
+          "text",
+          "audio",
+          "video"
+        ],
+        "supported_output_modalities": [
+          "text",
+          "audio"
+        ],
+        "supports_audio_input": true,
+        "supports_audio_output": true,
+        "supports_function_calling": true,
+        "supports_video_input": true
+      }
+    },
+    {
       "route_id": "gpt-live-transcribe",
       "provider": "openai",
       "scope": "provider_route_reference",
@@ -204110,6 +204629,46 @@
       }
     },
     {
+      "route_id": "meta/muse-realtime-voice-1.0",
+      "provider": "meta",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://dev.meta.ai/docs/pricing-rate-limits.md"
+      },
+      "raw": {
+        "input_cost_per_second": 0.000333333333333,
+        "litellm_provider": "meta",
+        "mode": "realtime",
+        "source": "https://dev.meta.ai/docs/pricing-rate-limits.md",
+        "supported_endpoints": [
+          "/v1/realtime"
+        ],
+        "supported_modalities": [
+          "text",
+          "audio"
+        ],
+        "supported_output_modalities": [
+          "text",
+          "audio"
+        ],
+        "supports_audio_input": true,
+        "supports_audio_output": true,
+        "supports_function_calling": false
+      }
+    },
+    {
       "route_id": "meta/muse-spark-1.1",
       "provider": "meta",
       "scope": "provider_route_reference",
@@ -206859,6 +207418,174 @@
         "source": "https://mistral.ai/pricing",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "mistral/mistral-5-0-flash",
+      "provider": "mistral",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_usd_per_million_tokens": "0.21",
+        "output_usd_per_million_tokens": "0.6",
+        "cache_read_usd_per_million_tokens": "0.025",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.mistral.ai/models/mistral-5-flash"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 2.5e-08,
+        "input_cost_per_token": 2.1e-07,
+        "litellm_provider": "mistral",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "mode": "chat",
+        "output_cost_per_token": 6e-07,
+        "reasoning_effort_levels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "source": "https://docs.mistral.ai/models/mistral-5-flash",
+        "supports_assistant_prefill": true,
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "mistral/mistral-5-0-nano",
+      "provider": "mistral",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_usd_per_million_tokens": "0.105",
+        "output_usd_per_million_tokens": "0.3",
+        "cache_read_usd_per_million_tokens": "0.0125",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.mistral.ai/models/mistral-5-nano"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 1.25e-08,
+        "input_cost_per_token": 1.05e-07,
+        "litellm_provider": "mistral",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "mode": "chat",
+        "output_cost_per_token": 3e-07,
+        "reasoning_effort_levels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "source": "https://docs.mistral.ai/models/mistral-5-nano",
+        "supports_assistant_prefill": true,
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "mistral/mistral-5-flash",
+      "provider": "mistral",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "mistral-5-flash",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_usd_per_million_tokens": "0.21",
+        "output_usd_per_million_tokens": "0.6",
+        "cache_read_usd_per_million_tokens": "0.025",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.mistral.ai/models/mistral-5-flash"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 2.5e-08,
+        "input_cost_per_token": 2.1e-07,
+        "litellm_provider": "mistral",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "mode": "chat",
+        "output_cost_per_token": 6e-07,
+        "reasoning_effort_levels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "source": "https://docs.mistral.ai/models/mistral-5-flash",
+        "supports_assistant_prefill": true,
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "mistral/mistral-5-nano",
+      "provider": "mistral",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "mistral-5-nano",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "input_usd_per_million_tokens": "0.105",
+        "output_usd_per_million_tokens": "0.3",
+        "cache_read_usd_per_million_tokens": "0.0125",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.mistral.ai/models/mistral-5-nano"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 1.25e-08,
+        "input_cost_per_token": 1.05e-07,
+        "litellm_provider": "mistral",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 256000,
+        "mode": "chat",
+        "output_cost_per_token": 3e-07,
+        "reasoning_effort_levels": [
+          "low",
+          "high",
+          "max"
+        ],
+        "source": "https://docs.mistral.ai/models/mistral-5-nano",
+        "supports_assistant_prefill": true,
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
         "supports_vision": true
@@ -213896,6 +214623,78 @@
       }
     },
     {
+      "route_id": "novita/deepseek/deepseek-v4.1-flash",
+      "provider": "novita",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "deepseek-v4.1-flash",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "input_usd_per_million_tokens": "0.3",
+        "output_usd_per_million_tokens": "1.2",
+        "cache_read_usd_per_million_tokens": "0.006",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://novita.ai/pricing"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 6e-09,
+        "input_cost_per_token": 3e-07,
+        "litellm_provider": "novita",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "mode": "chat",
+        "output_cost_per_token": 1.2e-06,
+        "source": "https://novita.ai/pricing",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "novita/deepseek/deepseek-v4.1-flash-1214",
+      "provider": "novita",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "deepseek-v4.1-flash-1214",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "input_usd_per_million_tokens": "0.3",
+        "output_usd_per_million_tokens": "1.2",
+        "cache_read_usd_per_million_tokens": "0.006",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://novita.ai/pricing"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 6e-09,
+        "input_cost_per_token": 3e-07,
+        "litellm_provider": "novita",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "mode": "chat",
+        "output_cost_per_token": 1.2e-06,
+        "source": "https://novita.ai/pricing",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "novita/deepseek/deepseek_v3",
       "provider": "novita",
       "scope": "provider_route_reference",
@@ -215102,6 +215901,44 @@
       }
     },
     {
+      "route_id": "novita/moonshotai/kimi-k3.1-pro",
+      "provider": "novita",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "kimi-k3.1-pro",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_usd_per_million_tokens": "2",
+        "output_usd_per_million_tokens": "10",
+        "cache_read_usd_per_million_tokens": "0.2",
+        "cache_write_usd_per_million_tokens": "2",
+        "source_url": "https://novita.ai/pricing"
+      },
+      "raw": {
+        "cache_creation_input_token_cost": 2e-06,
+        "cache_creation_input_token_cost_above_1hr": 4e-06,
+        "cache_read_input_token_cost": 2e-07,
+        "input_cost_per_token": 2e-06,
+        "litellm_provider": "novita",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 1e-05,
+        "source": "https://novita.ai/pricing",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "novita/nousresearch/hermes-2-pro-llama-3-8b",
       "provider": "novita",
       "scope": "provider_route_reference",
@@ -215310,8 +216147,8 @@
       "fields": {
         "max_input_tokens": 16384,
         "max_output_tokens": 8192,
-        "input_usd_per_million_tokens": "0.25",
-        "output_usd_per_million_tokens": "0.75",
+        "input_usd_per_million_tokens": "0.259",
+        "output_usd_per_million_tokens": "0.775",
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
         "source_url": null
@@ -215319,8 +216156,8 @@
       "raw": {
         "litellm_provider": "novita",
         "mode": "chat",
-        "input_cost_per_token": 2.5e-07,
-        "output_cost_per_token": 7.5e-07,
+        "input_cost_per_token": 2.59e-07,
+        "output_cost_per_token": 7.75e-07,
         "max_input_tokens": 16384,
         "max_output_tokens": 8192,
         "supports_system_messages": true
@@ -216412,6 +217249,44 @@
       }
     },
     {
+      "route_id": "novita/qwen/qwen4-max",
+      "provider": "novita",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "qwen4-max",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 131072,
+        "input_usd_per_million_tokens": "1.413",
+        "output_usd_per_million_tokens": "4.24",
+        "cache_read_usd_per_million_tokens": "0.071",
+        "cache_write_usd_per_million_tokens": "1.767",
+        "source_url": "https://novita.ai/pricing"
+      },
+      "raw": {
+        "cache_creation_input_token_cost": 1.767e-06,
+        "cache_creation_input_token_cost_above_1hr": 2.827e-06,
+        "cache_read_input_token_cost": 7.1e-08,
+        "input_cost_per_token": 1.413e-06,
+        "litellm_provider": "novita",
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 131072,
+        "mode": "chat",
+        "output_cost_per_token": 4.24e-06,
+        "source": "https://novita.ai/pricing",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "novita/sao10k/l3-70b-euryale-v2.1",
       "provider": "novita",
       "scope": "provider_route_reference",
@@ -217247,6 +218122,42 @@
         "supports_response_schema": true,
         "supports_tool_choice": true,
         "supports_vision": false
+      }
+    },
+    {
+      "route_id": "novita/zai-org/glm-5.4",
+      "provider": "novita",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "glm-5.4",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_usd_per_million_tokens": "1.4",
+        "output_usd_per_million_tokens": "4.4",
+        "cache_read_usd_per_million_tokens": "0.26",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://novita.ai/pricing"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 2.6e-07,
+        "input_cost_per_token": 1.4e-06,
+        "litellm_provider": "novita",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "mode": "chat",
+        "output_cost_per_token": 4.4e-06,
+        "source": "https://novita.ai/pricing",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
       }
     },
     {
@@ -250497,6 +251408,64 @@
       }
     },
     {
+      "route_id": "runwayml/fish_drama_3",
+      "provider": "runwayml",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "raw": {
+        "input_cost_per_character": 4e-05,
+        "litellm_provider": "runwayml",
+        "metadata": {
+          "comment": "4 credits per 1,000 characters @ $0.01 per credit = $0.00004 per character; rounding up to a whole credit per request and the 1 credit minimum not modeled"
+        },
+        "mode": "audio_speech",
+        "source": "https://docs.dev.runwayml.com/guides/pricing/"
+      }
+    },
+    {
+      "route_id": "runwayml/fish_s2_1_pro",
+      "provider": "runwayml",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "raw": {
+        "input_cost_per_character": 4e-05,
+        "litellm_provider": "runwayml",
+        "metadata": {
+          "comment": "4 credits per 1,000 characters @ $0.01 per credit = $0.00004 per character; rounding up to a whole credit per request and the 1 credit minimum not modeled"
+        },
+        "mode": "audio_speech",
+        "source": "https://docs.dev.runwayml.com/guides/pricing/"
+      }
+    },
+    {
       "route_id": "runwayml/gemini_2.5_flash",
       "provider": "runwayml",
       "scope": "provider_route_reference",
@@ -251084,12 +252053,13 @@
       "raw": {
         "litellm_provider": "runwayml",
         "metadata": {
-          "comment": "Output: 6.8/14/28 credits per second at 480p/720p/1080p @ $0.01 per credit; input video billed additionally at 4.08/8.4/16.8 credits per input second is not modeled"
+          "comment": "Output: 6.8/14/28 credits per second at 480p/720p/1080p and 51 at 4K SDR @ $0.01 per credit; the 4K HDR rate (59 credits per output second, dynamicRange: hdr) and input video billed additionally at 4.08/8.4/16.8/31 credits per input second at 480p/720p/1080p/4K are not modeled"
         },
         "mode": "video_generation",
         "output_cost_per_second": 0.14,
         "output_cost_per_second_1080p": 0.28,
         "output_cost_per_second_480p": 0.068,
+        "output_cost_per_second_4k": 0.51,
         "source": "https://docs.dev.runwayml.com/guides/pricing/",
         "supported_modalities": [
           "text",
@@ -251471,6 +252441,42 @@
       }
     },
     {
+      "route_id": "runwayml/krea_image_3",
+      "provider": "runwayml",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "raw": {
+        "litellm_provider": "runwayml",
+        "metadata": {
+          "comment": "6 credits per image (any ratio, thinking mode or variant) @ $0.01 per credit = $0.06 per image"
+        },
+        "mode": "image_generation",
+        "output_cost_per_image": 0.06,
+        "source": "https://docs.dev.runwayml.com/guides/pricing/",
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "supported_output_modalities": [
+          "image"
+        ]
+      }
+    },
+    {
       "route_id": "runwayml/muse_image",
       "provider": "runwayml",
       "scope": "provider_route_reference",
@@ -251676,6 +252682,45 @@
         "mode": "video_generation",
         "output_cost_per_second": 0.2,
         "output_cost_per_second_480p": 0.13,
+        "source": "https://docs.dev.runwayml.com/guides/pricing/",
+        "supported_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "supported_output_modalities": [
+          "video"
+        ]
+      }
+    },
+    {
+      "route_id": "runwayml/seedance2_6",
+      "provider": "runwayml",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "raw": {
+        "litellm_provider": "runwayml",
+        "metadata": {
+          "comment": "Output: 32/72/117 credits per second at 720p/1080p/4K @ $0.01 per credit; input and reference video billed additionally at 16/36/61 credits per input second and the 128 credit minimum per generation are not modeled"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.32,
+        "output_cost_per_second_1080p": 0.72,
+        "output_cost_per_second_4k": 1.17,
         "source": "https://docs.dev.runwayml.com/guides/pricing/",
         "supported_modalities": [
           "text",
@@ -263356,6 +264401,42 @@
         "max_output_tokens": 1048576,
         "mode": "chat",
         "output_cost_per_token": 9.6e-07,
+        "source": "https://api.together.ai/v1/models",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+      "provider": "together_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_usd_per_million_tokens": "0.48",
+        "output_usd_per_million_tokens": "1.92",
+        "cache_read_usd_per_million_tokens": "0.0096",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://api.together.ai/v1/models"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 9.6e-09,
+        "input_cost_per_token": 4.8e-07,
+        "litellm_provider": "together_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 1.92e-06,
         "source": "https://api.together.ai/v1/models",
         "supports_function_calling": true,
         "supports_prompt_caching": true,
@@ -280219,6 +281300,11 @@
           "audio",
           "video"
         ],
+        "supported_regions": [
+          "global",
+          "us",
+          "eu"
+        ],
         "supports_audio_input": true,
         "supports_audio_output": false,
         "supports_computer_use": false,
@@ -280312,6 +281398,95 @@
         "supports_embedding_image_input": true,
         "supports_multimodal": true,
         "uses_embed_content": true
+      }
+    },
+    {
+      "route_id": "vertex_ai/gemini-helium",
+      "provider": "vertex_ai",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "gemini-helium",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_usd_per_million_tokens": "1.5",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": "0.075",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 7.5e-08,
+        "cache_read_input_token_cost_batches": 3.75e-08,
+        "cache_read_input_token_cost_priority": 1.35e-07,
+        "google_maps_grounding_cost_per_query": 0.014,
+        "input_cost_per_audio_token": 1.5e-06,
+        "input_cost_per_audio_token_batches": 7.5e-07,
+        "input_cost_per_audio_token_priority": 2.7e-06,
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "litellm_provider": "vertex_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "prompt_cache_min_tokens": 4096.0,
+        "regional_endpoint_uplift_multiplier": 1.1,
+        "search_context_cost_per_query": {
+          "search_context_size_high": 0.014,
+          "search_context_size_low": 0.014,
+          "search_context_size_medium": 0.014
+        },
+        "search_free_requests": {
+          "count": 5000,
+          "period": "month",
+          "shared_group": "gemini-3"
+        },
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supported_endpoints": [
+          "/v1/chat/completions",
+          "/v1/completions",
+          "/v1/batch"
+        ],
+        "supported_modalities": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "supported_output_modalities": [
+          "text"
+        ],
+        "supports_audio_input": true,
+        "supports_audio_output": false,
+        "supports_computer_use": true,
+        "supports_continuation": true,
+        "supports_function_calling": true,
+        "supports_logprobs": false,
+        "supports_minimal_reasoning_effort": true,
+        "supports_native_streaming": true,
+        "supports_parallel_function_calling": true,
+        "supports_pdf_input": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_search_tools_with_functions": true,
+        "supports_system_messages": true,
+        "supports_tool_choice": true,
+        "supports_url_context": true,
+        "supports_video_input": true,
+        "supports_vision": true,
+        "supports_web_search": true,
+        "supports_xhigh_reasoning_effort": true,
+        "web_search_billing_unit": "per_query"
       }
     },
     {

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "9f689e84c2b1ea9b1b902f9f989919f0b881a4353e6a5f2a117eb366d2c79da9",
+    "sha256": "fce93195932927caf65abbf629b00a60bef62fba8e347f18bab20ab2f3fbfc4e",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2581,7 +2581,7 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
+          "input": 0.881228,
           "output": 1.5082,
           "cache_read": 0.2
         },
@@ -3445,8 +3445,8 @@
         },
         "structured_output": true,
         "temperature": true,
-        "release_date": "2026-12-15",
-        "last_updated": "2026-12-15",
+        "release_date": "2026-12-16",
+        "last_updated": "2026-12-16",
         "modalities": {
           "input": [
             "text",
@@ -3471,6 +3471,69 @@
           "input_audio": 6.71468
         },
         "canonical_model_id": "bytedance-seed/seed-2.2-turbo"
+      }
+    },
+    {
+      "canonical_model_id": "doubao-seed-character-251128",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "volcengine",
+        "source_id": "doubao-seed-character-251128",
+        "priority": 70,
+        "policy_rank": 19
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "doubao-seed-character-251128",
+        "name": "Seed Character 251128",
+        "description": "ByteDance Seed character model for role-play and story narration, with long narrated stories and multi-character plot interaction",
+        "family": "seed",
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": true,
+        "temperature": true,
+        "release_date": "2026-04",
+        "last_updated": "2026-04",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 131072,
+          "input": 98304,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.11917,
+          "output": 0.29793,
+          "cache_read": 0.02383,
+          "tiers": [
+            {
+              "input": 0.17876,
+              "output": 0.89378,
+              "cache_read": 0.02383,
+              "tier": {
+                "type": "context",
+                "size": 32768
+              }
+            }
+          ]
+        },
+        "canonical_model_id": "bytedance-seed/seed-character-251128"
       }
     },
     {
@@ -3796,7 +3859,6 @@
           "context": 65536,
           "output": 32768
         },
-        "status": "deprecated",
         "cost": {
           "input": 0.3,
           "output": 2.5
@@ -3916,7 +3978,7 @@
           "context": 8192,
           "output": 16384
         },
-        "status": "deprecated",
+        "status": "beta",
         "cost": {
           "input": 0.5,
           "output": 10
@@ -4033,7 +4095,7 @@
           "context": 8192,
           "output": 16384
         },
-        "status": "deprecated",
+        "status": "beta",
         "cost": {
           "input": 1,
           "output": 20
@@ -4298,7 +4360,6 @@
           "context": 1048576,
           "output": 65536
         },
-        "status": "deprecated",
         "cost": {
           "input": 0.25,
           "output": 1.5,
@@ -4490,7 +4551,7 @@
           "context": 8192,
           "output": 16384
         },
-        "status": "deprecated",
+        "status": "beta",
         "cost": {
           "input": 1,
           "output": 20
@@ -5383,7 +5444,6 @@
           "context": 2048,
           "output": 1
         },
-        "status": "deprecated",
         "cost": {
           "input": 0.15,
           "output": 0
@@ -5579,6 +5639,75 @@
           "cache_read": 0.03,
           "input_audio": 0.3
         }
+      }
+    },
+    {
+      "canonical_model_id": "gemini-helium",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "google",
+        "source_id": "gemini-helium",
+        "priority": 70,
+        "policy_rank": 2
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "gemini-helium",
+        "name": "Gemini Helium",
+        "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
+        "family": "gemini",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-12-18",
+        "last_updated": "2026-12-18",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075,
+          "input_audio": 1.5
+        },
+        "canonical_model_id": "google/gemini-helium"
       }
     },
     {
@@ -6090,9 +6219,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.096,
-          "output": 0.288,
-          "cache_read": 0.08
+          "input": 0.34,
+          "output": 0.1,
+          "cache_read": 0.1
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -13212,6 +13341,7 @@
           "context": 1000000,
           "output": 30000
         },
+        "status": "beta",
         "cost": {
           "input": 1.25,
           "output": 2.5,
@@ -17156,7 +17286,7 @@
         ],
         "tool_call": true,
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "release_date": "2026-06-01",
         "last_updated": "2026-06-25",
         "modalities": {
@@ -17230,7 +17360,7 @@
         ],
         "tool_call": true,
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "release_date": "2026-06-01",
         "last_updated": "2026-06-25",
         "modalities": {
@@ -17365,7 +17495,7 @@
         ],
         "tool_call": true,
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "release_date": "2026-10-19",
         "last_updated": "2026-10-19",
         "modalities": {
@@ -17431,7 +17561,7 @@
         ],
         "tool_call": true,
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "release_date": "2026-10-19",
         "last_updated": "2026-10-19",
         "modalities": {
@@ -17499,6 +17629,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "release_date": "2026-10-19",
         "last_updated": "2026-10-19",
@@ -18166,7 +18297,7 @@
         "open_weights": true,
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 256000
         },
         "status": "beta",
         "cost": {
@@ -18231,7 +18362,7 @@
         "open_weights": true,
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 256000
         },
         "status": "beta",
         "cost": {
@@ -22521,9 +22652,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.081,
-          "output": 0.119,
-          "cache_read": 0.073
+          "input": 0.073,
+          "output": 0.107,
+          "cache_read": 0.065
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -24491,70 +24622,6 @@
           "cache_write": 0.185547
         },
         "canonical_model_id": "alibaba/qwen3.8-flash"
-      }
-    },
-    {
-      "canonical_model_id": "qwen3.8-flash-next",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "huggingface",
-        "source_id": "Qwen/Qwen3.8-Flash-Next",
-        "priority": 70,
-        "policy_rank": 27
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "Qwen/Qwen3.8-Flash-Next",
-        "name": "Qwen3.8 Flash Next",
-        "description": "Open-weight experimental preview of the Qwen4 architecture: hybrid-attention MoE (125B total, 6B active) with vision encoder for coding, agent tasks, and image and video understanding",
-        "family": "qwen-flash",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "xhigh"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2026-08-27",
-        "last_updated": "2026-08-27",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 131072
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
-        },
-        "canonical_model_id": "alibaba/qwen3.8-flash-next"
       }
     },
     {

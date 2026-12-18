@@ -18178,8 +18178,8 @@
     },
     "doubao-seed-2-2-turbo-261215": {
       "description": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
-      "release_date": "2026-12-15",
-      "last_updated": "2026-12-15",
+      "release_date": "2026-12-16",
+      "last_updated": "2026-12-16",
       "open_weights": false,
       "display_name": "Seed 2.2 Turbo",
       "origin": "ByteDance",
@@ -18624,6 +18624,51 @@
           "structured_output"
         ]
       }
+    },
+    "doubao-seed-character-251128": {
+      "description": "ByteDance Seed character model for role-play and story narration, with long narrated stories and multi-character plot interaction",
+      "release_date": "2026-04",
+      "last_updated": "2026-04",
+      "open_weights": false,
+      "display_name": "Seed Character 251128",
+      "origin": "ByteDance",
+      "context_window_tokens": 131072,
+      "max_input_tokens": 98304,
+      "max_output_tokens": 32768,
+      "input": {
+        "supported": [
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "temperature",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "reasoning"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.11917",
+        "output_usd_per_million_tokens": "0.29793",
+        "cache_read_usd_per_million_tokens": "0.02383",
+        "tiers": [
+          {
+            "tier_type": "context",
+            "size_tokens": 32768,
+            "input_usd_per_million_tokens": "0.17876",
+            "output_usd_per_million_tokens": "0.89378",
+            "cache_read_usd_per_million_tokens": "0.02383"
+          }
+        ]
+      },
+      "provider_sources": [
+        "volcengine"
+      ]
     },
     "doubao-seed-character-260628": {
       "context_window_tokens": 131072,
@@ -21403,7 +21448,7 @@
       "provider_sources": [
         "google"
       ],
-      "lifecycle": "deprecated"
+      "lifecycle": "beta"
     },
     "gemini-2.5-flash-tts": {
       "context_window_tokens": 32768,
@@ -21805,7 +21850,7 @@
       "provider_sources": [
         "google"
       ],
-      "lifecycle": "deprecated"
+      "lifecycle": "beta"
     },
     "gemini-2.5-pro-tts": {
       "context_window_tokens": 32768,
@@ -22845,7 +22890,7 @@
       "provider_sources": [
         "google"
       ],
-      "lifecycle": "deprecated"
+      "lifecycle": "beta"
     },
     "gemini-3.1-pro": {
       "context_window_tokens": 1048576,
@@ -24216,6 +24261,72 @@
       "provider_sources": [
         "google"
       ]
+    },
+    "gemini-helium": {
+      "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
+      "release_date": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "open_weights": false,
+      "display_name": "Gemini Helium",
+      "origin": "Google",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "input": {
+        "supported": [
+          "audio",
+          "document",
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "1.5",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": "0.075"
+      },
+      "provider_sources": [
+        "google"
+      ],
+      "thinking_modes": {
+        "minimal": {
+          "display_name": "Think Minimal",
+          "strategy": "effort",
+          "effort": "minimal"
+        },
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        }
+      },
+      "max_input_tokens": 1048576
     },
     "gemini-omni-flash-preview": {
       "context_window_tokens": 131072,
@@ -39032,7 +39143,8 @@
       "max_input_tokens": 1000000,
       "provider_sources": [
         "xai"
-      ]
+      ],
+      "lifecycle": "beta"
     },
     "grok-4.20-multi-agent-beta": {
       "context_window_tokens": 2000000,
@@ -50237,11 +50349,11 @@
       "features": {
         "supported": [
           "reasoning",
-          "temperature",
           "tool_calling"
         ],
         "unsupported": [
-          "structured_output"
+          "structured_output",
+          "temperature"
         ]
       },
       "thinking_modes": {
@@ -50351,11 +50463,11 @@
       "features": {
         "supported": [
           "reasoning",
-          "temperature",
           "tool_calling"
         ],
         "unsupported": [
-          "structured_output"
+          "structured_output",
+          "temperature"
         ]
       },
       "output_modalities": [
@@ -51355,7 +51467,7 @@
       "display_name": "Mistral 5 Flash",
       "origin": "Mistral AI",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 262144,
+      "max_output_tokens": 256000,
       "input": {
         "supported": [
           "document",
@@ -51410,7 +51522,7 @@
       "display_name": "Mistral 5 Nano",
       "origin": "Mistral AI",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 262144,
+      "max_output_tokens": 256000,
       "input": {
         "supported": [
           "document",
@@ -67793,9 +67905,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.081",
-        "output_usd_per_million_tokens": "0.119",
-        "cache_read_usd_per_million_tokens": "0.073",
+        "input_usd_per_million_tokens": "0.073",
+        "output_usd_per_million_tokens": "0.107",
+        "cache_read_usd_per_million_tokens": "0.065",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",
@@ -69467,9 +69579,6 @@
         "output_usd_per_million_tokens": "0.5",
         "cache_read_usd_per_million_tokens": "0.03"
       },
-      "provider_sources": [
-        "huggingface"
-      ],
       "thinking_modes": {
         "low": {
           "display_name": "Think Low",

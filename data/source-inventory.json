@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "cd40f0f63b7ec7c23f385e0918b559115014548411f5380b742df04034e409c0",
+      "snapshot_sha256": "cc7e0a2c950c27d04c2c90828253b026c8e9b4440a83ad1deaea639b39cc0cc2",
       "snapshot_record_count": 330
     },
     {
@@ -132,7 +132,7 @@
     }
   ],
   "route_record_counts": {
-    "models.dev_allowlisted_observations": 403,
+    "models.dev_allowlisted_observations": 405,
     "models.dev_exact_id_fallback_candidates": 743,
     "models.dev_route_limit_caps": 19,
     "openrouter": 471,
@@ -141,5 +141,5 @@
   "artifact_record_counts": {
     "huggingface": 1025
   },
-  "model_provenance_count": 1942
+  "model_provenance_count": 1944
 }

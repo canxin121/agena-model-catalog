@@ -109914,6 +109914,492 @@
         "kind": "existing_catalog_or_pipeline_value"
       }
     },
+    "mistral-5-flash": {
+      "context_window_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 1048576,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "description": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "display_name": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "Mistral 5 Flash",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "features": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "temperature": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "tool_calling": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          }
+        }
+      },
+      "input": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "document": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "image": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "text": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-flash",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          }
+        }
+      },
+      "last_updated": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-17",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "lifecycle": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "beta",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "max_input_tokens": {
+        "kind": "existing_catalog_or_pipeline_value"
+      },
+      "max_output_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 262144,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "open_weights": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": true,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "origin": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "Mistral AI",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "output_modalities": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "text"
+        ],
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "pricing": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "0.21",
+          "output_usd_per_million_tokens": "0.6",
+          "cache_read_usd_per_million_tokens": "0.025"
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "provider_sources": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "mistral"
+        ],
+        "observations": [
+          {
+            "provider": "mistral",
+            "source_id": "mistral-5-flash"
+          }
+        ]
+      },
+      "release_date": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-17",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-flash",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "thinking_modes": {
+        "kind": "derived_from_models.dev_reasoning_options",
+        "upstream": "models.dev",
+        "priority": 70
+      }
+    },
+    "mistral-5-nano": {
+      "context_window_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 1048576,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "description": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "display_name": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "Mistral 5 Nano",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "features": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "temperature": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "tool_calling": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          }
+        }
+      },
+      "input": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "items": {
+          "document": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "image": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          },
+          "text": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "mistral",
+              "source_id": "mistral-5-nano",
+              "priority": 70,
+              "policy_rank": 7
+            }
+          }
+        }
+      },
+      "last_updated": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-17",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "lifecycle": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "beta",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "max_input_tokens": {
+        "kind": "existing_catalog_or_pipeline_value"
+      },
+      "max_output_tokens": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": 262144,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "open_weights": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": true,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "origin": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "Mistral AI",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "output_modalities": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "text"
+        ],
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "pricing": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "0.105",
+          "output_usd_per_million_tokens": "0.3",
+          "cache_read_usd_per_million_tokens": "0.0125"
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "provider_sources": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": [
+          "mistral"
+        ],
+        "observations": [
+          {
+            "provider": "mistral",
+            "source_id": "mistral-5-nano"
+          }
+        ]
+      },
+      "release_date": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-12-17",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "mistral",
+          "source_id": "mistral-5-nano",
+          "priority": 70,
+          "policy_rank": 7
+        }
+      },
+      "thinking_modes": {
+        "kind": "derived_from_models.dev_reasoning_options",
+        "upstream": "models.dev",
+        "priority": 70
+      }
+    },
     "mistral-7b-instruct-v0.1": {
       "context_window_tokens": {
         "kind": "existing_catalog_or_pipeline_value"

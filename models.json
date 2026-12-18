@@ -46322,8 +46322,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.32",
+        "input_usd_per_million_tokens": "0.22",
+        "output_usd_per_million_tokens": "0.5",
         "cache_read_usd_per_million_tokens": "0.11",
         "cache_write_usd_per_million_tokens": "0.299"
       },
@@ -51345,6 +51345,116 @@
         ]
       },
       "max_input_tokens": 262144
+    },
+    "mistral-5-flash": {
+      "lifecycle": "beta",
+      "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+      "release_date": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "open_weights": true,
+      "display_name": "Mistral 5 Flash",
+      "origin": "Mistral AI",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.21",
+        "output_usd_per_million_tokens": "0.6",
+        "cache_read_usd_per_million_tokens": "0.025"
+      },
+      "provider_sources": [
+        "mistral"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1048576
+    },
+    "mistral-5-nano": {
+      "lifecycle": "beta",
+      "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+      "release_date": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "open_weights": true,
+      "display_name": "Mistral 5 Nano",
+      "origin": "Mistral AI",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.105",
+        "output_usd_per_million_tokens": "0.3",
+        "cache_read_usd_per_million_tokens": "0.0125"
+      },
+      "provider_sources": [
+        "mistral"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1048576
     },
     "mistral-7b-instruct-v0.1": {
       "context_window_tokens": 128000,
@@ -67685,7 +67795,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "0.076",
         "output_usd_per_million_tokens": "0.112",
-        "cache_read_usd_per_million_tokens": "0.069",
+        "cache_read_usd_per_million_tokens": "0.068",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

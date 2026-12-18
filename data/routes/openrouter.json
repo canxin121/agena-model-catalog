@@ -28698,7 +28698,7 @@
     {
       "route_id": "mistralai/mistral-5-flash",
       "scope": "openrouter_api_route",
-      "catalog_model_id_candidate": null,
+      "catalog_model_id_candidate": "mistral-5-flash",
       "priority": {
         "identity": 50,
         "limits": 90,
@@ -28808,7 +28808,7 @@
     {
       "route_id": "mistralai/mistral-5-nano",
       "scope": "openrouter_api_route",
-      "catalog_model_id_candidate": null,
+      "catalog_model_id_candidate": "mistral-5-nano",
       "priority": {
         "identity": 50,
         "limits": 90,

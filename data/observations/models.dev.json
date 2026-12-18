@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "cd40f0f63b7ec7c23f385e0918b559115014548411f5380b742df04034e409c0",
+    "sha256": "cc7e0a2c950c27d04c2c90828253b026c8e9b4440a83ad1deaea639b39cc0cc2",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -15431,8 +15431,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.32
+          "input": 0.22,
+          "output": 0.5,
+          "cache_read": 0.11
         },
         "canonical_model_id": "meta/llama-3.3-70b-instruct"
       }
@@ -18110,6 +18111,136 @@
           "cache_read": 0.015
         },
         "canonical_model_id": "mistral/ministral-3-8b-instruct-2512"
+      }
+    },
+    {
+      "canonical_model_id": "mistral-5-flash",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "mistral",
+        "source_id": "mistral-5-flash",
+        "priority": 70,
+        "policy_rank": 7
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+        "family": "mistral-flash",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-12-17",
+        "last_updated": "2026-12-17",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "status": "beta",
+        "cost": {
+          "input": 0.21,
+          "output": 0.6,
+          "cache_read": 0.025
+        },
+        "canonical_model_id": "mistral/mistral-5-flash"
+      }
+    },
+    {
+      "canonical_model_id": "mistral-5-nano",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "mistral",
+        "source_id": "mistral-5-nano",
+        "priority": 70,
+        "policy_rank": 7
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "mistral-5-nano",
+        "name": "Mistral 5 Nano",
+        "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+        "family": "mistral-nano",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-12-17",
+        "last_updated": "2026-12-17",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "status": "beta",
+        "cost": {
+          "input": 0.105,
+          "output": 0.3,
+          "cache_read": 0.0125
+        },
+        "canonical_model_id": "mistral/mistral-5-nano"
       }
     },
     {
@@ -22393,7 +22524,7 @@
         "cost": {
           "input": 0.076,
           "output": 0.112,
-          "cache_read": 0.069
+          "cache_read": 0.068
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }

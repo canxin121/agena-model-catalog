@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "cc7e0a2c950c27d04c2c90828253b026c8e9b4440a83ad1deaea639b39cc0cc2",
+    "sha256": "9f689e84c2b1ea9b1b902f9f989919f0b881a4353e6a5f2a117eb366d2c79da9",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -9696,61 +9696,6 @@
           "input": 0.478,
           "output": 2.392,
           "cache_read": 0.045
-        },
-        "canonical_model_id": "mistral/devstral-2512"
-      }
-    },
-    {
-      "catalog_model_id": "devstral-2512",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "devstral-2512",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "devstral-2512",
-        "name": "Devstral 2",
-        "description": "Mistral's coding-agent model for repository work, terminal tasks, and software fixes",
-        "family": "devstral",
-        "attachment": true,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2025-12",
-        "release_date": "2025-12-09",
-        "last_updated": "2025-12-09",
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
-        },
-        "cost": {
-          "input": 0.4,
-          "output": 2,
-          "cache_read": 0.04
         },
         "canonical_model_id": "mistral/devstral-2512"
       }
@@ -29209,59 +29154,6 @@
       }
     },
     {
-      "catalog_model_id": "ministral-3-14b-instruct-2512",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "ministral-3-14b-instruct-2512",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "ministral-3-14b-instruct-2512",
-        "name": "Ministral 3 14B",
-        "description": "Open vision-language model for efficient local deployment, instruction following, and tool use",
-        "family": "ministral",
-        "attachment": true,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-12-02",
-        "last_updated": "2025-12-02",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 100000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 0.32112,
-          "output": 0.42816
-        },
-        "canonical_model_id": "mistral/ministral-3-14b-instruct-2512"
-      }
-    },
-    {
       "catalog_model_id": "mistral-7b-instruct-v0.2",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -30344,6 +30236,59 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
+        "provider": "edenai",
+        "source_id": "mistral-nemo",
+        "priority": 20,
+        "policy_rank": 0
+      },
+      "field_priorities": {
+        "identity": 20,
+        "descriptive": 20,
+        "limits": 0,
+        "capabilities": 0,
+        "semantics": 0,
+        "pricing": 0,
+        "modes": 0,
+        "artifact": 0
+      },
+      "raw": {
+        "id": "mistral-nemo",
+        "name": "Mistral Nemo",
+        "description": "Efficient Mistral-NVIDIA open model for multilingual chat and local deployment",
+        "family": "mistral-nemo",
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "knowledge": "2024-07",
+        "release_date": "2024-07-18",
+        "last_updated": "2024-07-18",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 131072,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 0.3
+        },
+        "canonical_model_id": "mistral/mistral-nemo"
+      }
+    },
+    {
+      "catalog_model_id": "mistral-nemo",
+      "scope": "legacy_exact_id_fallback_candidate",
+      "source": {
+        "upstream": "models.dev",
         "provider": "helicone",
         "source_id": "mistral-nemo",
         "priority": 20,
@@ -30387,6 +30332,58 @@
         "cost": {
           "input": 20,
           "output": 40
+        },
+        "canonical_model_id": "mistral/mistral-nemo"
+      }
+    },
+    {
+      "catalog_model_id": "mistral-nemo",
+      "scope": "legacy_exact_id_fallback_candidate",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "llmgateway",
+        "source_id": "mistral-nemo",
+        "priority": 20,
+        "policy_rank": 0
+      },
+      "field_priorities": {
+        "identity": 20,
+        "descriptive": 20,
+        "limits": 0,
+        "capabilities": 0,
+        "semantics": 0,
+        "pricing": 0,
+        "modes": 0,
+        "artifact": 0
+      },
+      "raw": {
+        "id": "mistral-nemo",
+        "name": "Mistral Nemo",
+        "description": "Efficient Mistral-NVIDIA open model for multilingual chat and local deployment",
+        "family": "mistral-nemo",
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": true,
+        "temperature": true,
+        "knowledge": "2024-07",
+        "release_date": "2024-07-18",
+        "last_updated": "2024-07-18",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 131072,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.029,
+          "output": 0.03
         },
         "canonical_model_id": "mistral/mistral-nemo"
       }
@@ -32987,7 +32984,7 @@
         "name": "Nemotron 3 Ultra 550B A55B",
         "description": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy",
         "family": "nemotron-ultra",
-        "attachment": false,
+        "attachment": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -33007,7 +33004,8 @@
         "last_updated": "2026-06-04",
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -42465,7 +42463,7 @@
           "output": 16384
         },
         "cost": {
-          "input": 0,
+          "input": 0.01,
           "output": 0
         }
       }
@@ -42564,7 +42562,7 @@
           "output": 16384
         },
         "cost": {
-          "input": 0,
+          "input": 0.12,
           "output": 0
         }
       }

@@ -1901,8 +1901,8 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.84347",
-            "output_usd_per_million_tokens": "1.5381",
+            "input_usd_per_million_tokens": "0.888188",
+            "output_usd_per_million_tokens": "1.5082",
             "cache_read_usd_per_million_tokens": "0.2"
           },
           "source": {
@@ -1981,16 +1981,6 @@
           "value": "Mistral's coding-agent model for repository work, terminal tasks, and software fixes",
           "source": {
             "upstream": "models.dev",
-            "provider": "edenai",
-            "source_id": "devstral-2512",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Mistral's coding-agent model for repository work, terminal tasks, and software fixes",
-          "source": {
-            "upstream": "models.dev",
             "provider": "llmgateway",
             "source_id": "devstral-2512",
             "priority": 20,
@@ -2019,16 +2009,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "cortecs",
-            "source_id": "devstral-2512",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Eden AI",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "edenai",
             "source_id": "devstral-2512",
             "priority": 20,
             "policy_rank": 0
@@ -3030,9 +3010,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.34",
-            "output_usd_per_million_tokens": "0.1",
-            "cache_read_usd_per_million_tokens": "0.1"
+            "input_usd_per_million_tokens": "0.096",
+            "output_usd_per_million_tokens": "0.288",
+            "cache_read_usd_per_million_tokens": "0.08"
           },
           "source": {
             "upstream": "models.dev",
@@ -13408,6 +13388,53 @@
             "upstream": "models.dev",
             "provider": "scaleway",
             "source_id": "mistral-medium-3.5-128b",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        }
+      ],
+      "resolution": "highest field priority, then source policy order"
+    },
+    {
+      "model_id": "mistral-nemo",
+      "field": "origin",
+      "winner": {
+        "value": "Eden AI",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "edenai",
+          "source_id": "mistral-nemo",
+          "priority": 20,
+          "policy_rank": 0
+        }
+      },
+      "candidates": [
+        {
+          "value": "Eden AI",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "edenai",
+            "source_id": "mistral-nemo",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        },
+        {
+          "value": "Helicone",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "helicone",
+            "source_id": "mistral-nemo",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        },
+        {
+          "value": "DevPass (LLM Gateway)",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "llmgateway",
+            "source_id": "mistral-nemo",
             "priority": 20,
             "policy_rank": 0
           }

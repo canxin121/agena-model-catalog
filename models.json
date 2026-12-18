@@ -46322,8 +46322,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.22",
-        "output_usd_per_million_tokens": "0.5",
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.32",
         "cache_read_usd_per_million_tokens": "0.11",
         "cache_write_usd_per_million_tokens": "0.299"
       },
@@ -67793,9 +67793,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.076",
-        "output_usd_per_million_tokens": "0.112",
-        "cache_read_usd_per_million_tokens": "0.068",
+        "input_usd_per_million_tokens": "0.081",
+        "output_usd_per_million_tokens": "0.119",
+        "cache_read_usd_per_million_tokens": "0.073",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

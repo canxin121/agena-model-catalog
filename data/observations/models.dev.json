@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "cc7e0a2c950c27d04c2c90828253b026c8e9b4440a83ad1deaea639b39cc0cc2",
+    "sha256": "9f689e84c2b1ea9b1b902f9f989919f0b881a4353e6a5f2a117eb366d2c79da9",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2581,8 +2581,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.84347,
-          "output": 1.5381,
+          "input": 0.888188,
+          "output": 1.5082,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -6090,9 +6090,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.34,
-          "output": 0.1,
-          "cache_read": 0.1
+          "input": 0.096,
+          "output": 0.288,
+          "cache_read": 0.08
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -15431,9 +15431,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.22,
-          "output": 0.5,
-          "cache_read": 0.11
+          "input": 0.1,
+          "output": 0.32
         },
         "canonical_model_id": "meta/llama-3.3-70b-instruct"
       }
@@ -22522,9 +22521,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.076,
-          "output": 0.112,
-          "cache_read": 0.068
+          "input": 0.081,
+          "output": 0.119,
+          "cache_read": 0.073
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }

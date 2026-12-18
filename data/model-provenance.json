@@ -108508,16 +108508,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "ministral-3-14b-instruct-2512",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -108529,16 +108520,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-12-02",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "ministral-3-14b-instruct-2512",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "ministral-3-14b-reasoning-2512": {
@@ -113491,7 +113473,7 @@
         "value": "Efficient Mistral-NVIDIA open model for multilingual chat and local deployment",
         "source": {
           "upstream": "models.dev",
-          "provider": "helicone",
+          "provider": "edenai",
           "source_id": "mistral-nemo",
           "priority": 20,
           "policy_rank": 0
@@ -113503,7 +113485,7 @@
         "value": "Mistral Nemo",
         "source": {
           "upstream": "models.dev",
-          "provider": "helicone",
+          "provider": "edenai",
           "source_id": "mistral-nemo",
           "priority": 20,
           "policy_rank": 0
@@ -113521,7 +113503,7 @@
         "value": "2024-07",
         "source": {
           "upstream": "models.dev",
-          "provider": "helicone",
+          "provider": "edenai",
           "source_id": "mistral-nemo",
           "priority": 20,
           "policy_rank": 0
@@ -113545,7 +113527,7 @@
         "value": true,
         "source": {
           "upstream": "models.dev",
-          "provider": "helicone",
+          "provider": "edenai",
           "source_id": "mistral-nemo",
           "priority": 20,
           "policy_rank": 0

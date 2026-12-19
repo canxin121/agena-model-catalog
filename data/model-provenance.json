@@ -26849,7 +26849,7 @@
       "context_window_tokens": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": 131072,
+        "value": 163840,
         "source": {
           "upstream": "models.dev",
           "provider": "huggingface",
@@ -166162,28 +166162,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Faster GLM-5 lane for coding agents that need lower latency",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "venice",
-          "source_id": "z-ai-glm-5-turbo",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "GLM 5 Turbo",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "venice",
-          "source_id": "z-ai-glm-5-turbo",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -166213,16 +166195,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2026-03-15",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "venice",
-          "source_id": "z-ai-glm-5-turbo",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "verified_curated_patch",

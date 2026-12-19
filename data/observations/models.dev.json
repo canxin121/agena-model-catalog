@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "8722f614f212fc5a5a212c656a3ae9866f27333a1858cd242ad76e122ebdbf3a",
+    "sha256": "5bac780f06c0583a73da4cfaf4a5661c2abd654ec211545f8c4ef4042a1e6403",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2104,13 +2104,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 131072,
+          "context": 163840,
           "output": 65536
         },
         "cost": {
-          "input": 0.63,
-          "output": 1.12,
-          "cache_read": 0.07
+          "input": 0.26,
+          "output": 0.38,
+          "cache_read": 0.13
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -15218,8 +15218,8 @@
         },
         "cost": {
           "input": 1,
-          "output": 5,
-          "cache_read": 0.1
+          "output": 5.05,
+          "cache_read": 0.09
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -23378,8 +23378,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.32,
-          "output": 3.2
+          "input": 0.45,
+          "output": 3.2,
+          "cache_read": 0.1
         },
         "canonical_model_id": "alibaba/qwen3.6-27b"
       }
@@ -23553,9 +23554,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.111,
-          "output": 0.835,
-          "cache_read": 0.1
+          "input": 0.1,
+          "output": 0.89,
+          "cache_read": 0.035
         },
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
       }

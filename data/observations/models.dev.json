@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "fe018e415c5cfc566fe7d12aa477d6133add3306cb2f5ac2cdd654fbd38829a3",
+    "sha256": "8722f614f212fc5a5a212c656a3ae9866f27333a1858cd242ad76e122ebdbf3a",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2104,13 +2104,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 163840,
+          "context": 131072,
           "output": 65536
         },
         "cost": {
-          "input": 0.26,
-          "output": 0.38,
-          "cache_read": 0.13
+          "input": 0.63,
+          "output": 1.12,
+          "cache_read": 0.07
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -6108,9 +6108,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.22,
-          "cache_read": 0.045
+          "input": 0.05625,
+          "output": 0.16875,
+          "cache_read": 0.028125
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6219,9 +6219,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.34,
-          "output": 0.1,
-          "cache_read": 0.1
+          "input": 0.108,
+          "output": 0.324,
+          "cache_read": 0.09
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -16312,9 +16312,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.35,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.06
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -22652,9 +22652,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.073,
-          "output": 0.107,
-          "cache_read": 0.065
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -23553,9 +23553,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.89,
-          "cache_read": 0.035
+          "input": 0.111,
+          "output": 0.835,
+          "cache_read": 0.1
         },
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
       }

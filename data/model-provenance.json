@@ -26849,7 +26849,7 @@
       "context_window_tokens": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": 163840,
+        "value": 131072,
         "source": {
           "upstream": "models.dev",
           "provider": "huggingface",
@@ -100798,28 +100798,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Microsoft coding model with native vision support, optimized for fast and efficient software development",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "github-copilot",
-          "source_id": "mai-code-1.1-flash",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "MAI-Code-1.1-Flash",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "github-copilot",
-          "source_id": "mai-code-1.1-flash",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -100828,16 +100810,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2026-08-11",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "github-copilot",
-          "source_id": "mai-code-1.1-flash",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -100846,16 +100819,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": false,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "github-copilot",
-          "source_id": "mai-code-1.1-flash",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -100867,16 +100831,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2026-08-11",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "github-copilot",
-          "source_id": "mai-code-1.1-flash",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "verified_curated_patch",
@@ -104116,9 +104071,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.14",
+          "input_usd_per_million_tokens": "0.35",
           "output_usd_per_million_tokens": "0.28",
-          "cache_read_usd_per_million_tokens": "0.0028"
+          "cache_read_usd_per_million_tokens": "0.06"
         },
         "source": {
           "upstream": "models.dev",

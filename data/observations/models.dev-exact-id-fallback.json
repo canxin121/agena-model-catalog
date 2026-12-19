@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "fe018e415c5cfc566fe7d12aa477d6133add3306cb2f5ac2cdd654fbd38829a3",
+    "sha256": "8722f614f212fc5a5a212c656a3ae9866f27333a1858cd242ad76e122ebdbf3a",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -28124,75 +28124,6 @@
           "input": 0.1,
           "output": 0.5
         }
-      }
-    },
-    {
-      "catalog_model_id": "mai-code-1.1-flash",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "github-copilot",
-        "source_id": "mai-code-1.1-flash",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "mai-code-1.1-flash",
-        "name": "MAI-Code-1.1-Flash",
-        "description": "Microsoft coding model with native vision support, optimized for fast and efficient software development",
-        "family": "mai-code-flash",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "release_date": "2026-08-11",
-        "last_updated": "2026-08-11",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 256000,
-          "input": 128000,
-          "output": 128000
-        },
-        "provider": {
-          "npm": "@ai-sdk/openai"
-        },
-        "cost": {
-          "input": 0.2,
-          "output": 1.2,
-          "cache_read": 0.02
-        },
-        "canonical_model_id": "microsoft/mai-code-1.1-flash"
       }
     },
     {

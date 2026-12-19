@@ -14568,8 +14568,8 @@
     },
     "deepseek-v3.2": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 163840,
-      "max_input_tokens": 163840,
+      "context_window_tokens": 131072,
+      "max_input_tokens": 131072,
       "max_output_tokens": 65536,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
@@ -14582,9 +14582,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.26",
-        "output_usd_per_million_tokens": "0.38",
-        "cache_read_usd_per_million_tokens": "0.13",
+        "input_usd_per_million_tokens": "0.63",
+        "output_usd_per_million_tokens": "1.12",
+        "cache_read_usd_per_million_tokens": "0.07",
         "cache_write_usd_per_million_tokens": "0.375"
       },
       "display_name": "DeepSeek-V3.2",
@@ -49254,9 +49254,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.14",
+        "input_usd_per_million_tokens": "0.35",
         "output_usd_per_million_tokens": "0.28",
-        "cache_read_usd_per_million_tokens": "0.0028"
+        "cache_read_usd_per_million_tokens": "0.06"
       },
       "provider_sources": [
         "huggingface"
@@ -67905,9 +67905,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.073",
-        "output_usd_per_million_tokens": "0.107",
-        "cache_read_usd_per_million_tokens": "0.065",
+        "input_usd_per_million_tokens": "0.085",
+        "output_usd_per_million_tokens": "0.125",
+        "cache_read_usd_per_million_tokens": "0.0765",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

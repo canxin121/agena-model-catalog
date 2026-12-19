@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5bac780f06c0583a73da4cfaf4a5661c2abd654ec211545f8c4ef4042a1e6403",
+    "sha256": "d30de4f238d4ef5fba4334c18157b7c37aa893ea40c059094db519980636b01a",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -2272,10 +2272,10 @@
           "output": 64000
         },
         "cost": {
-          "input": 3.411,
-          "output": 17.058,
-          "cache_read": 0.341,
-          "cache_write": 4.264
+          "input": 3.278,
+          "output": 16.39,
+          "cache_read": 0.328,
+          "cache_write": 4.097
         },
         "canonical_model_id": "anthropic/claude-sonnet-4-5"
       }
@@ -2343,10 +2343,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.411,
-          "output": 17.058,
-          "cache_read": 0.341,
-          "cache_write": 4.264
+          "input": 3.278,
+          "output": 16.39,
+          "cache_read": 0.328,
+          "cache_write": 4.097
         },
         "canonical_model_id": "anthropic/claude-sonnet-4-6"
       }
@@ -4159,10 +4159,10 @@
           "output": 64000
         },
         "cost": {
-          "input": 5.687,
-          "output": 28.436,
-          "cache_read": 0.569,
-          "cache_write": 7.108
+          "input": 5.464,
+          "output": 27.323,
+          "cache_read": 0.547,
+          "cache_write": 6.83
         },
         "canonical_model_id": "anthropic/claude-opus-4-5"
       }
@@ -4230,10 +4230,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 5.687,
-          "output": 28.436,
-          "cache_read": 0.569,
-          "cache_write": 7.108
+          "input": 5.464,
+          "output": 27.323,
+          "cache_read": 0.547,
+          "cache_write": 6.83
         },
         "canonical_model_id": "anthropic/claude-opus-4-6"
       }
@@ -4297,10 +4297,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 5.687,
-          "output": 28.436,
-          "cache_read": 0.569,
-          "cache_write": 7.108
+          "input": 5.464,
+          "output": 27.323,
+          "cache_read": 0.547,
+          "cache_write": 6.83
         },
         "canonical_model_id": "anthropic/claude-opus-4-7"
       }
@@ -4364,10 +4364,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 5.687,
-          "output": 28.436,
-          "cache_read": 0.569,
-          "cache_write": 7.108
+          "input": 5.464,
+          "output": 27.323,
+          "cache_read": 0.547,
+          "cache_write": 6.83
         },
         "canonical_model_id": "anthropic/claude-opus-4-8"
       }
@@ -9692,8 +9692,8 @@
           "output": 256000
         },
         "cost": {
-          "input": 0.478,
-          "output": 2.392,
+          "input": 0.459,
+          "output": 2.298,
           "cache_read": 0.045
         },
         "canonical_model_id": "mistral/devstral-2512"
@@ -16453,9 +16453,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.114,
-          "output": 0.455,
-          "cache_read": 0.031
+          "input": 0.109,
+          "output": 0.437,
+          "cache_read": 0.03
         },
         "canonical_model_id": "openai/gpt-4.1-nano"
       }
@@ -17052,9 +17052,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.427,
-          "output": 11.372,
-          "cache_read": 0.145
+          "input": 1.371,
+          "output": 10.927,
+          "cache_read": 0.139
         },
         "canonical_model_id": "openai/gpt-5"
       }
@@ -18175,9 +18175,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.29,
-          "output": 2.275,
-          "cache_read": 0.031
+          "input": 0.278,
+          "output": 2.186,
+          "cache_read": 0.03
         },
         "canonical_model_id": "openai/gpt-5-mini"
       }
@@ -18967,8 +18967,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.062,
-          "output": 0.455,
+          "input": 0.06,
+          "output": 0.437,
           "cache_read": 0.01
         },
         "canonical_model_id": "openai/gpt-5-nano"
@@ -22723,8 +22723,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.179,
-          "output": 0.697
+          "input": 0.172,
+          "output": 0.67
         },
         "canonical_model_id": "openai/gpt-oss-safeguard-120b"
       }
@@ -24766,8 +24766,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.996,
-          "output": 2.989
+          "input": 0.957,
+          "output": 2.872
         },
         "canonical_model_id": "nousresearch/hermes-4-405b"
       }
@@ -29127,8 +29127,8 @@
           "output": 8192
         },
         "cost": {
-          "input": 0.159,
-          "output": 0.219
+          "input": 0.153,
+          "output": 0.211
         }
       }
     },
@@ -29283,8 +29283,8 @@
           "output": 8192
         },
         "cost": {
-          "input": 4.284,
-          "output": 12.952
+          "input": 4.117,
+          "output": 12.446
         }
       }
     },
@@ -29964,9 +29964,9 @@
           "output": 256000
         },
         "cost": {
-          "input": 1.532,
-          "output": 7.843,
-          "cache_read": 0.154
+          "input": 1.472,
+          "output": 7.536,
+          "cache_read": 0.148
         },
         "canonical_model_id": "mistral/mistral-medium-3-5"
       }
@@ -30583,8 +30583,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.111,
-          "output": 0.334
+          "input": 0.107,
+          "output": 0.321
         },
         "canonical_model_id": "mistral/mistral-small-3-1-24b-instruct-2503"
       }
@@ -30803,8 +30803,8 @@
           "output": 131000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.312
+          "input": 0.096,
+          "output": 0.3
         },
         "canonical_model_id": "mistral/mistral-small-3.2-24b-instruct"
       }
@@ -33193,9 +33193,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.061,
-          "output": 0.245,
-          "cache_read": 0.03
+          "input": 0.059,
+          "output": 0.235,
+          "cache_read": 0.029
         },
         "canonical_model_id": "nvidia/nemotron-3.5-lightning"
       }
@@ -33379,8 +33379,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.24,
-          "output": 0.707
+          "input": 0.23,
+          "output": 0.68
         },
         "canonical_model_id": "nvidia/nemotron-nano-12b-v2-vl"
       }
@@ -33618,8 +33618,8 @@
           "output": 65535
         },
         "cost": {
-          "input": 0.373,
-          "output": 3.144
+          "input": 0.359,
+          "output": 3.021
         },
         "canonical_model_id": "amazon/nova-2-lite"
       }
@@ -33908,8 +33908,8 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.069,
-          "output": 0.275
+          "input": 0.066,
+          "output": 0.264
         },
         "canonical_model_id": "amazon/nova-lite-v1"
       }
@@ -34069,8 +34069,8 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.159
+          "input": 0.039,
+          "output": 0.153
         },
         "canonical_model_id": "amazon/nova-micro-v1"
       }
@@ -34235,8 +34235,8 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.918,
-          "output": 3.671
+          "input": 0.882,
+          "output": 3.527
         },
         "canonical_model_id": "amazon/nova-pro-v1"
       }
@@ -34350,8 +34350,8 @@
           "output": 256000
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.24
+          "input": 0.058,
+          "output": 0.23
         },
         "canonical_model_id": "nvidia/nemotron-3-nano-30b-a3b"
       }
@@ -39776,8 +39776,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.993,
-          "output": 5.978
+          "input": 1.915,
+          "output": 5.744
         },
         "canonical_model_id": "mistral/pixtral-large-2502"
       }
@@ -41723,8 +41723,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.617,
-          "output": 3.119,
+          "input": 0.593,
+          "output": 2.997,
           "cache_read": 0.052
         },
         "canonical_model_id": "alibaba/qwen3-vl-235b-a22b-instruct"

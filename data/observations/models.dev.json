@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5bac780f06c0583a73da4cfaf4a5661c2abd654ec211545f8c4ef4042a1e6403",
+    "sha256": "d30de4f238d4ef5fba4334c18157b7c37aa893ea40c059094db519980636b01a",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2774,9 +2774,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.051,
-          "output": 0.25,
-          "cache_read": 0.0021
+          "input": 0.045,
+          "output": 0.27,
+          "cache_read": 0.0025
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
       }
@@ -2839,9 +2839,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.22,
-          "cache_read": 0.001
+          "input": 0.019,
+          "output": 0.095,
+          "cache_read": 0.0006
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -3444,7 +3444,7 @@
           "field": "reasoning_content"
         },
         "structured_output": true,
-        "temperature": true,
+        "temperature": false,
         "release_date": "2026-12-16",
         "last_updated": "2026-12-16",
         "modalities": {
@@ -3859,6 +3859,7 @@
           "context": 65536,
           "output": 32768
         },
+        "status": "deprecated",
         "cost": {
           "input": 0.3,
           "output": 2.5
@@ -4043,9 +4044,9 @@
         },
         "status": "deprecated",
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "canonical_model_id": "google/gemini-2.5-pro"
       }
@@ -4404,7 +4405,7 @@
             ]
           }
         ],
-        "tool_call": true,
+        "tool_call": false,
         "structured_output": false,
         "temperature": true,
         "knowledge": "2025-01",
@@ -4531,8 +4532,7 @@
         "description": "Low-latency speech generation with steerable prompts and expressive audio tags",
         "family": "gemini-tts-flash",
         "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [],
+        "reasoning": false,
         "tool_call": false,
         "temperature": true,
         "knowledge": "2025-01",
@@ -4980,10 +4980,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075,
-          "input_audio": 0.75
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "input_audio": 1.5
         },
         "canonical_model_id": "google/gemini-3.6-flash"
       }
@@ -5049,10 +5049,10 @@
         },
         "status": "deprecated",
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075,
-          "input_audio": 0.75
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "input_audio": 1.5
         },
         "canonical_model_id": "google/gemini-3.7-flash"
       }
@@ -5116,10 +5116,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075,
-          "input_audio": 0.75
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "input_audio": 1.5
         },
         "canonical_model_id": "google/gemini-3.8-flash"
       }
@@ -5566,10 +5566,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075,
-          "input_audio": 0.75
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "input_audio": 1.5
         }
       }
     },
@@ -5998,9 +5998,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.05,
-          "cache_read": 0.02
+          "input": 0.05,
+          "output": 0.1
         },
         "canonical_model_id": "google/gemma-3-4b-it"
       }
@@ -6149,6 +6148,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2025-01",
         "release_date": "2026-04-02",
         "last_updated": "2026-04-02",
         "modalities": {
@@ -15217,9 +15217,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1,
-          "output": 5.05,
-          "cache_read": 0.09
+          "input": 0.93,
+          "output": 4.99,
+          "cache_read": 0.08
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -16312,9 +16312,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.35,
+          "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.06
+          "cache_read": 0.0028
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -22652,9 +22652,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.052,
+          "output": 0.076,
+          "cache_read": 0.047
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }
@@ -23378,9 +23378,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.2,
-          "cache_read": 0.1
+          "input": 0.32,
+          "output": 3.2
         },
         "canonical_model_id": "alibaba/qwen3.6-27b"
       }

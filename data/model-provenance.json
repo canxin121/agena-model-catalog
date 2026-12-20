@@ -25399,6 +25399,16 @@
               "policy_rank": 26
             }
           },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "deepseek-ai/DeepSeek-R1-0528",
+              "priority": 70,
+              "policy_rank": 26
+            }
+          },
           "temperature": {
             "value": "supported",
             "source": {
@@ -26356,6 +26366,16 @@
               "policy_rank": 26
             }
           },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "deepseek-ai/DeepSeek-V3-0324",
+              "priority": 70,
+              "policy_rank": 26
+            }
+          },
           "temperature": {
             "value": "supported",
             "source": {
@@ -26849,7 +26869,7 @@
       "context_window_tokens": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": 163840,
+        "value": 131072,
         "source": {
           "upstream": "models.dev",
           "provider": "huggingface",
@@ -26887,6 +26907,16 @@
         "scope": "publisher_api_model",
         "items": {
           "reasoning": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "deepseek-ai/DeepSeek-V3.2",
+              "priority": 70,
+              "policy_rank": 26
+            }
+          },
+          "structured_output": {
             "value": "supported",
             "source": {
               "upstream": "models.dev",
@@ -55176,6 +55206,16 @@
               "policy_rank": 4
             }
           },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "zai-org/GLM-4.7",
+              "priority": 70,
+              "policy_rank": 37
+            }
+          },
           "temperature": {
             "value": "supported",
             "source": {
@@ -55426,6 +55466,16 @@
               "source_id": "glm-4.7-flash",
               "priority": 70,
               "policy_rank": 4
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "zai-org/GLM-4.7-Flash",
+              "priority": 70,
+              "policy_rank": 37
             }
           },
           "temperature": {
@@ -91152,6 +91202,16 @@
               "policy_rank": 30
             }
           },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "moonshotai/Kimi-K2.5",
+              "priority": 70,
+              "policy_rank": 30
+            }
+          },
           "temperature": {
             "value": "supported",
             "source": {
@@ -91189,16 +91249,6 @@
             }
           },
           "text": {
-            "value": "supported",
-            "source": {
-              "upstream": "models.dev",
-              "provider": "huggingface",
-              "source_id": "moonshotai/Kimi-K2.5",
-              "priority": 70,
-              "policy_rank": 30
-            }
-          },
-          "video": {
             "value": "supported",
             "source": {
               "upstream": "models.dev",
@@ -103752,6 +103802,16 @@
               "policy_rank": 32
             }
           },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+              "priority": 70,
+              "policy_rank": 32
+            }
+          },
           "temperature": {
             "value": "supported",
             "source": {
@@ -105840,6 +105900,16 @@
               "source_id": "MiniMax-M2.5",
               "priority": 70,
               "policy_rank": 9
+            }
+          },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "MiniMaxAI/MiniMax-M2.5",
+              "priority": 70,
+              "policy_rank": 31
             }
           },
           "temperature": {
@@ -137105,6 +137175,16 @@
               "policy_rank": 27
             }
           },
+          "structured_output": {
+            "value": "supported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "Qwen/Qwen3-Coder-Next",
+              "priority": 70,
+              "policy_rank": 27
+            }
+          },
           "temperature": {
             "value": "supported",
             "source": {
@@ -137558,7 +137638,7 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.01",
+          "input_usd_per_million_tokens": "0.02",
           "output_usd_per_million_tokens": "0"
         },
         "source": {
@@ -138318,6 +138398,16 @@
         "items": {
           "reasoning": {
             "value": "unsupported",
+            "source": {
+              "upstream": "models.dev",
+              "provider": "huggingface",
+              "source_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+              "priority": 70,
+              "policy_rank": 27
+            }
+          },
+          "structured_output": {
+            "value": "supported",
             "source": {
               "upstream": "models.dev",
               "provider": "huggingface",

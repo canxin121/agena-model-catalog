@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "2c66abf301ba666953d80d004344fad2c5be974d1af1aca8b190f964867ad0c8",
+    "sha256": "16583f73b27839fd383079c58d6d548638cb0093e74885d1141fdda93483cf2c",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -1882,6 +1882,7 @@
         "reasoning": true,
         "reasoning_options": [],
         "tool_call": false,
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
         "release_date": "2025-05-28",
@@ -1985,6 +1986,7 @@
         "attachment": false,
         "reasoning": false,
         "tool_call": false,
+        "structured_output": true,
         "temperature": true,
         "release_date": "2025-03-24",
         "last_updated": "2025-03-24",
@@ -2090,6 +2092,7 @@
         "reasoning": true,
         "reasoning_options": [],
         "tool_call": true,
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2024-07",
         "release_date": "2025-12-01",
@@ -2104,13 +2107,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 163840,
+          "context": 131072,
           "output": 65536
         },
         "cost": {
-          "input": 0.26,
-          "output": 0.38,
-          "cache_read": 0.13
+          "input": 0.63,
+          "output": 1.12,
+          "cache_read": 0.07
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -7396,6 +7399,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2025-04",
         "release_date": "2025-12-22",
@@ -7574,6 +7578,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2025-04",
         "release_date": "2026-01-19",
@@ -14320,6 +14325,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2025-01",
         "release_date": "2026-01-27",
@@ -14327,8 +14333,7 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -14506,6 +14511,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2025-01",
         "release_date": "2026-04-20",
@@ -16231,6 +16237,7 @@
           }
         ],
         "tool_call": true,
+        "structured_output": true,
         "temperature": true,
         "release_date": "2026-09-27",
         "last_updated": "2026-09-27",
@@ -16858,6 +16865,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "release_date": "2026-02-12",
         "last_updated": "2026-02-12",
@@ -20211,6 +20219,7 @@
         "attachment": false,
         "reasoning": false,
         "tool_call": false,
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2024-04",
         "release_date": "2024-01",
@@ -20230,7 +20239,9 @@
         },
         "cost": {
           "input": 0.115,
-          "output": 0.287
+          "output": 0.287,
+          "cache_read": 0.023,
+          "cache_write": 0.144
         }
       }
     },
@@ -20938,6 +20949,7 @@
         "attachment": false,
         "reasoning": false,
         "tool_call": true,
+        "structured_output": true,
         "temperature": true,
         "release_date": "2026-02-03",
         "last_updated": "2026-02-03",
@@ -21011,7 +21023,7 @@
           "api": "https://router.huggingface.co/deepinfra/v1/openai"
         },
         "cost": {
-          "input": 0.01,
+          "input": 0.02,
           "output": 0
         },
         "canonical_model_id": "alibaba/qwen3-embedding-4b"
@@ -21099,6 +21111,7 @@
         "attachment": false,
         "reasoning": false,
         "tool_call": true,
+        "structured_output": true,
         "temperature": true,
         "release_date": "2025-09",
         "last_updated": "2025-09",
@@ -22581,6 +22594,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
+        "structured_output": true,
         "temperature": true,
         "release_date": "2026-02-15",
         "last_updated": "2026-02-15",

@@ -17303,7 +17303,9 @@
         {
           "value": {
             "input_usd_per_million_tokens": "0.115",
-            "output_usd_per_million_tokens": "0.287"
+            "output_usd_per_million_tokens": "0.287",
+            "cache_read_usd_per_million_tokens": "0.023",
+            "cache_write_usd_per_million_tokens": "0.144"
           },
           "source": {
             "upstream": "models.dev",

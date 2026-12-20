@@ -104080,9 +104080,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.14",
+          "input_usd_per_million_tokens": "0.35",
           "output_usd_per_million_tokens": "0.28",
-          "cache_read_usd_per_million_tokens": "0.0028"
+          "cache_read_usd_per_million_tokens": "0.06"
         },
         "source": {
           "upstream": "models.dev",

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "072e3b7145df221c33e031ac1b559e36fafc566dfb84a9c462fd814d422be03a",
+    "sha256": "2c66abf301ba666953d80d004344fad2c5be974d1af1aca8b190f964867ad0c8",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -16313,9 +16313,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.35,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.06
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -22653,9 +22653,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.088,
-          "cache_read": 0.054
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }

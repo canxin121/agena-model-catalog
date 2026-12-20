@@ -15810,9 +15810,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.045",
-        "output_usd_per_million_tokens": "0.27",
-        "cache_read_usd_per_million_tokens": "0.0025"
+        "input_usd_per_million_tokens": "0.051",
+        "output_usd_per_million_tokens": "0.25",
+        "cache_read_usd_per_million_tokens": "0.0021"
       },
       "provider_sources": [
         "huggingface"
@@ -15864,9 +15864,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.019",
-        "output_usd_per_million_tokens": "0.095",
-        "cache_read_usd_per_million_tokens": "0.0006"
+        "input_usd_per_million_tokens": "0.035",
+        "output_usd_per_million_tokens": "0.22",
+        "cache_read_usd_per_million_tokens": "0.001"
       },
       "provider_sources": [
         "huggingface"
@@ -24745,8 +24745,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.05",
-        "output_usd_per_million_tokens": "0.1",
+        "input_usd_per_million_tokens": "0.04",
+        "output_usd_per_million_tokens": "0.05",
         "cache_read_usd_per_million_tokens": "0.02"
       },
       "display_name": "Gemma 3 4B IT",
@@ -67907,9 +67907,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.052",
-        "output_usd_per_million_tokens": "0.076",
-        "cache_read_usd_per_million_tokens": "0.047",
+        "input_usd_per_million_tokens": "0.06",
+        "output_usd_per_million_tokens": "0.088",
+        "cache_read_usd_per_million_tokens": "0.054",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

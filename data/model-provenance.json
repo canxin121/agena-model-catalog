@@ -29824,9 +29824,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.045",
-          "output_usd_per_million_tokens": "0.27",
-          "cache_read_usd_per_million_tokens": "0.0025"
+          "input_usd_per_million_tokens": "0.051",
+          "output_usd_per_million_tokens": "0.25",
+          "cache_read_usd_per_million_tokens": "0.0021"
         },
         "source": {
           "upstream": "models.dev",
@@ -30057,9 +30057,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.019",
-          "output_usd_per_million_tokens": "0.095",
-          "cache_read_usd_per_million_tokens": "0.0006"
+          "input_usd_per_million_tokens": "0.035",
+          "output_usd_per_million_tokens": "0.22",
+          "cache_read_usd_per_million_tokens": "0.001"
         },
         "source": {
           "upstream": "models.dev",
@@ -50404,7 +50404,20 @@
         }
       },
       "pricing": {
-        "kind": "existing_catalog_or_pipeline_value"
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": {
+          "input_usd_per_million_tokens": "0.04",
+          "output_usd_per_million_tokens": "0.05",
+          "cache_read_usd_per_million_tokens": "0.02"
+        },
+        "source": {
+          "upstream": "models.dev",
+          "provider": "huggingface",
+          "source_id": "google/gemma-3-4b-it",
+          "priority": 70,
+          "policy_rank": 28
+        }
       },
       "provider_sources": {
         "kind": "upstream_field_observation",

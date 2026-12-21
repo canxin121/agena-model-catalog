@@ -14568,8 +14568,8 @@
     },
     "deepseek-v3.2": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 131072,
-      "max_input_tokens": 131072,
+      "context_window_tokens": 163840,
+      "max_input_tokens": 163840,
       "max_output_tokens": 65536,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
@@ -14582,9 +14582,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.63",
-        "output_usd_per_million_tokens": "1.12",
-        "cache_read_usd_per_million_tokens": "0.07",
+        "input_usd_per_million_tokens": "0.26",
+        "output_usd_per_million_tokens": "0.38",
+        "cache_read_usd_per_million_tokens": "0.13",
         "cache_write_usd_per_million_tokens": "0.375"
       },
       "display_name": "DeepSeek-V3.2",
@@ -49257,9 +49257,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.35",
+        "input_usd_per_million_tokens": "0.14",
         "output_usd_per_million_tokens": "0.28",
-        "cache_read_usd_per_million_tokens": "0.06"
+        "cache_read_usd_per_million_tokens": "0.0028"
       },
       "provider_sources": [
         "huggingface"

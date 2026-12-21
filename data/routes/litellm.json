@@ -3,9 +3,9 @@
   "source": {
     "id": "litellm",
     "status": "current",
-    "sha256": "d036fad44ff2185c0fd28c89ba2d4c9cb32cd080daf8329eeed5831db000a5f4",
-    "record_count": 7633,
-    "retrieved_at": "2026-12-20T05:21:32+00:00"
+    "sha256": "5c57274b8b388e6c5e94a22fd1b608b52363c5faebf915a6a7c05f09ce057d56",
+    "record_count": 7635,
+    "retrieved_at": "2026-12-21T05:56:19+00:00"
   },
   "scope": "provider_route_reference",
   "records": [
@@ -84410,6 +84410,74 @@
         "metadata": {
           "notes": "Grounding with Bing Search (G1 SKU): $14 per 1,000 transactions. Tokens for the Foundry model deployment that runs the grounded search are billed separately on that deployment."
         }
+      }
+    },
+    {
+      "route_id": "bivia/bivia",
+      "provider": "bivia",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.042",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://www.articul8.ai/bivia"
+      },
+      "raw": {
+        "input_cost_per_token": 4.2e-08,
+        "litellm_provider": "bivia",
+        "mode": "decisions",
+        "output_cost_per_token": 0.0,
+        "source": "https://www.articul8.ai/bivia",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "supports_audio_input": true,
+        "supports_box_questions": true,
+        "supports_vision": true
+      }
+    },
+    {
+      "route_id": "bivia/dec-1",
+      "provider": "bivia",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.042",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://www.articul8.ai/bivia"
+      },
+      "raw": {
+        "input_cost_per_token": 4.2e-08,
+        "litellm_provider": "bivia",
+        "mode": "decisions",
+        "output_cost_per_token": 0.0,
+        "source": "https://www.articul8.ai/bivia",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "supports_audio_input": true,
+        "supports_box_questions": true,
+        "supports_vision": true
       }
     },
     {

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "8893dfd4f28432620b2872b1738da8f936380b461963cf00d69808698783703a",
+    "sha256": "5630adad6a68a9d6e19359902583e0c8796da4ffdaeca7741120eb14f20f8ed5",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2107,13 +2107,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 131072,
+          "context": 163840,
           "output": 65536
         },
         "cost": {
-          "input": 0.63,
-          "output": 1.12,
-          "cache_read": 0.07
+          "input": 0.26,
+          "output": 0.38,
+          "cache_read": 0.13
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -16320,9 +16320,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.35,
+          "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.06
+          "cache_read": 0.0028
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }

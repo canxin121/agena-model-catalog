@@ -7693,6 +7693,74 @@
         "anthropic"
       ]
     },
+    "claude-opus-5-6": {
+      "description": "Claude model for long-running agentic coding and knowledge work",
+      "knowledge_cutoff": "2026-10",
+      "release_date": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "open_weights": false,
+      "display_name": "Claude Opus 5.6",
+      "origin": "Anthropic",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "4",
+        "output_usd_per_million_tokens": "20",
+        "cache_read_usd_per_million_tokens": "0.2",
+        "cache_write_usd_per_million_tokens": "5"
+      },
+      "provider_sources": [
+        "anthropic"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1000000
+    },
     "claude-opus-5-fast": {
       "context_window_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -9142,6 +9210,74 @@
       "provider_sources": [
         "anthropic"
       ]
+    },
+    "claude-sonnet-5-6": {
+      "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+      "knowledge_cutoff": "2026-10",
+      "release_date": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "open_weights": false,
+      "display_name": "Claude Sonnet 5.6",
+      "origin": "Anthropic",
+      "context_window_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "input": {
+        "supported": [
+          "document",
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "2",
+        "output_usd_per_million_tokens": "10",
+        "cache_read_usd_per_million_tokens": "0.1",
+        "cache_write_usd_per_million_tokens": "2.5"
+      },
+      "provider_sources": [
+        "anthropic"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1000000
     },
     "claude-sonnet-5:thinking": {
       "context_window_tokens": 1000000,
@@ -24848,7 +24984,7 @@
       "max_input_tokens": 262144,
       "max_output_tokens": 32768,
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
-      "knowledge_cutoff": "2025-04",
+      "knowledge_cutoff": "2025-01",
       "release_date": "2026-04-02",
       "last_updated": "2026-04-02",
       "open_weights": true,
@@ -25108,7 +25244,8 @@
           "effort": "high"
         }
       },
-      "max_input_tokens": 256000
+      "max_input_tokens": 256000,
+      "knowledge_cutoff": "2025-01"
     },
     "gemma4-31b": {
       "context_window_tokens": 262144,
@@ -26231,7 +26368,8 @@
         "zhipuai"
       ],
       "assistant_reasoning_interleaved": true,
-      "assistant_reasoning_field": "reasoning_content"
+      "assistant_reasoning_field": "reasoning_content",
+      "lifecycle": "deprecated"
     },
     "glm-4.5-x": {
       "lifecycle": "beta",
@@ -26328,8 +26466,8 @@
       }
     },
     "glm-4.5v": {
-      "context_window_tokens": 64000,
-      "max_input_tokens": 64000,
+      "context_window_tokens": 65536,
+      "max_input_tokens": 65536,
       "max_output_tokens": 16384,
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
       "knowledge_cutoff": "2025-04",
@@ -29417,7 +29555,8 @@
             }
           }
         }
-      }
+      },
+      "knowledge_cutoff": "2025-01"
     },
     "google-gemma-4-31b-it": {
       "context_window_tokens": 256000,
@@ -39590,7 +39729,8 @@
       },
       "provider_sources": [
         "xai"
-      ]
+      ],
+      "knowledge_cutoff": "2026-01"
     },
     "grok-4.6": {
       "context_window_tokens": 500000,
@@ -49257,9 +49397,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.14",
-        "output_usd_per_million_tokens": "0.28",
-        "cache_read_usd_per_million_tokens": "0.0028"
+        "input_usd_per_million_tokens": "0.25",
+        "output_usd_per_million_tokens": "0.8",
+        "cache_read_usd_per_million_tokens": "0.05"
       },
       "provider_sources": [
         "huggingface"
@@ -67908,9 +68048,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.085",
-        "output_usd_per_million_tokens": "0.125",
-        "cache_read_usd_per_million_tokens": "0.0765",
+        "input_usd_per_million_tokens": "0.073",
+        "output_usd_per_million_tokens": "0.108",
+        "cache_read_usd_per_million_tokens": "0.066",
         "cache_write_usd_per_million_tokens": "0.1875"
       },
       "display_name": "Qwen3.5 9B",

@@ -1901,8 +1901,8 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.888188",
-            "output_usd_per_million_tokens": "1.5082",
+            "input_usd_per_million_tokens": "0.82655",
+            "output_usd_per_million_tokens": "1.544",
             "cache_read_usd_per_million_tokens": "0.2"
           },
           "source": {
@@ -2963,9 +2963,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.075",
-            "output_usd_per_million_tokens": "0.225",
-            "cache_read_usd_per_million_tokens": "0.0375"
+            "input_usd_per_million_tokens": "0.08",
+            "output_usd_per_million_tokens": "0.22",
+            "cache_read_usd_per_million_tokens": "0.045"
           },
           "source": {
             "upstream": "models.dev",
@@ -11098,9 +11098,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.30636",
-            "output_usd_per_million_tokens": "10.656",
-            "cache_read_usd_per_million_tokens": "0.1443"
+            "input_usd_per_million_tokens": "1.5",
+            "output_usd_per_million_tokens": "7.5",
+            "cache_read_usd_per_million_tokens": "0.15"
           },
           "source": {
             "upstream": "models.dev",
@@ -19659,16 +19659,26 @@
       "model_id": "qwen3.8-flash-next",
       "field": "origin",
       "winner": {
-        "value": "Requesty",
+        "value": "QVAC",
         "source": {
           "upstream": "models.dev",
-          "provider": "requesty",
+          "provider": "qvac",
           "source_id": "qwen3.8-flash-next",
           "priority": 20,
           "policy_rank": 0
         }
       },
       "candidates": [
+        {
+          "value": "QVAC",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "qvac",
+            "source_id": "qwen3.8-flash-next",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        },
         {
           "value": "Requesty",
           "source": {

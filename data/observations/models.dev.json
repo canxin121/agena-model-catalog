@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "ca9b4eb980570c85f6d802c40ffca3bd244e60a8c35b31f67622ead70c1c66ef",
+    "sha256": "d913466bf7aba46ce6a944798eb35c3be32a7f1970b57dc6950e9ae076425878",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -977,6 +977,74 @@
       }
     },
     {
+      "canonical_model_id": "claude-opus-5-6",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "anthropic",
+        "source_id": "claude-opus-5-6",
+        "priority": 70,
+        "policy_rank": 1
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6",
+        "description": "Claude model for long-running agentic coding and knowledge work",
+        "family": "claude-opus",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": false,
+        "knowledge": "2026-10",
+        "release_date": "2026-12-21",
+        "last_updated": "2026-12-21",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.2,
+          "cache_write": 5
+        },
+        "canonical_model_id": "anthropic/claude-opus-5-6"
+      }
+    },
+    {
       "canonical_model_id": "claude-sonnet-4-6",
       "scope": "publisher_api_model",
       "source": {
@@ -1185,6 +1253,74 @@
           "cache_write": 2.5
         },
         "canonical_model_id": "anthropic/claude-sonnet-5-5"
+      }
+    },
+    {
+      "canonical_model_id": "claude-sonnet-5-6",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "anthropic",
+        "source_id": "claude-sonnet-5-6",
+        "priority": 70,
+        "policy_rank": 1
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6",
+        "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+        "family": "claude-sonnet",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": false,
+        "knowledge": "2026-10",
+        "release_date": "2026-12-21",
+        "last_updated": "2026-12-21",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.1,
+          "cache_write": 2.5
+        },
+        "canonical_model_id": "anthropic/claude-sonnet-5-6"
       }
     },
     {
@@ -2584,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5082,
+          "input": 0.82655,
+          "output": 1.544,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -6042,6 +6178,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2025-01",
         "release_date": "2026-04-02",
         "last_updated": "2026-04-02",
         "modalities": {
@@ -6094,6 +6231,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2025-01",
         "release_date": "2026-04-02",
         "last_updated": "2026-04-02",
         "modalities": {
@@ -6111,9 +6249,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.225,
-          "cache_read": 0.0375
+          "input": 0.08,
+          "output": 0.22,
+          "cache_read": 0.045
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6394,6 +6532,7 @@
           "context": 131072,
           "output": 98304
         },
+        "status": "deprecated",
         "cost": {
           "input": 0.6,
           "output": 2.2,
@@ -6650,6 +6789,7 @@
           "context": 131072,
           "output": 98304
         },
+        "status": "deprecated",
         "cost": {
           "input": 0,
           "output": 0,
@@ -6710,7 +6850,7 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 64000,
+          "context": 65536,
           "output": 16384
         },
         "cost": {
@@ -6773,7 +6913,7 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 64000,
+          "context": 65536,
           "output": 16384
         },
         "cost": {
@@ -13492,6 +13632,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2026-01",
         "release_date": "2026-07-08",
         "last_updated": "2026-07-08",
         "modalities": {
@@ -15025,9 +15166,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.30636,
-          "output": 10.656,
-          "cache_read": 0.1443
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "canonical_model_id": "moonshotai/kimi-k3"
       }
@@ -16320,9 +16461,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
-          "output": 0.28,
-          "cache_read": 0.0028
+          "input": 0.25,
+          "output": 0.8,
+          "cache_read": 0.05
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -22667,9 +22808,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.073,
+          "output": 0.108,
+          "cache_read": 0.066
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }

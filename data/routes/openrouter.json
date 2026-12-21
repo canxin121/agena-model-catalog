@@ -3,9 +3,9 @@
   "source": {
     "id": "openrouter",
     "status": "current",
-    "sha256": "f6f8dde0ed07e38c38d0a4145758eed90e0d69fe03816347e84d8ceff64afbcf",
-    "record_count": 484,
-    "retrieved_at": "2026-12-21T15:50:03+00:00"
+    "sha256": "dc40f3bca3f42eea9c0ff73f99ff2c47dce4dce099fb7164d50fb34aba01a1c1",
+    "record_count": 488,
+    "retrieved_at": "2026-12-21T23:07:48+00:00"
   },
   "scope": "openrouter_api_route",
   "records": [
@@ -6553,6 +6553,113 @@
       }
     },
     {
+      "route_id": "anthropic/claude-opus-5.6",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 1000000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_usd_per_million_tokens": "4",
+        "output_usd_per_million_tokens": "20",
+        "supports_verbosity": true,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_completion_tokens",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "verbosity"
+        ]
+      },
+      "raw": {
+        "id": "anthropic/claude-opus-5.6",
+        "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Anthropic: Claude Opus 5.6",
+        "created": 1797877359,
+        "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text+image+file->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Claude",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.000005",
+          "input_cache_write_1h": "0.000008"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 128000,
+          "is_moderated": true
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_completion_tokens",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "verbosity"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/anthropic/claude-opus-5.6-20261221/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low"
+          ],
+          "default_effort": "medium"
+        }
+      }
+    },
+    {
       "route_id": "anthropic/claude-opus-5:batch",
       "scope": "openrouter_api_route",
       "catalog_model_id_candidate": null,
@@ -8178,6 +8285,113 @@
       }
     },
     {
+      "route_id": "anthropic/claude-sonnet-5.6",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 1000000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_usd_per_million_tokens": "2",
+        "output_usd_per_million_tokens": "10",
+        "supports_verbosity": true,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_completion_tokens",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "verbosity"
+        ]
+      },
+      "raw": {
+        "id": "anthropic/claude-sonnet-5.6",
+        "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Anthropic: Claude Sonnet 5.6",
+        "created": 1797877358,
+        "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text+image+file->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Claude",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000001",
+          "input_cache_write": "0.0000025",
+          "input_cache_write_1h": "0.000004"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 128000,
+          "is_moderated": true
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_completion_tokens",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "verbosity"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/anthropic/claude-sonnet-5.6-20261221/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low"
+          ],
+          "default_effort": "medium"
+        }
+      }
+    },
+    {
       "route_id": "anthropic/claude-sonnet-5:batch",
       "scope": "openrouter_api_route",
       "catalog_model_id_candidate": null,
@@ -9121,8 +9335,8 @@
         "context_length_tokens": 128000,
         "max_input_tokens": null,
         "max_output_tokens": 8192,
-        "input_usd_per_million_tokens": "0.2",
-        "output_usd_per_million_tokens": "0.9",
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0.45",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -9156,8 +9370,8 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.0000002",
-          "completion": "0.0000009"
+          "prompt": "0.0000001",
+          "completion": "0.00000045"
         },
         "top_provider": {
           "context_length": 128000,
@@ -11525,8 +11739,8 @@
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
         "max_output_tokens": 393216,
-        "input_usd_per_million_tokens": "0.888188",
-        "output_usd_per_million_tokens": "1.5082",
+        "input_usd_per_million_tokens": "0.71332",
+        "output_usd_per_million_tokens": "1.531",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -11574,9 +11788,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000888188",
-          "completion": "0.0000015082",
-          "input_cache_read": "0.0000002"
+          "prompt": "0.00000071332",
+          "completion": "0.000001531",
+          "input_cache_read": "0.00000021"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -21746,8 +21960,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 235929,
-        "input_usd_per_million_tokens": "0.075",
-        "output_usd_per_million_tokens": "0.225",
+        "input_usd_per_million_tokens": "0.06375",
+        "output_usd_per_million_tokens": "0.19125",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -21796,9 +22010,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000075",
-          "completion": "0.000000225",
-          "input_cache_read": "0.0000000375"
+          "prompt": "0.00000006375",
+          "completion": "0.00000019125",
+          "input_cache_read": "0.000000031875"
         },
         "top_provider": {
           "context_length": 262144,
@@ -28418,7 +28632,7 @@
       "fields": {
         "context_length_tokens": 1048576,
         "max_input_tokens": null,
-        "max_output_tokens": 524288,
+        "max_output_tokens": 943718,
         "input_usd_per_million_tokens": "0.8",
         "output_usd_per_million_tokens": "3.1",
         "supports_verbosity": null,
@@ -28471,8 +28685,8 @@
           "input_cache_read": "0.00000005"
         },
         "top_provider": {
-          "context_length": 1000000,
-          "max_completion_tokens": 524288,
+          "context_length": 1048576,
+          "max_completion_tokens": 943718,
           "is_moderated": false
         },
         "per_request_limits": null,
@@ -46788,6 +47002,100 @@
       }
     },
     {
+      "route_id": "openai/gpt-6.2-cyber",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 1050000,
+        "max_input_tokens": null,
+        "max_output_tokens": 128000,
+        "input_usd_per_million_tokens": "40",
+        "output_usd_per_million_tokens": "200",
+        "supports_verbosity": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "structured_outputs"
+        ]
+      },
+      "raw": {
+        "id": "openai/gpt-6.2-cyber",
+        "canonical_slug": "openai/gpt-6.2-cyber-20261221",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "OpenAI: GPT-6.2 Cyber",
+        "created": 1797888342,
+        "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+        "context_length": 1050000,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "GPT",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.00004",
+          "completion": "0.0002",
+          "input_cache_read": "0.000002",
+          "input_cache_write": "0.00005",
+          "overrides": [
+            {
+              "min_prompt_tokens": 272000,
+              "prompt": "0.00008",
+              "completion": "0.0003",
+              "input_cache_read": "0.000004",
+              "input_cache_write": "0.0001"
+            }
+          ]
+        },
+        "top_provider": {
+          "context_length": 1050000,
+          "max_completion_tokens": 128000,
+          "is_moderated": true
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "structured_outputs"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/openai/gpt-6.2-cyber-20261221/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": false
+        }
+      }
+    },
+    {
       "route_id": "openai/gpt-6.2-sol",
       "scope": "openrouter_api_route",
       "catalog_model_id_candidate": "gpt-6.2-sol",
@@ -53557,8 +53865,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 40960,
-        "input_usd_per_million_tokens": "0.085",
-        "output_usd_per_million_tokens": "0.125",
+        "input_usd_per_million_tokens": "0.079",
+        "output_usd_per_million_tokens": "0.116",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -53606,9 +53914,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000085",
-          "completion": "0.000000125",
-          "input_cache_read": "0.0000000765"
+          "prompt": "0.000000079",
+          "completion": "0.000000116",
+          "input_cache_read": "0.000000071"
         },
         "top_provider": {
           "context_length": 262144,
@@ -54366,8 +54674,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 65536,
-        "input_usd_per_million_tokens": "0.12",
-        "output_usd_per_million_tokens": "0.9",
+        "input_usd_per_million_tokens": "0.117",
+        "output_usd_per_million_tokens": "0.878",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -54415,9 +54723,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000012",
-          "completion": "0.0000009",
-          "input_cache_read": "0.000000108"
+          "prompt": "0.000000117",
+          "completion": "0.000000878",
+          "input_cache_read": "0.000000105"
         },
         "top_provider": {
           "context_length": 262144,
@@ -59420,6 +59728,118 @@
             "low"
           ],
           "default_effort": "max"
+        }
+      }
+    },
+    {
+      "route_id": "subquadratic/subq-savant-1.5",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 4194304,
+        "max_input_tokens": null,
+        "max_output_tokens": 32768,
+        "input_usd_per_million_tokens": "0.05",
+        "output_usd_per_million_tokens": "0.25",
+        "supports_verbosity": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "max_tokens",
+          "parallel_tool_calls",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ]
+      },
+      "raw": {
+        "id": "subquadratic/subq-savant-1.5",
+        "canonical_slug": "subquadratic/subq-savant-1.5-20261221",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Subquadratic: SubQ Savant 1.5",
+        "created": 1797869677,
+        "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+        "context_length": 4194304,
+        "architecture": {
+          "modality": "text+image+file->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.00000025",
+          "image_token": "0.0000001",
+          "input_cache_read": "0.000000005"
+        },
+        "top_provider": {
+          "context_length": 4194304,
+          "max_completion_tokens": 32768,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "max_tokens",
+          "parallel_tool_calls",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/subquadratic/subq-savant-1.5-20261221/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low",
+            "minimal"
+          ],
+          "default_effort": "high"
         }
       }
     },
@@ -64448,7 +64868,6 @@
           "frequency_penalty",
           "include_reasoning",
           "logit_bias",
-          "logprobs",
           "max_tokens",
           "min_p",
           "presence_penalty",
@@ -64463,7 +64882,6 @@
           "tool_choice",
           "tools",
           "top_k",
-          "top_logprobs",
           "top_p"
         ]
       },
@@ -64505,7 +64923,6 @@
           "frequency_penalty",
           "include_reasoning",
           "logit_bias",
-          "logprobs",
           "max_tokens",
           "min_p",
           "presence_penalty",
@@ -64520,7 +64937,6 @@
           "tool_choice",
           "tools",
           "top_k",
-          "top_logprobs",
           "top_p"
         ],
         "default_parameters": {
@@ -69560,8 +69976,8 @@
         "id": "~anthropic/claude-opus-latest",
         "canonical_slug": "~anthropic/claude-opus-latest",
         "alias_target": {
-          "slug": "anthropic/claude-opus-5.5",
-          "name": "Anthropic: Claude Opus 5.5"
+          "slug": "anthropic/claude-opus-5.6",
+          "name": "Anthropic: Claude Opus 5.6"
         },
         "hugging_face_id": "",
         "is_open_weight": false,
@@ -69631,7 +70047,7 @@
             "medium",
             "low"
           ],
-          "default_effort": "high"
+          "default_effort": "medium"
         }
       }
     },
@@ -69671,8 +70087,8 @@
         "id": "~anthropic/claude-sonnet-latest",
         "canonical_slug": "~anthropic/claude-sonnet-latest",
         "alias_target": {
-          "slug": "anthropic/claude-sonnet-5.5",
-          "name": "Anthropic: Claude Sonnet 5.5"
+          "slug": "anthropic/claude-sonnet-5.6",
+          "name": "Anthropic: Claude Sonnet 5.6"
         },
         "hugging_face_id": null,
         "is_open_weight": false,
@@ -69742,7 +70158,7 @@
             "medium",
             "low"
           ],
-          "default_effort": "high"
+          "default_effort": "medium"
         }
       }
     },

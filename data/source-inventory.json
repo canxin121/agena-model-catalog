@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "5630adad6a68a9d6e19359902583e0c8796da4ffdaeca7741120eb14f20f8ed5",
+      "snapshot_sha256": "ca9b4eb980570c85f6d802c40ffca3bd244e60a8c35b31f67622ead70c1c66ef",
       "snapshot_record_count": 330
     },
     {
@@ -74,9 +74,9 @@
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "ccf4226ae91bd774c47ec91a16dd6d1e882365b9ab93bf9511704bb69cab1e33",
-      "snapshot_record_count": 480,
-      "last_successful_retrieval": "2026-12-21T05:56:19+00:00"
+      "snapshot_sha256": "f6f8dde0ed07e38c38d0a4145758eed90e0d69fe03816347e84d8ceff64afbcf",
+      "snapshot_record_count": 484,
+      "last_successful_retrieval": "2026-12-21T15:50:03+00:00"
     },
     {
       "id": "litellm",
@@ -135,7 +135,7 @@
     "models.dev_allowlisted_observations": 406,
     "models.dev_exact_id_fallback_candidates": 743,
     "models.dev_route_limit_caps": 19,
-    "openrouter": 480,
+    "openrouter": 484,
     "litellm": 7635
   },
   "artifact_record_counts": {

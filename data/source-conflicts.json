@@ -2963,9 +2963,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.06375",
-            "output_usd_per_million_tokens": "0.19125",
-            "cache_read_usd_per_million_tokens": "0.031875"
+            "input_usd_per_million_tokens": "0.08",
+            "output_usd_per_million_tokens": "0.22",
+            "cache_read_usd_per_million_tokens": "0.045"
           },
           "source": {
             "upstream": "models.dev",
@@ -14203,6 +14203,43 @@
             "upstream": "models.dev",
             "provider": "scaleway",
             "source_id": "mistral-small-3.2-24b-instruct-2506",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        }
+      ],
+      "resolution": "highest field priority, then source policy order"
+    },
+    {
+      "model_id": "mistral-small-4",
+      "field": "origin",
+      "winner": {
+        "value": "Concentrate",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "concentrate",
+          "source_id": "mistral-small-4",
+          "priority": 20,
+          "policy_rank": 0
+        }
+      },
+      "candidates": [
+        {
+          "value": "Concentrate",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "concentrate",
+            "source_id": "mistral-small-4",
+            "priority": 20,
+            "policy_rank": 0
+          }
+        },
+        {
+          "value": "EmpirioLabs AI",
+          "source": {
+            "upstream": "models.dev",
+            "provider": "empiriolabs",
+            "source_id": "mistral-small-4",
             "priority": 20,
             "policy_rank": 0
           }

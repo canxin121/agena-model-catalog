@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "d913466bf7aba46ce6a944798eb35c3be32a7f1970b57dc6950e9ae076425878",
+    "sha256": "f066229da224414b535d5bc6350a4b90467f5ebcbea8cc7700e238eb92601334",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.82655,
-          "output": 1.544,
+          "input": 0.888188,
+          "output": 1.5082,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -6249,9 +6249,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.22,
-          "cache_read": 0.045
+          "input": 0.06375,
+          "output": 0.19125,
+          "cache_read": 0.031875
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -14151,9 +14151,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.1405,
-          "cache_read": 0.0015
+          "input": 0.0195,
+          "output": 0.07175,
+          "cache_read": 0.001025
         },
         "canonical_model_id": "tencent/hy4-flash"
       }
@@ -22808,9 +22808,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.073,
-          "output": 0.108,
-          "cache_read": 0.066
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "alibaba/qwen3.5-9b"
       }

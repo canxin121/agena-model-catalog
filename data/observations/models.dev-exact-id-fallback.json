@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "d913466bf7aba46ce6a944798eb35c3be32a7f1970b57dc6950e9ae076425878",
+    "sha256": "f066229da224414b535d5bc6350a4b90467f5ebcbea8cc7700e238eb92601334",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -244,9 +244,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 3.75,
-          "output": 7.5,
-          "cache_read": 0.9375
+          "input": 1.875,
+          "output": 3.75,
+          "cache_read": 0.46875
         },
         "canonical_model_id": "aion-labs/aion-3.0"
       }
@@ -298,9 +298,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.875,
-          "output": 1.75,
-          "cache_read": 0.225
+          "input": 0.4375,
+          "output": 0.875,
+          "cache_read": 0.1125
         },
         "canonical_model_id": "aion-labs/aion-3.0-mini"
       }
@@ -35191,9 +35191,9 @@
           "output": 24000
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.4,
-          "cache_read": 0.035
+          "input": 0.035,
+          "output": 0.2,
+          "cache_read": 0.0175
         }
       }
     },
@@ -39935,16 +39935,16 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.625,
-          "output": 3.75,
-          "cache_read": 0.0625,
-          "cache_write": 0.78,
+          "input": 0.3125,
+          "output": 1.875,
+          "cache_read": 0.03125,
+          "cache_write": 0.39,
           "tiers": [
             {
-              "input": 2.5,
-              "output": 7.5,
-              "cache_read": 0.0625,
-              "cache_write": 0.78,
+              "input": 1.25,
+              "output": 3.75,
+              "cache_read": 0.03125,
+              "cache_write": 0.39,
               "tier": {
                 "type": "context",
                 "size": 256000
@@ -39952,10 +39952,10 @@
             }
           ],
           "context_over_200k": {
-            "input": 2.5,
-            "output": 7.5,
-            "cache_read": 0.0625,
-            "cache_write": 0.78
+            "input": 1.25,
+            "output": 3.75,
+            "cache_read": 0.03125,
+            "cache_write": 0.39
           }
         }
       }

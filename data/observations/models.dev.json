@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5509bd16af0353f1d5e9b9a7d366093fac92a5c0752d9b15284da53ee580329d",
+    "sha256": "eab587395d22ed4bff24a6b69d8c9c2ccb9c85f09c01e20438a5d54ab5be73c0",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5082,
+          "input": 0.814586,
+          "output": 1.5581,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -2978,9 +2978,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.22,
-          "cache_read": 0.001
+          "input": 0.04,
+          "output": 0.08,
+          "cache_read": 0.034
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -4927,7 +4927,7 @@
         "status": "deprecated",
         "cost": {
           "input": 1.5,
-          "output": 9,
+          "output": 7.5,
           "cache_read": 0.15,
           "input_audio": 1.5
         }
@@ -6249,9 +6249,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.22,
-          "cache_read": 0.045
+          "input": 0.075,
+          "output": 0.225,
+          "cache_read": 0.0375
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -23710,8 +23710,8 @@
         },
         "cost": {
           "input": 0.1,
-          "output": 0.89,
-          "cache_read": 0.035
+          "output": 0.88,
+          "cache_read": 0.045
         },
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
       }

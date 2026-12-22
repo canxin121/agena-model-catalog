@@ -16000,9 +16000,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.035",
-        "output_usd_per_million_tokens": "0.22",
-        "cache_read_usd_per_million_tokens": "0.001"
+        "input_usd_per_million_tokens": "0.04",
+        "output_usd_per_million_tokens": "0.08",
+        "cache_read_usd_per_million_tokens": "0.034"
       },
       "provider_sources": [
         "huggingface"
@@ -23378,7 +23378,7 @@
       ],
       "pricing": {
         "input_usd_per_million_tokens": "1.5",
-        "output_usd_per_million_tokens": "9",
+        "output_usd_per_million_tokens": "7.5",
         "cache_read_usd_per_million_tokens": "0.15",
         "cache_write_usd_per_million_tokens": "0.08333"
       },

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "eab587395d22ed4bff24a6b69d8c9c2ccb9c85f09c01e20438a5d54ab5be73c0",
+    "sha256": "71e23fd0d22397eb318f2889523733a457b01644c411922ba2be0edb7b8c1ad3",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,9 +2720,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.814586,
-          "output": 1.5581,
-          "cache_read": 0.2
+          "input": 0.65079,
+          "output": 1.5604,
+          "cache_read": 0.21
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
       }
@@ -6249,9 +6249,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.225,
-          "cache_read": 0.0375
+          "input": 0.06375,
+          "output": 0.19125,
+          "cache_read": 0.031875
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -16461,9 +16461,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
-          "output": 0.28,
-          "cache_read": 0.003
+          "input": 0.126,
+          "output": 0.252,
+          "cache_read": 0.0027
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -16589,9 +16589,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.387,
-          "output": 0.783,
-          "cache_read": 0.00324
+          "input": 0.3655,
+          "output": 0.7395,
+          "cache_read": 0.00306
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-pro"
       }

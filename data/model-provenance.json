@@ -87560,9 +87560,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.035",
-          "output_usd_per_million_tokens": "0.1405",
-          "cache_read_usd_per_million_tokens": "0.0015"
+          "input_usd_per_million_tokens": "0.0195",
+          "output_usd_per_million_tokens": "0.07175",
+          "cache_read_usd_per_million_tokens": "0.001025"
         },
         "source": {
           "upstream": "models.dev",
@@ -88800,7 +88800,7 @@
         "value": {
           "input_usd_per_million_tokens": "0.06",
           "output_usd_per_million_tokens": "0.24",
-          "cache_read_usd_per_million_tokens": "0.012"
+          "cache_read_usd_per_million_tokens": "0.01"
         },
         "source": {
           "upstream": "models.dev",
@@ -104694,9 +104694,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.126",
-          "output_usd_per_million_tokens": "0.252",
-          "cache_read_usd_per_million_tokens": "0.0027"
+          "input_usd_per_million_tokens": "0.25",
+          "output_usd_per_million_tokens": "0.8",
+          "cache_read_usd_per_million_tokens": "0.05"
         },
         "source": {
           "upstream": "models.dev",
@@ -129540,28 +129540,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Compact GPT model for low-latency assistance and high-volume workloads",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "nano-gpt",
-          "source_id": "phi-4-mini-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Phi 4 Mini",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "nano-gpt",
-          "source_id": "phi-4-mini-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -129582,16 +129564,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "nano-gpt",
-          "source_id": "phi-4-mini-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"

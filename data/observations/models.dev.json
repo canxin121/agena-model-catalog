@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "71e23fd0d22397eb318f2889523733a457b01644c411922ba2be0edb7b8c1ad3",
+    "sha256": "397f25b559821829ed12682afd4e441426c55348616ad61005e9149d29885063",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,9 +2720,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.65079,
-          "output": 1.5604,
-          "cache_read": 0.21
+          "input": 0.888188,
+          "output": 1.5082,
+          "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
       }
@@ -14151,9 +14151,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.1405,
-          "cache_read": 0.0015
+          "input": 0.0195,
+          "output": 0.07175,
+          "cache_read": 0.001025
         },
         "canonical_model_id": "tencent/hy4-flash"
       }
@@ -14292,7 +14292,7 @@
         "cost": {
           "input": 0.06,
           "output": 0.24,
-          "cache_read": 0.012
+          "cache_read": 0.01
         },
         "canonical_model_id": "thinkingmachines/inkling-2-mini"
       }
@@ -15365,9 +15365,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1,
-          "output": 5,
-          "cache_read": 0.1
+          "input": 0.93,
+          "output": 5.05,
+          "cache_read": 0.071
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -16461,9 +16461,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.126,
-          "output": 0.252,
-          "cache_read": 0.0027
+          "input": 0.25,
+          "output": 0.8,
+          "cache_read": 0.05
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }

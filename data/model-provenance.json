@@ -30575,9 +30575,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.04",
-          "output_usd_per_million_tokens": "0.08",
-          "cache_read_usd_per_million_tokens": "0.034"
+          "input_usd_per_million_tokens": "0.02",
+          "output_usd_per_million_tokens": "0.1",
+          "cache_read_usd_per_million_tokens": "0.018"
         },
         "source": {
           "upstream": "models.dev",
@@ -41107,7 +41107,7 @@
       "last_updated": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2025-05-01",
+        "value": "2025-05-20",
         "source": {
           "upstream": "models.dev",
           "provider": "google",
@@ -41212,7 +41212,7 @@
       "release_date": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2025-05-01",
+        "value": "2025-05-20",
         "source": {
           "upstream": "models.dev",
           "provider": "google",
@@ -41915,7 +41915,7 @@
       "last_updated": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2025-05-01",
+        "value": "2025-05-20",
         "source": {
           "upstream": "models.dev",
           "provider": "google",
@@ -42020,7 +42020,7 @@
       "release_date": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": "2025-05-01",
+        "value": "2025-05-20",
         "source": {
           "upstream": "models.dev",
           "provider": "google",
@@ -46961,6 +46961,18 @@
           }
         }
       },
+      "knowledge_cutoff": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-03",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "google",
+          "source_id": "gemini-3.8-flash",
+          "priority": 70,
+          "policy_rank": 2
+        }
+      },
       "last_updated": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
@@ -48905,7 +48917,16 @@
         }
       },
       "knowledge_cutoff": {
-        "kind": "existing_catalog_or_pipeline_value"
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-03",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "google",
+          "source_id": "gemini-flash-latest",
+          "priority": 70,
+          "policy_rank": 2
+        }
       },
       "last_updated": {
         "kind": "upstream_field_observation",
@@ -49393,6 +49414,18 @@
               "policy_rank": 2
             }
           }
+        }
+      },
+      "knowledge_cutoff": {
+        "kind": "upstream_field_observation",
+        "scope": "publisher_api_model",
+        "value": "2026-03",
+        "source": {
+          "upstream": "models.dev",
+          "provider": "google",
+          "source_id": "gemini-helium",
+          "priority": 70,
+          "policy_rank": 2
         }
       },
       "last_updated": {
@@ -60367,7 +60400,7 @@
       "open_weights": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": false,
+        "value": true,
         "source": {
           "upstream": "models.dev",
           "provider": "zai",
@@ -85889,16 +85922,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Hermes 4 405B",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "cortecs",
-          "source_id": "hermes-4-405b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85910,16 +85934,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-26",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "cortecs",
-          "source_id": "hermes-4-405b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85940,16 +85955,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-08-26",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "cortecs",
-          "source_id": "hermes-4-405b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "verified_curated_patch",
@@ -87560,9 +87566,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.0195",
-          "output_usd_per_million_tokens": "0.07175",
-          "cache_read_usd_per_million_tokens": "0.001025"
+          "input_usd_per_million_tokens": "0.035",
+          "output_usd_per_million_tokens": "0.1405",
+          "cache_read_usd_per_million_tokens": "0.0015"
         },
         "source": {
           "upstream": "models.dev",
@@ -88800,7 +88806,7 @@
         "value": {
           "input_usd_per_million_tokens": "0.06",
           "output_usd_per_million_tokens": "0.24",
-          "cache_read_usd_per_million_tokens": "0.01"
+          "cache_read_usd_per_million_tokens": "0.012"
         },
         "source": {
           "upstream": "models.dev",
@@ -104694,9 +104700,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.25",
-          "output_usd_per_million_tokens": "0.8",
-          "cache_read_usd_per_million_tokens": "0.05"
+          "input_usd_per_million_tokens": "0.126",
+          "output_usd_per_million_tokens": "0.252",
+          "cache_read_usd_per_million_tokens": "0.0027"
         },
         "source": {
           "upstream": "models.dev",

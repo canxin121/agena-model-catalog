@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "397f25b559821829ed12682afd4e441426c55348616ad61005e9149d29885063",
+    "sha256": "c179ab90f153f6e60d8a7ff85b1c448b1a11bd99346075d42c0f0d608ee6714e",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5082,
+          "input": 0.79613,
+          "output": 1.5652,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -2978,9 +2978,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.08,
-          "cache_read": 0.034
+          "input": 0.02,
+          "output": 0.1,
+          "cache_read": 0.018
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -4103,8 +4103,8 @@
         "tool_call": false,
         "temperature": true,
         "knowledge": "2025-01",
-        "release_date": "2025-05-01",
-        "last_updated": "2025-05-01",
+        "release_date": "2025-05-20",
+        "last_updated": "2025-05-20",
         "modalities": {
           "input": [
             "text"
@@ -4185,7 +4185,8 @@
         "cost": {
           "input": 1.5,
           "output": 7.5,
-          "cache_read": 0.15
+          "cache_read": 0.15,
+          "input_audio": 1.5
         },
         "canonical_model_id": "google/gemini-2.5-pro"
       }
@@ -4220,8 +4221,8 @@
         "tool_call": false,
         "temperature": true,
         "knowledge": "2025-01",
-        "release_date": "2025-05-01",
-        "last_updated": "2025-05-01",
+        "release_date": "2025-05-20",
+        "last_updated": "2025-05-20",
         "modalities": {
           "input": [
             "text"
@@ -5235,6 +5236,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2026-03",
         "release_date": "2026-09-02",
         "last_updated": "2026-09-02",
         "modalities": {
@@ -5685,6 +5687,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2026-03",
         "release_date": "2026-09-02",
         "last_updated": "2026-09-02",
         "modalities": {
@@ -5821,6 +5824,7 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
+        "knowledge": "2026-03",
         "release_date": "2026-12-18",
         "last_updated": "2026-12-18",
         "modalities": {
@@ -6249,9 +6253,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06375,
-          "output": 0.19125,
-          "cache_read": 0.031875
+          "input": 0.0455,
+          "output": 0.221,
+          "cache_read": 0.02275
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -9169,7 +9173,7 @@
             "text"
           ]
         },
-        "open_weights": false,
+        "open_weights": true,
         "limit": {
           "context": 1000000,
           "output": 131072
@@ -9238,7 +9242,7 @@
             "text"
           ]
         },
-        "open_weights": false,
+        "open_weights": true,
         "limit": {
           "context": 1000000,
           "output": 131072
@@ -14151,9 +14155,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.0195,
-          "output": 0.07175,
-          "cache_read": 0.001025
+          "input": 0.035,
+          "output": 0.1405,
+          "cache_read": 0.0015
         },
         "canonical_model_id": "tencent/hy4-flash"
       }
@@ -14292,7 +14296,7 @@
         "cost": {
           "input": 0.06,
           "output": 0.24,
-          "cache_read": 0.01
+          "cache_read": 0.012
         },
         "canonical_model_id": "thinkingmachines/inkling-2-mini"
       }
@@ -15365,9 +15369,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.93,
-          "output": 5.05,
-          "cache_read": 0.071
+          "input": 0.89,
+          "output": 4.87,
+          "cache_read": 0.068
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -16461,9 +16465,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
-          "output": 0.8,
-          "cache_read": 0.05
+          "input": 0.126,
+          "output": 0.252,
+          "cache_read": 0.0027
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }
@@ -21836,8 +21840,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.24
+          "input": 0.17,
+          "output": 0.34
         },
         "canonical_model_id": "alibaba/qwen3-14b"
       }

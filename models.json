@@ -16000,9 +16000,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.04",
-        "output_usd_per_million_tokens": "0.08",
-        "cache_read_usd_per_million_tokens": "0.034"
+        "input_usd_per_million_tokens": "0.02",
+        "output_usd_per_million_tokens": "0.1",
+        "cache_read_usd_per_million_tokens": "0.018"
       },
       "provider_sources": [
         "huggingface"
@@ -21556,8 +21556,8 @@
       "max_output_tokens": 16384,
       "description": "Speech generation model for controllable voice, narration, and audio delivery",
       "knowledge_cutoff": "2025-01",
-      "release_date": "2025-05-01",
-      "last_updated": "2025-05-01",
+      "release_date": "2025-05-20",
+      "last_updated": "2025-05-20",
       "open_weights": false,
       "output_modalities": [
         "audio"
@@ -21958,8 +21958,8 @@
       "max_output_tokens": 16384,
       "description": "Speech generation model for controllable voice, narration, and audio delivery",
       "knowledge_cutoff": "2025-01",
-      "release_date": "2025-05-01",
-      "last_updated": "2025-05-01",
+      "release_date": "2025-05-20",
+      "last_updated": "2025-05-20",
       "open_weights": false,
       "output_modalities": [
         "audio"
@@ -23867,7 +23867,8 @@
       },
       "provider_sources": [
         "google"
-      ]
+      ],
+      "knowledge_cutoff": "2026-03"
     },
     "gemini-4-argon": {
       "context_window_tokens": 1048576,
@@ -24464,7 +24465,8 @@
           "effort": "xhigh"
         }
       },
-      "max_input_tokens": 1048576
+      "max_input_tokens": 1048576,
+      "knowledge_cutoff": "2026-03"
     },
     "gemini-omni-flash-preview": {
       "context_window_tokens": 131072,
@@ -28796,7 +28798,7 @@
       "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
       "release_date": "2026-11-23",
       "last_updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "display_name": "GLM-5.4",
       "origin": "Zhipu AI",
       "context_window_tokens": 1000000,
@@ -41581,9 +41583,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.0195",
-        "output_usd_per_million_tokens": "0.07175",
-        "cache_read_usd_per_million_tokens": "0.001025"
+        "input_usd_per_million_tokens": "0.035",
+        "output_usd_per_million_tokens": "0.1405",
+        "cache_read_usd_per_million_tokens": "0.0015"
       },
       "provider_sources": [
         "huggingface"
@@ -42171,7 +42173,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "0.06",
         "output_usd_per_million_tokens": "0.24",
-        "cache_read_usd_per_million_tokens": "0.01"
+        "cache_read_usd_per_million_tokens": "0.012"
       },
       "provider_sources": [
         "huggingface"
@@ -49397,9 +49399,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.25",
-        "output_usd_per_million_tokens": "0.8",
-        "cache_read_usd_per_million_tokens": "0.05"
+        "input_usd_per_million_tokens": "0.126",
+        "output_usd_per_million_tokens": "0.252",
+        "cache_read_usd_per_million_tokens": "0.0027"
       },
       "provider_sources": [
         "huggingface"
@@ -66548,8 +66550,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.12",
-        "output_usd_per_million_tokens": "0.24",
+        "input_usd_per_million_tokens": "0.17",
+        "output_usd_per_million_tokens": "0.34",
         "cache_read_usd_per_million_tokens": "0.04"
       },
       "display_name": "Qwen3 14B",

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "b64fc6ecdf6a0da44c317222d6b15a6223e221d8b1465ae20a69860f60fafe2c",
+    "sha256": "98fd4f902641127cd634c8946bf24b6c40fedd9ad632db0372b8ddb62b3ff4e6",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -6253,9 +6253,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06375,
-          "output": 0.19125,
-          "cache_read": 0.031875
+          "input": 0.0455,
+          "output": 0.221,
+          "cache_read": 0.02275
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -8635,8 +8635,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0698,
-          "output": 1.32
+          "input": 0.4,
+          "output": 0.8,
+          "cache_read": 0.03
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -15431,9 +15432,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.95,
-          "output": 4.96,
-          "cache_read": 0.082
+          "input": 0.94,
+          "output": 4.91,
+          "cache_read": 0.08
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }

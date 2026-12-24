@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "bfd2f2f70250208d51890c30c8145ea66c1f765a582c476d55e4ee2049b5424f",
+      "snapshot_sha256": "b64fc6ecdf6a0da44c317222d6b15a6223e221d8b1465ae20a69860f60fafe2c",
       "snapshot_record_count": 330
     },
     {
@@ -52,9 +52,9 @@
       "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json",
       "snapshot_status": "current",
-      "snapshot_sha256": "900e24ed1f8be5751954dcf294d994cc8d896715837c8a0d2d1b60a1ea29270f",
-      "snapshot_record_count": 2402,
-      "last_successful_retrieval": "2026-12-23T11:40:16+00:00"
+      "snapshot_sha256": "9bb36f57e3775fb7b8233b74c765e58b8f1b512320e87b12a4bcfba9295546a1",
+      "snapshot_record_count": 2408,
+      "last_successful_retrieval": "2026-12-24T09:00:36+00:00"
     },
     {
       "id": "openrouter",
@@ -74,9 +74,9 @@
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "d25006526f575700383930474863201d011c4cc8b18ba8b2b38597385b343605",
-      "snapshot_record_count": 489,
-      "last_successful_retrieval": "2026-12-23T19:10:26+00:00"
+      "snapshot_sha256": "2b6366deb91674a2e74cf9fb8750acb05e181bff618d47ed5a1563977c23124f",
+      "snapshot_record_count": 490,
+      "last_successful_retrieval": "2026-12-24T09:00:36+00:00"
     },
     {
       "id": "litellm",
@@ -132,14 +132,14 @@
     }
   ],
   "route_record_counts": {
-    "models.dev_allowlisted_observations": 408,
+    "models.dev_allowlisted_observations": 409,
     "models.dev_exact_id_fallback_candidates": 740,
     "models.dev_route_limit_caps": 19,
-    "openrouter": 489,
+    "openrouter": 490,
     "litellm": 7697
   },
   "artifact_record_counts": {
-    "huggingface": 1025
+    "huggingface": 1030
   },
   "model_provenance_count": 1948
 }

@@ -1743,7 +1743,7 @@
           "value": {
             "input_usd_per_million_tokens": "0.2156",
             "output_usd_per_million_tokens": "0.6468",
-            "cache_read_usd_per_million_tokens": "0.00686"
+            "cache_read_usd_per_million_tokens": "0.0069"
           },
           "source": {
             "upstream": "models.dev",
@@ -1901,8 +1901,8 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.79613",
-            "output_usd_per_million_tokens": "1.5652",
+            "input_usd_per_million_tokens": "0.89",
+            "output_usd_per_million_tokens": "1.5016",
             "cache_read_usd_per_million_tokens": "0.2"
           },
           "source": {
@@ -2963,9 +2963,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.0455",
-            "output_usd_per_million_tokens": "0.221",
-            "cache_read_usd_per_million_tokens": "0.02275"
+            "input_usd_per_million_tokens": "0.06375",
+            "output_usd_per_million_tokens": "0.19125",
+            "cache_read_usd_per_million_tokens": "0.031875"
           },
           "source": {
             "upstream": "models.dev",
@@ -4736,6 +4736,53 @@
     },
     {
       "model_id": "glm-5.4",
+      "field": "context_window_tokens",
+      "winner": {
+        "value": 1000000,
+        "source": {
+          "upstream": "models.dev",
+          "provider": "zai",
+          "source_id": "glm-5.4",
+          "priority": 70,
+          "policy_rank": 4
+        }
+      },
+      "candidates": [
+        {
+          "value": 1000000,
+          "source": {
+            "upstream": "models.dev",
+            "provider": "zai",
+            "source_id": "glm-5.4",
+            "priority": 70,
+            "policy_rank": 4
+          }
+        },
+        {
+          "value": 1000000,
+          "source": {
+            "upstream": "models.dev",
+            "provider": "zhipuai",
+            "source_id": "glm-5.4",
+            "priority": 70,
+            "policy_rank": 21
+          }
+        },
+        {
+          "value": 1048576,
+          "source": {
+            "upstream": "models.dev",
+            "provider": "huggingface",
+            "source_id": "zai-org/GLM-5.4",
+            "priority": 70,
+            "policy_rank": 37
+          }
+        }
+      ],
+      "resolution": "highest field priority, then source policy order"
+    },
+    {
+      "model_id": "glm-5.4",
       "field": "pricing",
       "winner": {
         "value": {
@@ -4781,6 +4828,20 @@
             "source_id": "glm-5.4",
             "priority": 70,
             "policy_rank": 21
+          }
+        },
+        {
+          "value": {
+            "input_usd_per_million_tokens": "1.2",
+            "output_usd_per_million_tokens": "4",
+            "cache_read_usd_per_million_tokens": "0.22"
+          },
+          "source": {
+            "upstream": "models.dev",
+            "provider": "huggingface",
+            "source_id": "zai-org/GLM-5.4",
+            "priority": 70,
+            "policy_rank": 37
           }
         }
       ],
@@ -11258,9 +11319,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.89",
-            "output_usd_per_million_tokens": "4.87",
-            "cache_read_usd_per_million_tokens": "0.068"
+            "input_usd_per_million_tokens": "0.95",
+            "output_usd_per_million_tokens": "4.96",
+            "cache_read_usd_per_million_tokens": "0.082"
           },
           "source": {
             "upstream": "models.dev",
@@ -19111,8 +19172,8 @@
         {
           "value": {
             "input_usd_per_million_tokens": "0.1",
-            "output_usd_per_million_tokens": "0.88",
-            "cache_read_usd_per_million_tokens": "0.045"
+            "output_usd_per_million_tokens": "0.89",
+            "cache_read_usd_per_million_tokens": "0.035"
           },
           "source": {
             "upstream": "models.dev",

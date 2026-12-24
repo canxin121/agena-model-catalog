@@ -15869,9 +15869,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.15",
-        "output_usd_per_million_tokens": "0.2",
-        "cache_read_usd_per_million_tokens": "0.02"
+        "input_usd_per_million_tokens": "0.05",
+        "output_usd_per_million_tokens": "0.24",
+        "cache_read_usd_per_million_tokens": "0.018"
       },
       "input": {
         "supported": [
@@ -28831,6 +28831,7 @@
         "cache_write_usd_per_million_tokens": "0"
       },
       "provider_sources": [
+        "huggingface",
         "zai",
         "zhipuai"
       ],
@@ -66550,8 +66551,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.17",
-        "output_usd_per_million_tokens": "0.34",
+        "input_usd_per_million_tokens": "0.12",
+        "output_usd_per_million_tokens": "0.24",
         "cache_read_usd_per_million_tokens": "0.04"
       },
       "display_name": "Qwen3 14B",

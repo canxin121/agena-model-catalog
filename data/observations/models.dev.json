@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "bfd2f2f70250208d51890c30c8145ea66c1f765a582c476d55e4ee2049b5424f",
+    "sha256": "b64fc6ecdf6a0da44c317222d6b15a6223e221d8b1465ae20a69860f60fafe2c",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2587,7 +2587,7 @@
         "cost": {
           "input": 0.2156,
           "output": 0.6468,
-          "cache_read": 0.00686
+          "cache_read": 0.0069
         },
         "canonical_model_id": "deepseek/deepseek-v4-flash-vision-exp"
       }
@@ -2720,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.79613,
-          "output": 1.5652,
+          "input": 0.89,
+          "output": 1.5016,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -2848,9 +2848,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.2,
-          "cache_read": 0.02
+          "input": 0.05,
+          "output": 0.24,
+          "cache_read": 0.018
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash"
       }
@@ -6253,9 +6253,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0455,
-          "output": 0.221,
-          "cache_read": 0.02275
+          "input": 0.06375,
+          "output": 0.19125,
+          "cache_read": 0.031875
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -9252,6 +9252,68 @@
           "output": 4.18306,
           "cache_read": 0.29879,
           "cache_write": 0
+        },
+        "canonical_model_id": "zhipuai/glm-5.4"
+      }
+    },
+    {
+      "canonical_model_id": "glm-5.4",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "huggingface",
+        "source_id": "zai-org/GLM-5.4",
+        "priority": 70,
+        "policy_rank": 37
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "zai-org/GLM-5.4",
+        "name": "GLM-5.4",
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "attachment": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-11-23",
+        "last_updated": "2026-11-23",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 4,
+          "cache_read": 0.22
         },
         "canonical_model_id": "zhipuai/glm-5.4"
       }
@@ -15369,9 +15431,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.89,
-          "output": 4.87,
-          "cache_read": 0.068
+          "input": 0.95,
+          "output": 4.96,
+          "cache_read": 0.082
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -21840,8 +21902,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.17,
-          "output": 0.34
+          "input": 0.12,
+          "output": 0.24
         },
         "canonical_model_id": "alibaba/qwen3-14b"
       }
@@ -23714,8 +23776,8 @@
         },
         "cost": {
           "input": 0.1,
-          "output": 0.88,
-          "cache_read": 0.045
+          "output": 0.89,
+          "cache_read": 0.035
         },
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
       }

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "98fd4f902641127cd634c8946bf24b6c40fedd9ad632db0372b8ddb62b3ff4e6",
+    "sha256": "d531bd36e6db382558863df33ff5f7b5642ddbdb3b59f847044472dc991111f6",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.89,
-          "output": 1.5016,
+          "input": 0.87894,
+          "output": 1.5146,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -5391,7 +5391,7 @@
         "open_weights": false,
         "limit": {
           "context": 1048576,
-          "output": 32768
+          "output": 65536
         },
         "cost": {
           "input": 4,
@@ -6365,9 +6365,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.108,
-          "output": 0.324,
-          "cache_read": 0.09
+          "input": 0.097,
+          "output": 0.163,
+          "cache_read": 0.049
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -8635,9 +8635,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 0.8,
-          "cache_read": 0.03
+          "input": 0.0698,
+          "output": 1.32
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -14226,6 +14225,69 @@
       }
     },
     {
+      "canonical_model_id": "hy4.1-flash",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "huggingface",
+        "source_id": "tencent/Hy4.1-flash",
+        "priority": 70,
+        "policy_rank": 36
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "tencent/Hy4.1-flash",
+        "name": "Hy4.1 flash",
+        "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
+        "family": "hy-flash",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "high"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "release_date": "2026-12-24",
+        "last_updated": "2026-12-24",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 1048576,
+          "input": 983040,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.056,
+          "output": 0.2248,
+          "cache_read": 0.0024
+        },
+        "canonical_model_id": "tencent/hy4.1-flash"
+      }
+    },
+    {
       "canonical_model_id": "inkling",
       "scope": "publisher_api_model",
       "source": {
@@ -15432,9 +15494,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.94,
-          "output": 4.91,
-          "cache_read": 0.08
+          "input": 0.92,
+          "output": 4.89,
+          "cache_read": 0.0793
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }

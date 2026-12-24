@@ -1901,8 +1901,8 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.89",
-            "output_usd_per_million_tokens": "1.5016",
+            "input_usd_per_million_tokens": "0.87894",
+            "output_usd_per_million_tokens": "1.5146",
             "cache_read_usd_per_million_tokens": "0.2"
           },
           "source": {
@@ -3010,9 +3010,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.108",
-            "output_usd_per_million_tokens": "0.324",
-            "cache_read_usd_per_million_tokens": "0.09"
+            "input_usd_per_million_tokens": "0.097",
+            "output_usd_per_million_tokens": "0.163",
+            "cache_read_usd_per_million_tokens": "0.049"
           },
           "source": {
             "upstream": "models.dev",
@@ -4456,9 +4456,8 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.4",
-            "output_usd_per_million_tokens": "0.8",
-            "cache_read_usd_per_million_tokens": "0.03"
+            "input_usd_per_million_tokens": "0.0698",
+            "output_usd_per_million_tokens": "1.32"
           },
           "source": {
             "upstream": "models.dev",
@@ -11320,9 +11319,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.94",
-            "output_usd_per_million_tokens": "4.91",
-            "cache_read_usd_per_million_tokens": "0.08"
+            "input_usd_per_million_tokens": "0.92",
+            "output_usd_per_million_tokens": "4.89",
+            "cache_read_usd_per_million_tokens": "0.0793"
           },
           "source": {
             "upstream": "models.dev",

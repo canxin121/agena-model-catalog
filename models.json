@@ -23937,7 +23937,7 @@
       "display_name": "Gemini 4 Carbon",
       "origin": "Google",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 32768,
+      "max_output_tokens": 65536,
       "input": {
         "supported": [
           "audio",
@@ -41633,6 +41633,53 @@
         ]
       },
       "max_input_tokens": 1000000,
+      "thinking_modes": {
+        "off": {
+          "display_name": "Off",
+          "strategy": "disabled"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        }
+      }
+    },
+    "hy4.1-flash": {
+      "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
+      "release_date": "2026-12-24",
+      "last_updated": "2026-12-24",
+      "open_weights": true,
+      "display_name": "Hy4.1 flash",
+      "origin": "Tencent",
+      "context_window_tokens": 1048576,
+      "max_input_tokens": 983040,
+      "max_output_tokens": 65536,
+      "input": {
+        "supported": [
+          "image",
+          "text"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "temperature",
+          "tool_calling"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_usd_per_million_tokens": "0.056",
+        "output_usd_per_million_tokens": "0.2248",
+        "cache_read_usd_per_million_tokens": "0.0024"
+      },
+      "provider_sources": [
+        "huggingface"
+      ],
       "thinking_modes": {
         "off": {
           "display_name": "Off",

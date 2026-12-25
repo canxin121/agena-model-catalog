@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "b55549a4dd700a312f220362330600388ece2bd322565b3594045860cf579f35",
+    "sha256": "45f5a84639de3e5d6e2542bd90532968b11e8e77ccd1ed9971f49a520f7c4e0a",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -15562,7 +15562,7 @@
         "attachment": false,
         "reasoning": false,
         "tool_call": true,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "knowledge": "2021-09-01",
         "release_date": "2023-03-01",
@@ -25871,6 +25871,75 @@
           "cache_read": 0.034
         },
         "canonical_model_id": "tencent/hy4-preview"
+      }
+    },
+    {
+      "catalog_model_id": "inkling-small",
+      "scope": "legacy_exact_id_fallback_candidate",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "edenai",
+        "source_id": "inkling-small",
+        "priority": 20,
+        "policy_rank": 0
+      },
+      "field_priorities": {
+        "identity": 20,
+        "descriptive": 20,
+        "limits": 0,
+        "capabilities": 0,
+        "semantics": 0,
+        "pricing": 0,
+        "modes": 0,
+        "artifact": 0
+      },
+      "raw": {
+        "id": "inkling-small",
+        "name": "Inkling Small",
+        "description": "Multimodal MoE reasoning model (276B total, 12B active) for text, image, and audio",
+        "family": "inkling-small",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "structured_output": true,
+        "temperature": true,
+        "knowledge": "2026-04",
+        "release_date": "2026-07-30",
+        "last_updated": "2026-07-30",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "limit": {
+          "context": 524288,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 1.2,
+          "cache_read": 0.1
+        },
+        "canonical_model_id": "thinkingmachines/inkling-small"
       }
     },
     {

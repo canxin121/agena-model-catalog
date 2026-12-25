@@ -23872,7 +23872,7 @@
     },
     "gemini-4-argon": {
       "context_window_tokens": 1048576,
-      "max_output_tokens": 32768,
+      "max_output_tokens": 65536,
       "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
       "knowledge_cutoff": "2026-03",
       "release_date": "2026-10-13",
@@ -42445,9 +42445,6 @@
           "effort": "high"
         }
       },
-      "provider_sources": [
-        "huggingface"
-      ],
       "knowledge_cutoff": "2026-04"
     },
     "inkling-small:thinking": {
@@ -66598,8 +66595,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.17",
-        "output_usd_per_million_tokens": "0.34",
+        "input_usd_per_million_tokens": "0.12",
+        "output_usd_per_million_tokens": "0.24",
         "cache_read_usd_per_million_tokens": "0.04"
       },
       "display_name": "Qwen3 14B",

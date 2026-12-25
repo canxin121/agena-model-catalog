@@ -29587,9 +29587,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.55",
-          "output_usd_per_million_tokens": "2",
-          "cache_read_usd_per_million_tokens": "0.3"
+          "input_usd_per_million_tokens": "1.3",
+          "output_usd_per_million_tokens": "2.6",
+          "cache_read_usd_per_million_tokens": "0.1"
         },
         "source": {
           "upstream": "models.dev",

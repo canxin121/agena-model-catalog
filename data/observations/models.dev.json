@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "e3d79afc035a0e3361e7052020103c12b7655736fdc40d1d1eca0d7c82a75be6",
+    "sha256": "b55549a4dd700a312f220362330600388ece2bd322565b3594045860cf579f35",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2720,8 +2720,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.87894,
-          "output": 1.5146,
+          "input": 0.89,
+          "output": 1.5069,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -6253,9 +6253,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06375,
-          "output": 0.19125,
-          "cache_read": 0.031875
+          "input": 0.0455,
+          "output": 0.221,
+          "cache_read": 0.02275
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6365,9 +6365,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.097,
-          "output": 0.163,
-          "cache_read": 0.049
+          "input": 0.069,
+          "output": 0.115,
+          "cache_read": 0.034
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -8635,8 +8635,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0698,
-          "output": 1.32
+          "input": 0.4,
+          "output": 0.8,
+          "cache_read": 0.03
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -15495,8 +15496,8 @@
         },
         "cost": {
           "input": 0.91,
-          "output": 4.87,
-          "cache_read": 0.0784
+          "output": 4.925,
+          "cache_read": 0.0793
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -21965,8 +21966,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.24
+          "input": 0.17,
+          "output": 0.34
         },
         "canonical_model_id": "alibaba/qwen3-14b"
       }
@@ -24748,7 +24749,7 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 1000000,
+          "context": 262144,
           "output": 131072
         },
         "cost": {

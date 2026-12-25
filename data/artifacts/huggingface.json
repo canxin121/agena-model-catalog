@@ -3,9 +3,9 @@
   "source": {
     "id": "huggingface",
     "status": "current",
-    "sha256": "9bb36f57e3775fb7b8233b74c765e58b8f1b512320e87b12a4bcfba9295546a1",
-    "record_count": 2408,
-    "retrieved_at": "2026-12-24T09:00:36+00:00"
+    "sha256": "77022850d85539b7851a932b2ab21cd3314c46b66d828898d97435d34552d460",
+    "record_count": 2409,
+    "retrieved_at": "2026-12-25T15:50:29+00:00"
   },
   "scope": "weight_artifact_candidate",
   "records": [
@@ -50,8 +50,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6926333,
-        "likes": 7660
+        "downloads": 6825261,
+        "likes": 7697
       }
     },
     {
@@ -83,8 +83,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 998523,
-        "likes": 1688
+        "downloads": 1043023,
+        "likes": 1696
       }
     },
     {
@@ -123,7 +123,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5028,
+        "downloads": 4948,
         "likes": 107
       }
     },
@@ -155,7 +155,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 65475,
+        "downloads": 64439,
         "likes": 184
       }
     },
@@ -186,7 +186,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 889,
+        "downloads": 907,
         "likes": 12
       }
     },
@@ -217,7 +217,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2519,
+        "downloads": 2546,
         "likes": 682
       }
     },
@@ -248,7 +248,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 866,
+        "downloads": 889,
         "likes": 8
       }
     },
@@ -285,7 +285,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 93228,
+        "downloads": 91291,
         "likes": 1502
       }
     },
@@ -319,7 +319,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 11491,
+        "downloads": 11473,
         "likes": 1259
       }
     },
@@ -352,8 +352,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 115726,
-        "likes": 1394
+        "downloads": 115782,
+        "likes": 1393
       }
     },
     {
@@ -385,8 +385,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 84474,
-        "likes": 1251
+        "downloads": 79240,
+        "likes": 1250
       }
     },
     {
@@ -422,8 +422,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 214435,
-        "likes": 1334
+        "downloads": 112132,
+        "likes": 1336
       }
     },
     {
@@ -461,8 +461,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 44774,
-        "likes": 66
+        "downloads": 27825,
+        "likes": 67
       }
     },
     {
@@ -500,8 +500,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 64184,
-        "likes": 598
+        "downloads": 64135,
+        "likes": 600
       }
     },
     {
@@ -530,7 +530,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 5815,
+        "downloads": 5795,
         "likes": 1571
       }
     },
@@ -559,7 +559,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3699,
+        "downloads": 3736,
         "likes": 653
       }
     },
@@ -590,7 +590,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3023,
+        "downloads": 3015,
         "likes": 10
       }
     },
@@ -618,7 +618,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 4842,
+        "downloads": 4837,
         "likes": 288
       }
     },
@@ -657,8 +657,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 31175,
-        "likes": 2927
+        "downloads": 30695,
+        "likes": 2926
       }
     },
     {
@@ -692,8 +692,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4013,
-        "likes": 137
+        "downloads": 3934,
+        "likes": 136
       }
     },
     {
@@ -725,7 +725,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8302,
+        "downloads": 7703,
         "likes": 214
       }
     },
@@ -762,8 +762,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7886,
-        "likes": 1736
+        "downloads": 7734,
+        "likes": 1735
       }
     },
     {
@@ -792,7 +792,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3776,
+        "downloads": 3740,
         "likes": 214
       }
     },
@@ -826,7 +826,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 4492,
+        "downloads": 4434,
         "likes": 372
       }
     },
@@ -862,7 +862,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 723,
+        "downloads": 707,
         "likes": 101
       }
     },
@@ -898,7 +898,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 590,
+        "downloads": 580,
         "likes": 7
       }
     },
@@ -930,7 +930,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3642,
+        "downloads": 3634,
         "likes": 76
       }
     },
@@ -964,8 +964,8 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 722,
-        "likes": 36
+        "downloads": 715,
+        "likes": 35
       }
     },
     {
@@ -998,7 +998,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 651,
+        "downloads": 639,
         "likes": 5
       }
     },
@@ -1029,7 +1029,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2172,
+        "downloads": 2163,
         "likes": 363
       }
     },
@@ -1065,7 +1065,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 949,
+        "downloads": 939,
         "likes": 156
       }
     },
@@ -1101,7 +1101,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 690,
+        "downloads": 675,
         "likes": 47
       }
     },
@@ -1137,7 +1137,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 237,
+        "downloads": 230,
         "likes": 17
       }
     },
@@ -1168,7 +1168,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 19271,
+        "downloads": 18791,
         "likes": 400
       }
     },
@@ -1203,7 +1203,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 40394,
+        "downloads": 39994,
         "likes": 790
       }
     },
@@ -1240,7 +1240,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 920,
+        "downloads": 873,
         "likes": 74
       }
     },
@@ -1276,7 +1276,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 682,
+        "downloads": 671,
         "likes": 9
       }
     },
@@ -1315,8 +1315,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7454,
-        "likes": 751
+        "downloads": 7346,
+        "likes": 750
       }
     },
     {
@@ -1346,7 +1346,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2004,
+        "downloads": 1995,
         "likes": 168
       }
     },
@@ -1377,7 +1377,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2059,
+        "downloads": 1974,
         "likes": 103
       }
     },
@@ -1414,8 +1414,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7023,
-        "likes": 241
+        "downloads": 7111,
+        "likes": 242
       }
     },
     {
@@ -1444,8 +1444,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 390269,
-        "likes": 2707
+        "downloads": 390836,
+        "likes": 2706
       }
     },
     {
@@ -1476,8 +1476,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 362517,
-        "likes": 3886
+        "downloads": 374110,
+        "likes": 3898
       }
     },
     {
@@ -1504,7 +1504,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 7954,
+        "downloads": 7900,
         "likes": 74
       }
     },
@@ -1532,7 +1532,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6112,
+        "downloads": 6092,
         "likes": 75
       }
     },
@@ -1564,7 +1564,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 34666,
+        "downloads": 35032,
         "likes": 1131
       }
     },
@@ -1595,8 +1595,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 28488,
-        "likes": 980
+        "downloads": 28414,
+        "likes": 979
       }
     },
     {
@@ -1634,8 +1634,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 18841,
-        "likes": 111
+        "downloads": 19164,
+        "likes": 112
       }
     },
     {
@@ -1665,8 +1665,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 124718,
-        "likes": 2584
+        "downloads": 120441,
+        "likes": 2582
       }
     },
     {
@@ -1696,7 +1696,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 211888,
+        "downloads": 203964,
         "likes": 1272
       }
     },
@@ -1727,7 +1727,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 213570,
+        "downloads": 210546,
         "likes": 1620
       }
     },
@@ -1759,8 +1759,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 109587,
-        "likes": 1191
+        "downloads": 106787,
+        "likes": 1192
       }
     },
     {
@@ -1790,8 +1790,8 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 9057,
-        "likes": 292
+        "downloads": 8803,
+        "likes": 291
       }
     },
     {
@@ -1820,7 +1820,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 17084,
+        "downloads": 16844,
         "likes": 382
       }
     },
@@ -1852,7 +1852,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 755,
+        "downloads": 747,
         "likes": 94
       }
     },
@@ -1908,8 +1908,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 36984,
-        "likes": 177
+        "downloads": 36714,
+        "likes": 178
       }
     },
     {
@@ -1941,8 +1941,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 38313,
-        "likes": 103
+        "downloads": 38154,
+        "likes": 102
       }
     },
     {
@@ -1976,7 +1976,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 235,
+        "downloads": 226,
         "likes": 8
       }
     },
@@ -2006,7 +2006,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 12538,
+        "downloads": 12523,
         "likes": 40
       }
     },
@@ -2041,7 +2041,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1263,
+        "downloads": 1235,
         "likes": 13
       }
     },
@@ -2076,7 +2076,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 238,
+        "downloads": 231,
         "likes": 4
       }
     },
@@ -2109,7 +2109,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 12177,
+        "downloads": 12006,
         "likes": 62
       }
     },
@@ -2142,7 +2142,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 74211,
+        "downloads": 69853,
         "likes": 79
       }
     },
@@ -2177,7 +2177,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 231,
+        "downloads": 223,
         "likes": 4
       }
     },
@@ -2207,7 +2207,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3936,
+        "downloads": 4837,
         "likes": 21
       }
     },
@@ -2242,7 +2242,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 654,
+        "downloads": 647,
         "likes": 7
       }
     },
@@ -2277,7 +2277,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 242,
+        "downloads": 233,
         "likes": 2
       }
     },
@@ -2311,7 +2311,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1132,
+        "downloads": 1112,
         "likes": 105
       }
     },
@@ -2344,7 +2344,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2492,
+        "downloads": 2485,
         "likes": 130
       }
     },
@@ -2379,7 +2379,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 228,
+        "downloads": 223,
         "likes": 9
       }
     },
@@ -2409,7 +2409,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 175,
+        "downloads": 179,
         "likes": 14
       }
     },
@@ -2444,7 +2444,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 323,
+        "downloads": 310,
         "likes": 18
       }
     },
@@ -2477,7 +2477,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 12598,
+        "downloads": 12237,
         "likes": 41
       }
     },
@@ -2511,7 +2511,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10971,
+        "downloads": 10997,
         "likes": 111
       }
     },
@@ -2546,7 +2546,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 587,
+        "downloads": 575,
         "likes": 24
       }
     },
@@ -2576,7 +2576,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 943,
+        "downloads": 959,
         "likes": 67
       }
     },
@@ -2611,7 +2611,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 345,
+        "downloads": 338,
         "likes": 22
       }
     },
@@ -2646,7 +2646,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 224,
+        "downloads": 221,
         "likes": 11
       }
     },
@@ -2679,7 +2679,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10490,
+        "downloads": 10365,
         "likes": 86
       }
     },
@@ -2712,7 +2712,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 11285,
+        "downloads": 11265,
         "likes": 109
       }
     },
@@ -2747,7 +2747,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 223,
+        "downloads": 218,
         "likes": 18
       }
     },
@@ -2777,7 +2777,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 834,
+        "downloads": 828,
         "likes": 52
       }
     },
@@ -2812,7 +2812,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1234,
+        "downloads": 1212,
         "likes": 31
       }
     },
@@ -2845,7 +2845,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10200,
+        "downloads": 10243,
         "likes": 37
       }
     },
@@ -2878,7 +2878,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 14550,
+        "downloads": 14557,
         "likes": 46
       }
     },
@@ -2913,7 +2913,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1361,
+        "downloads": 1348,
         "likes": 3
       }
     },
@@ -2943,7 +2943,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1387,
+        "downloads": 1983,
         "likes": 16
       }
     },
@@ -2978,7 +2978,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 665,
+        "downloads": 647,
         "likes": 6
       }
     },
@@ -3013,7 +3013,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 305,
+        "downloads": 299,
         "likes": 6
       }
     },
@@ -3046,7 +3046,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10766,
+        "downloads": 10733,
         "likes": 60
       }
     },
@@ -3082,7 +3082,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10376,
+        "downloads": 10273,
         "likes": 218
       }
     },
@@ -3117,7 +3117,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 245,
+        "downloads": 235,
         "likes": 26
       }
     },
@@ -3147,7 +3147,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 348,
+        "downloads": 359,
         "likes": 62
       }
     },
@@ -3182,7 +3182,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1259,
+        "downloads": 1234,
         "likes": 37
       }
     },
@@ -3217,7 +3217,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 237,
+        "downloads": 222,
         "likes": 7
       }
     },
@@ -3250,7 +3250,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 91579,
+        "downloads": 89796,
         "likes": 56
       }
     },
@@ -3284,7 +3284,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 7893,
+        "downloads": 7870,
         "likes": 186
       }
     },
@@ -3319,7 +3319,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 242,
+        "downloads": 237,
         "likes": 13
       }
     },
@@ -3349,7 +3349,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1334,
+        "downloads": 1354,
         "likes": 71
       }
     },
@@ -3384,7 +3384,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 788,
+        "downloads": 770,
         "likes": 18
       }
     },
@@ -3419,7 +3419,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 245,
+        "downloads": 231,
         "likes": 27
       }
     },
@@ -3451,7 +3451,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 43247,
+        "downloads": 43191,
         "likes": 232
       }
     },
@@ -3482,7 +3482,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 21695,
+        "downloads": 22244,
         "likes": 135
       }
     },
@@ -3515,7 +3515,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1405,
+        "downloads": 1383,
         "likes": 52
       }
     },
@@ -3549,7 +3549,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 134529,
+        "downloads": 132360,
         "likes": 178
       }
     },
@@ -3585,7 +3585,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 148429,
+        "downloads": 144483,
         "likes": 211
       }
     },
@@ -3621,7 +3621,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 307,
+        "downloads": 301,
         "likes": 5
       }
     },
@@ -3653,7 +3653,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 15787,
+        "downloads": 15860,
         "likes": 81
       }
     },
@@ -3689,7 +3689,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 784,
+        "downloads": 769,
         "likes": 15
       }
     },
@@ -3725,7 +3725,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 300,
+        "downloads": 292,
         "likes": 4
       }
     },
@@ -3757,7 +3757,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1609,
+        "downloads": 1627,
         "likes": 10
       }
     },
@@ -3791,7 +3791,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 81010,
+        "downloads": 79463,
         "likes": 105
       }
     },
@@ -3825,7 +3825,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 53424,
+        "downloads": 53681,
         "likes": 169
       }
     },
@@ -3861,7 +3861,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1969,
+        "downloads": 1802,
         "likes": 9
       }
     },
@@ -3891,7 +3891,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 19389,
+        "downloads": 19576,
         "likes": 33
       }
     },
@@ -3927,7 +3927,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1922,
+        "downloads": 1761,
         "likes": 6
       }
     },
@@ -3963,7 +3963,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 318,
+        "downloads": 305,
         "likes": 4
       }
     },
@@ -3995,7 +3995,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 295,
+        "downloads": 289,
         "likes": 4
       }
     },
@@ -4027,7 +4027,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 12777,
+        "downloads": 12575,
         "likes": 61
       }
     },
@@ -4061,7 +4061,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11898,
+        "downloads": 11731,
         "likes": 83
       }
     },
@@ -4091,7 +4091,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 20201,
+        "downloads": 20178,
         "likes": 17
       }
     },
@@ -4126,7 +4126,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 715,
+        "downloads": 708,
         "likes": 22
       }
     },
@@ -4159,7 +4159,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 12426,
+        "downloads": 12203,
         "likes": 200
       }
     },
@@ -4195,7 +4195,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 21722,
+        "downloads": 21567,
         "likes": 716
       }
     },
@@ -4232,7 +4232,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 267,
+        "downloads": 263,
         "likes": 41
       }
     },
@@ -4263,7 +4263,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2270,
+        "downloads": 2336,
         "likes": 31
       }
     },
@@ -4300,7 +4300,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 357,
+        "downloads": 347,
         "likes": 33
       }
     },
@@ -4337,7 +4337,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 227,
+        "downloads": 220,
         "likes": 15
       }
     },
@@ -4371,7 +4371,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 61238,
+        "downloads": 60859,
         "likes": 178
       }
     },
@@ -4408,8 +4408,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 207742,
-        "likes": 692
+        "downloads": 204223,
+        "likes": 691
       }
     },
     {
@@ -4445,7 +4445,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1110,
+        "downloads": 1097,
         "likes": 23
       }
     },
@@ -4476,7 +4476,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5523,
+        "downloads": 5634,
         "likes": 180
       }
     },
@@ -4513,7 +4513,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 915,
+        "downloads": 902,
         "likes": 28
       }
     },
@@ -4550,7 +4550,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 306,
+        "downloads": 299,
         "likes": 17
       }
     },
@@ -4579,7 +4579,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 234,
+        "downloads": 232,
         "likes": 7
       }
     },
@@ -4613,7 +4613,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4758,
+        "downloads": 4887,
         "likes": 180
       }
     },
@@ -4647,7 +4647,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 135495,
+        "downloads": 134370,
         "likes": 574
       }
     },
@@ -4677,7 +4677,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 906,
+        "downloads": 888,
         "likes": 14
       }
     },
@@ -4707,7 +4707,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1136,
+        "downloads": 1067,
         "likes": 21
       }
     },
@@ -4737,7 +4737,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 784,
+        "downloads": 769,
         "likes": 30
       }
     },
@@ -4770,7 +4770,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 985,
+        "downloads": 982,
         "likes": 89
       }
     },
@@ -4800,7 +4800,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 780,
+        "downloads": 775,
         "likes": 14
       }
     },
@@ -4830,7 +4830,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1014,
+        "downloads": 1016,
         "likes": 44
       }
     },
@@ -4866,7 +4866,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 218,
+        "downloads": 222,
         "likes": 7
       }
     },
@@ -4900,7 +4900,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5423,
+        "downloads": 5343,
         "likes": 68
       }
     },
@@ -4936,7 +4936,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 856212,
+        "downloads": 850529,
         "likes": 530
       }
     },
@@ -4971,7 +4971,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6104,
+        "downloads": 5905,
         "likes": 26
       }
     },
@@ -5041,7 +5041,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 631,
+        "downloads": 617,
         "likes": 17
       }
     },
@@ -5075,7 +5075,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 825,
+        "downloads": 818,
         "likes": 81
       }
     },
@@ -5112,7 +5112,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 4160,
+        "downloads": 4126,
         "likes": 311
       }
     },
@@ -5147,7 +5147,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 614,
+        "downloads": 605,
         "likes": 49
       }
     },
@@ -5182,7 +5182,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 339,
+        "downloads": 338,
         "likes": 30
       }
     },
@@ -5216,7 +5216,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 226,
+        "downloads": 223,
         "likes": 11
       }
     },
@@ -5250,7 +5250,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1155,
+        "downloads": 1162,
         "likes": 69
       }
     },
@@ -5288,8 +5288,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 220441,
-        "likes": 1292
+        "downloads": 218618,
+        "likes": 1291
       }
     },
     {
@@ -5326,7 +5326,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 210018,
+        "downloads": 188579,
         "likes": 50
       }
     },
@@ -5364,7 +5364,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1416,
+        "downloads": 1410,
         "likes": 38
       }
     },
@@ -5399,7 +5399,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 635,
+        "downloads": 628,
         "likes": 32
       }
     },
@@ -5432,8 +5432,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1163484,
-        "likes": 493
+        "downloads": 1137817,
+        "likes": 492
       }
     },
     {
@@ -5467,7 +5467,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3602241,
+        "downloads": 3586856,
         "likes": 801
       }
     },
@@ -5504,7 +5504,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2844,
+        "downloads": 2883,
         "likes": 11
       }
     },
@@ -5536,8 +5536,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 968807,
-        "likes": 175
+        "downloads": 989980,
+        "likes": 177
       }
     },
     {
@@ -5570,7 +5570,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8496,
+        "downloads": 8520,
         "likes": 9
       }
     },
@@ -5607,7 +5607,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1196,
+        "downloads": 1182,
         "likes": 11
       }
     },
@@ -5640,7 +5640,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 505804,
+        "downloads": 498130,
         "likes": 246
       }
     },
@@ -5675,8 +5675,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3124924,
-        "likes": 922
+        "downloads": 3093200,
+        "likes": 924
       }
     },
     {
@@ -5712,7 +5712,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6821,
+        "downloads": 6604,
         "likes": 7
       }
     },
@@ -5744,8 +5744,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1429950,
-        "likes": 240
+        "downloads": 1449558,
+        "likes": 245
       }
     },
     {
@@ -5781,7 +5781,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2583,
+        "downloads": 2552,
         "likes": 3
       }
     },
@@ -5818,7 +5818,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 945,
+        "downloads": 949,
         "likes": 6
       }
     },
@@ -5848,8 +5848,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 79404,
-        "likes": 171
+        "downloads": 79454,
+        "likes": 170
       }
     },
     {
@@ -5885,8 +5885,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 282071,
-        "likes": 377
+        "downloads": 276953,
+        "likes": 378
       }
     },
     {
@@ -5920,8 +5920,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4979,
-        "likes": 343
+        "downloads": 4756,
+        "likes": 344
       }
     },
     {
@@ -5958,7 +5958,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 304273,
+        "downloads": 291882,
         "likes": 39
       }
     },
@@ -5990,7 +5990,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 44853,
+        "downloads": 46326,
         "likes": 75
       }
     },
@@ -6028,7 +6028,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3772,
+        "downloads": 3645,
         "likes": 28
       }
     },
@@ -6066,7 +6066,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5208,
+        "downloads": 4938,
         "likes": 26
       }
     },
@@ -6096,7 +6096,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11952,
+        "downloads": 11697,
         "likes": 190
       }
     },
@@ -6133,7 +6133,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 334967,
+        "downloads": 306718,
         "likes": 372
       }
     },
@@ -6171,7 +6171,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 513396,
+        "downloads": 516344,
         "likes": 103
       }
     },
@@ -6203,7 +6203,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10019,
+        "downloads": 10135,
         "likes": 47
       }
     },
@@ -6241,7 +6241,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10954,
+        "downloads": 10774,
         "likes": 40
       }
     },
@@ -6279,7 +6279,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 331267,
+        "downloads": 315937,
         "likes": 16
       }
     },
@@ -6309,7 +6309,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 125735,
+        "downloads": 125276,
         "likes": 227
       }
     },
@@ -6344,8 +6344,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2155014,
-        "likes": 629
+        "downloads": 2143253,
+        "likes": 631
       }
     },
     {
@@ -6381,7 +6381,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 26081,
+        "downloads": 37817,
         "likes": 20
       }
     },
@@ -6413,7 +6413,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 559447,
+        "downloads": 561370,
         "likes": 242
       }
     },
@@ -6450,7 +6450,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1578,
+        "downloads": 1512,
         "likes": 3
       }
     },
@@ -6487,7 +6487,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 746,
+        "downloads": 735,
         "likes": 3
       }
     },
@@ -6520,7 +6520,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 14177,
+        "downloads": 14120,
         "likes": 108
       }
     },
@@ -6558,7 +6558,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 145164,
+        "downloads": 147027,
         "likes": 1054
       }
     },
@@ -6596,7 +6596,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 57473,
+        "downloads": 57945,
         "likes": 82
       }
     },
@@ -6628,7 +6628,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 7758,
+        "downloads": 8868,
         "likes": 51
       }
     },
@@ -6666,7 +6666,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5049,
+        "downloads": 5762,
         "likes": 49
       }
     },
@@ -6704,7 +6704,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3489,
+        "downloads": 4305,
         "likes": 29
       }
     },
@@ -6737,8 +6737,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 417527,
-        "likes": 342
+        "downloads": 358068,
+        "likes": 343
       }
     },
     {
@@ -6775,8 +6775,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4694348,
-        "likes": 1628
+        "downloads": 4743345,
+        "likes": 1627
       }
     },
     {
@@ -6810,7 +6810,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 36119,
+        "downloads": 36345,
         "likes": 384
       }
     },
@@ -6848,7 +6848,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1085770,
+        "downloads": 1081247,
         "likes": 56
       }
     },
@@ -6880,7 +6880,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 444152,
+        "downloads": 448017,
         "likes": 229
       }
     },
@@ -6918,7 +6918,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 212450,
+        "downloads": 221741,
         "likes": 34
       }
     },
@@ -6956,7 +6956,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1251,
+        "downloads": 1242,
         "likes": 19
       }
     },
@@ -6995,7 +6995,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 29233,
+        "downloads": 29904,
         "likes": 67
       }
     },
@@ -7035,7 +7035,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 53233,
+        "downloads": 53381,
         "likes": 93
       }
     },
@@ -7077,7 +7077,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 831,
+        "downloads": 821,
         "likes": 3
       }
     },
@@ -7115,7 +7115,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 71153,
+        "downloads": 74893,
         "likes": 41
       }
     },
@@ -7157,7 +7157,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 450,
+        "downloads": 441,
         "likes": 1
       }
     },
@@ -7199,7 +7199,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 324,
+        "downloads": 317,
         "likes": 1
       }
     },
@@ -7238,7 +7238,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 169717,
+        "downloads": 157328,
         "likes": 136
       }
     },
@@ -7278,7 +7278,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 151582,
+        "downloads": 152536,
         "likes": 168
       }
     },
@@ -7320,7 +7320,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 995,
+        "downloads": 971,
         "likes": 5
       }
     },
@@ -7358,8 +7358,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 224828,
-        "likes": 203
+        "downloads": 231453,
+        "likes": 206
       }
     },
     {
@@ -7400,7 +7400,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 848,
+        "downloads": 835,
         "likes": 2
       }
     },
@@ -7442,7 +7442,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 336,
+        "downloads": 329,
         "likes": 3
       }
     },
@@ -7482,7 +7482,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3784,
+        "downloads": 3755,
         "likes": 107
       }
     },
@@ -7523,7 +7523,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1100021,
+        "downloads": 1097900,
         "likes": 223
       }
     },
@@ -7566,7 +7566,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 605560,
+        "downloads": 609810,
         "likes": 29
       }
     },
@@ -7604,7 +7604,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 167657,
+        "downloads": 170900,
         "likes": 293
       }
     },
@@ -7647,7 +7647,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1312,
+        "downloads": 1313,
         "likes": 10
       }
     },
@@ -7690,7 +7690,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 868,
+        "downloads": 848,
         "likes": 7
       }
     },
@@ -7730,7 +7730,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2202,
+        "downloads": 2132,
         "likes": 167
       }
     },
@@ -7772,8 +7772,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 401635,
-        "likes": 2224
+        "downloads": 399242,
+        "likes": 2225
       }
     },
     {
@@ -7815,7 +7815,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 516231,
+        "downloads": 515520,
         "likes": 41
       }
     },
@@ -7853,7 +7853,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 72296,
+        "downloads": 74169,
         "likes": 244
       }
     },
@@ -7896,7 +7896,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1613,
+        "downloads": 1569,
         "likes": 27
       }
     },
@@ -7939,7 +7939,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 57375,
+        "downloads": 53364,
         "likes": 25
       }
     },
@@ -7978,7 +7978,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 15006,
+        "downloads": 14130,
         "likes": 81
       }
     },
@@ -8018,7 +8018,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 341158,
+        "downloads": 340166,
         "likes": 164
       }
     },
@@ -8060,7 +8060,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6030,
+        "downloads": 6186,
         "likes": 8
       }
     },
@@ -8098,8 +8098,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 139559,
-        "likes": 205
+        "downloads": 145242,
+        "likes": 207
       }
     },
     {
@@ -8140,7 +8140,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 20078,
+        "downloads": 20045,
         "likes": 2
       }
     },
@@ -8182,7 +8182,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 262,
+        "downloads": 266,
         "likes": 1
       }
     },
@@ -8222,8 +8222,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 438894,
-        "likes": 204
+        "downloads": 448823,
+        "likes": 205
       }
     },
     {
@@ -8264,8 +8264,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 738252,
-        "likes": 882
+        "downloads": 696361,
+        "likes": 884
       }
     },
     {
@@ -8307,7 +8307,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 302869,
+        "downloads": 282188,
         "likes": 31
       }
     },
@@ -8345,8 +8345,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 587514,
-        "likes": 720
+        "downloads": 585202,
+        "likes": 722
       }
     },
     {
@@ -8388,7 +8388,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3308,
+        "downloads": 3033,
         "likes": 19
       }
     },
@@ -8431,7 +8431,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1012,
+        "downloads": 1011,
         "likes": 6
       }
     },
@@ -8465,7 +8465,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 75998,
+        "downloads": 71352,
         "likes": 119
       }
     },
@@ -8501,7 +8501,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 201341,
+        "downloads": 203141,
         "likes": 59
       }
     },
@@ -8535,7 +8535,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 971,
+        "downloads": 965,
         "likes": 18
       }
     },
@@ -8570,7 +8570,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1238,
+        "downloads": 1228,
         "likes": 32
       }
     },
@@ -8604,7 +8604,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 19664,
+        "downloads": 20524,
         "likes": 130
       }
     },
@@ -8640,7 +8640,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 32432,
+        "downloads": 32135,
         "likes": 93
       }
     },
@@ -8678,7 +8678,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 859,
+        "downloads": 858,
         "likes": 21
       }
     },
@@ -8716,7 +8716,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 680,
+        "downloads": 688,
         "likes": 77
       }
     },
@@ -8754,7 +8754,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 603161,
+        "downloads": 575736,
         "likes": 91
       }
     },
@@ -8791,7 +8791,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 26667,
+        "downloads": 25149,
         "likes": 83
       }
     },
@@ -8823,7 +8823,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 102098,
+        "downloads": 98574,
         "likes": 375
       }
     },
@@ -8855,8 +8855,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 124306,
-        "likes": 1985
+        "downloads": 122833,
+        "likes": 1986
       }
     },
     {
@@ -8889,7 +8889,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2803,
+        "downloads": 2734,
         "likes": 22
       }
     },
@@ -8923,7 +8923,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 636,
+        "downloads": 635,
         "likes": 17
       }
     },
@@ -8958,7 +8958,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 42412,
+        "downloads": 40010,
         "likes": 503
       }
     },
@@ -8996,7 +8996,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 255566,
+        "downloads": 231735,
         "likes": 67
       }
     },
@@ -9031,7 +9031,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2004757,
+        "downloads": 1994528,
         "likes": 750
       }
     },
@@ -9069,7 +9069,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 389222,
+        "downloads": 359761,
         "likes": 71
       }
     },
@@ -9105,8 +9105,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 14539,
-        "likes": 665
+        "downloads": 14684,
+        "likes": 664
       }
     },
     {
@@ -9144,7 +9144,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 140957,
+        "downloads": 146593,
         "likes": 74
       }
     },
@@ -9180,8 +9180,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2410768,
-        "likes": 1761
+        "downloads": 2314316,
+        "likes": 1762
       }
     },
     {
@@ -9219,7 +9219,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 297302,
+        "downloads": 313729,
         "likes": 111
       }
     },
@@ -9254,8 +9254,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10088572,
-        "likes": 1890
+        "downloads": 9776503,
+        "likes": 1893
       }
     },
     {
@@ -9285,7 +9285,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 526470,
+        "downloads": 502531,
         "likes": 231
       }
     },
@@ -9319,7 +9319,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 44707,
+        "downloads": 43687,
         "likes": 64
       }
     },
@@ -9348,8 +9348,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 335407,
-        "likes": 121
+        "downloads": 355491,
+        "likes": 123
       }
     },
     {
@@ -9383,7 +9383,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 956,
+        "downloads": 976,
         "likes": 10
       }
     },
@@ -9415,7 +9415,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3612,
+        "downloads": 3644,
         "likes": 24
       }
     },
@@ -9447,7 +9447,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 571,
+        "downloads": 586,
         "likes": 6
       }
     },
@@ -9479,7 +9479,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 957,
+        "downloads": 1044,
         "likes": 5
       }
     },
@@ -9510,7 +9510,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 817,
+        "downloads": 811,
         "likes": 6
       }
     },
@@ -9544,8 +9544,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1757442,
-        "likes": 643
+        "downloads": 1760916,
+        "likes": 648
       }
     },
     {
@@ -9575,7 +9575,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 809096,
+        "downloads": 758872,
         "likes": 98
       }
     },
@@ -9609,7 +9609,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6995,
+        "downloads": 7603,
         "likes": 37
       }
     },
@@ -9638,8 +9638,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 314656,
-        "likes": 101
+        "downloads": 337733,
+        "likes": 103
       }
     },
     {
@@ -9673,7 +9673,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 869,
+        "downloads": 855,
         "likes": 8
       }
     },
@@ -9705,7 +9705,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4936,
+        "downloads": 5202,
         "likes": 4
       }
     },
@@ -9737,7 +9737,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 356,
+        "downloads": 355,
         "likes": 3
       }
     },
@@ -9769,7 +9769,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6448,
+        "downloads": 6792,
         "likes": 3
       }
     },
@@ -9800,7 +9800,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2697,
+        "downloads": 2608,
         "likes": 8
       }
     },
@@ -9836,8 +9836,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11286470,
-        "likes": 589
+        "downloads": 11014343,
+        "likes": 590
       }
     },
     {
@@ -9872,7 +9872,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1603853,
+        "downloads": 1675071,
         "likes": 78
       }
     },
@@ -9903,7 +9903,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 60923,
+        "downloads": 59740,
         "likes": 64
       }
     },
@@ -9938,7 +9938,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1513292,
+        "downloads": 1510866,
         "likes": 54
       }
     },
@@ -9968,8 +9968,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 515798,
-        "likes": 166
+        "downloads": 544464,
+        "likes": 168
       }
     },
     {
@@ -10001,7 +10001,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4079,
+        "downloads": 4060,
         "likes": 25
       }
     },
@@ -10034,7 +10034,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 986,
+        "downloads": 942,
         "likes": 5
       }
     },
@@ -10067,7 +10067,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1084,
+        "downloads": 1124,
         "likes": 8
       }
     },
@@ -10101,7 +10101,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 372,
+        "downloads": 364,
         "likes": 6
       }
     },
@@ -10133,8 +10133,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 150205,
-        "likes": 1121
+        "downloads": 146245,
+        "likes": 1119
       }
     },
     {
@@ -10167,7 +10167,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11998,
+        "downloads": 11250,
         "likes": 99
       }
     },
@@ -10198,7 +10198,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 16337,
+        "downloads": 15906,
         "likes": 11
       }
     },
@@ -10233,7 +10233,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1495,
+        "downloads": 1485,
         "likes": 27
       }
     },
@@ -10269,7 +10269,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 17738,
+        "downloads": 16645,
         "likes": 807
       }
     },
@@ -10303,7 +10303,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 22466,
+        "downloads": 39339,
         "likes": 150
       }
     },
@@ -10334,7 +10334,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 705,
+        "downloads": 726,
         "likes": 16
       }
     },
@@ -10365,7 +10365,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 333,
+        "downloads": 341,
         "likes": 4
       }
     },
@@ -10396,7 +10396,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 340,
+        "downloads": 348,
         "likes": 9
       }
     },
@@ -10426,7 +10426,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 325,
+        "downloads": 328,
         "likes": 6
       }
     },
@@ -10461,7 +10461,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8425,
+        "downloads": 8448,
         "likes": 413
       }
     },
@@ -10495,7 +10495,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1762,
+        "downloads": 1733,
         "likes": 93
       }
     },
@@ -10529,8 +10529,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 943506,
-        "likes": 984
+        "downloads": 896616,
+        "likes": 983
       }
     },
     {
@@ -10560,7 +10560,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 61834,
+        "downloads": 61759,
         "likes": 83
       }
     },
@@ -10594,7 +10594,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 61663,
+        "downloads": 60455,
         "likes": 89
       }
     },
@@ -10625,7 +10625,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 158512,
+        "downloads": 170535,
         "likes": 87
       }
     },
@@ -10660,7 +10660,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11054,
+        "downloads": 11726,
         "likes": 59
       }
     },
@@ -10697,8 +10697,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 655778,
-        "likes": 849
+        "downloads": 617812,
+        "likes": 848
       }
     },
     {
@@ -10731,7 +10731,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1471648,
+        "downloads": 1453859,
         "likes": 139
       }
     },
@@ -10762,7 +10762,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1026,
+        "downloads": 1003,
         "likes": 15
       }
     },
@@ -10793,7 +10793,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 364,
+        "downloads": 370,
         "likes": 6
       }
     },
@@ -10824,7 +10824,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 371,
+        "downloads": 408,
         "likes": 10
       }
     },
@@ -10854,7 +10854,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2985,
+        "downloads": 2910,
         "likes": 9
       }
     },
@@ -10891,8 +10891,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 38830,
-        "likes": 384
+        "downloads": 39407,
+        "likes": 383
       }
     },
     {
@@ -10924,7 +10924,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 13387,
+        "downloads": 13448,
         "likes": 67
       }
     },
@@ -10959,8 +10959,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3950937,
-        "likes": 770
+        "downloads": 3842792,
+        "likes": 771
       }
     },
     {
@@ -10995,7 +10995,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 536031,
+        "downloads": 510958,
         "likes": 143
       }
     },
@@ -11030,7 +11030,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 111020,
+        "downloads": 111915,
         "likes": 87
       }
     },
@@ -11060,7 +11060,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 136008,
+        "downloads": 142592,
         "likes": 81
       }
     },
@@ -11091,7 +11091,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1025,
+        "downloads": 1026,
         "likes": 8
       }
     },
@@ -11122,7 +11122,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 357,
+        "downloads": 346,
         "likes": 4
       }
     },
@@ -11153,7 +11153,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 901,
+        "downloads": 963,
         "likes": 12
       }
     },
@@ -11183,7 +11183,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 365,
+        "downloads": 360,
         "likes": 9
       }
     },
@@ -11218,8 +11218,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3143153,
-        "likes": 791
+        "downloads": 3123868,
+        "likes": 790
       }
     },
     {
@@ -11254,7 +11254,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 74376,
+        "downloads": 61812,
         "likes": 35
       }
     },
@@ -11285,8 +11285,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 874953,
-        "likes": 113
+        "downloads": 895671,
+        "likes": 114
       }
     },
     {
@@ -11320,7 +11320,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 287476,
+        "downloads": 312923,
         "likes": 40
       }
     },
@@ -11351,8 +11351,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1497477,
-        "likes": 255
+        "downloads": 1550687,
+        "likes": 256
       }
     },
     {
@@ -11385,8 +11385,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7700249,
-        "likes": 1114
+        "downloads": 7597287,
+        "likes": 1115
       }
     },
     {
@@ -11419,8 +11419,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1619890,
-        "likes": 87
+        "downloads": 1548995,
+        "likes": 88
       }
     },
     {
@@ -11450,7 +11450,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11042,
+        "downloads": 11591,
         "likes": 33
       }
     },
@@ -11481,7 +11481,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 622,
+        "downloads": 641,
         "likes": 4
       }
     },
@@ -11512,7 +11512,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 977,
+        "downloads": 1034,
         "likes": 3
       }
     },
@@ -11542,7 +11542,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 620,
+        "downloads": 644,
         "likes": 5
       }
     },
@@ -11575,7 +11575,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2921,
+        "downloads": 2840,
         "likes": 44
       }
     },
@@ -11607,7 +11607,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 165126,
+        "downloads": 165928,
         "likes": 626
       }
     },
@@ -11641,7 +11641,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1847,
+        "downloads": 1880,
         "likes": 67
       }
     },
@@ -11677,8 +11677,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4707359,
-        "likes": 1589
+        "downloads": 4615077,
+        "likes": 1590
       }
     },
     {
@@ -11713,7 +11713,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 519533,
+        "downloads": 561077,
         "likes": 59
       }
     },
@@ -11744,7 +11744,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1095949,
+        "downloads": 1108248,
         "likes": 150
       }
     },
@@ -11779,7 +11779,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 92492,
+        "downloads": 86274,
         "likes": 65
       }
     },
@@ -11810,8 +11810,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1215035,
-        "likes": 449
+        "downloads": 1258434,
+        "likes": 452
       }
     },
     {
@@ -11841,7 +11841,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8790,
+        "downloads": 9181,
         "likes": 16
       }
     },
@@ -11872,7 +11872,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 805,
+        "downloads": 813,
         "likes": 7
       }
     },
@@ -11903,7 +11903,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 977,
+        "downloads": 1037,
         "likes": 9
       }
     },
@@ -11933,7 +11933,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 821,
+        "downloads": 815,
         "likes": 12
       }
     },
@@ -11961,8 +11961,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 234275,
-        "likes": 410
+        "downloads": 234509,
+        "likes": 409
       }
     },
     {
@@ -12021,7 +12021,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 33949,
+        "downloads": 33696,
         "likes": 92
       }
     },
@@ -12050,8 +12050,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1876077,
-        "likes": 1292
+        "downloads": 1756276,
+        "likes": 1294
       }
     },
     {
@@ -12109,7 +12109,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 275007,
+        "downloads": 267492,
         "likes": 180
       }
     },
@@ -12141,8 +12141,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1499947,
-        "likes": 1388
+        "downloads": 1465097,
+        "likes": 1387
       }
     },
     {
@@ -12173,7 +12173,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 888958,
+        "downloads": 874422,
         "likes": 237
       }
     },
@@ -12204,7 +12204,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 44913,
+        "downloads": 43800,
         "likes": 1394
       }
     },
@@ -12235,7 +12235,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 36933,
+        "downloads": 34658,
         "likes": 164
       }
     },
@@ -12267,8 +12267,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 367275,
-        "likes": 1778
+        "downloads": 360663,
+        "likes": 1781
       }
     },
     {
@@ -12296,7 +12296,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1073,
+        "downloads": 1087,
         "likes": 75
       }
     },
@@ -12327,8 +12327,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 418068,
-        "likes": 207
+        "downloads": 297317,
+        "likes": 208
       }
     },
     {
@@ -12356,7 +12356,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 71083,
+        "downloads": 72307,
         "likes": 320
       }
     },
@@ -12393,8 +12393,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4546922,
-        "likes": 1332
+        "downloads": 4429116,
+        "likes": 1330
       }
     },
     {
@@ -12422,8 +12422,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 320001,
-        "likes": 593
+        "downloads": 322337,
+        "likes": 594
       }
     },
     {
@@ -12457,7 +12457,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1658620,
+        "downloads": 1643678,
         "likes": 357
       }
     },
@@ -12487,7 +12487,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 98321,
+        "downloads": 103144,
         "likes": 143
       }
     },
@@ -12523,7 +12523,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1604256,
+        "downloads": 1459694,
         "likes": 883
       }
     },
@@ -12552,8 +12552,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 94276,
-        "likes": 156
+        "downloads": 98061,
+        "likes": 157
       }
     },
     {
@@ -12579,7 +12579,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 412790,
+        "downloads": 418653,
         "likes": 181
       }
     },
@@ -12619,7 +12619,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 50639,
+        "downloads": 45447,
         "likes": 44
       }
     },
@@ -12654,8 +12654,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 115603,
-        "likes": 1023
+        "downloads": 113557,
+        "likes": 1022
       }
     },
     {
@@ -12690,7 +12690,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 134735,
+        "downloads": 124274,
         "likes": 92
       }
     },
@@ -12722,7 +12722,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 90044,
+        "downloads": 92841,
         "likes": 32
       }
     },
@@ -12755,7 +12755,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 38017,
+        "downloads": 37163,
         "likes": 497
       }
     },
@@ -12790,8 +12790,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2739,
-        "likes": 54
+        "downloads": 2605,
+        "likes": 55
       }
     },
     {
@@ -12821,7 +12821,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5172,
+        "downloads": 5187,
         "likes": 32
       }
     },
@@ -12852,8 +12852,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5915,
-        "likes": 266
+        "downloads": 6010,
+        "likes": 267
       }
     },
     {
@@ -12884,8 +12884,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 319541,
-        "likes": 1072
+        "downloads": 326064,
+        "likes": 1073
       }
     },
     {
@@ -12916,8 +12916,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 22302,
-        "likes": 337
+        "downloads": 21500,
+        "likes": 338
       }
     },
     {
@@ -12949,7 +12949,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 961786,
+        "downloads": 970651,
         "likes": 446
       }
     },
@@ -12983,8 +12983,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1941193,
-        "likes": 196
+        "downloads": 1943394,
+        "likes": 198
       }
     },
     {
@@ -13016,8 +13016,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 51167,
-        "likes": 297
+        "downloads": 48243,
+        "likes": 298
       }
     },
     {
@@ -13056,8 +13056,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1043737,
-        "likes": 388
+        "downloads": 1052116,
+        "likes": 387
       }
     },
     {
@@ -13096,7 +13096,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 491326,
+        "downloads": 523463,
         "likes": 215
       }
     },
@@ -13123,8 +13123,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4472364,
-        "likes": 658
+        "downloads": 4572788,
+        "likes": 660
       }
     },
     {
@@ -13151,8 +13151,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1388798,
-        "likes": 2356
+        "downloads": 1405780,
+        "likes": 2355
       }
     },
     {
@@ -13183,8 +13183,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 784956,
-        "likes": 518
+        "downloads": 830578,
+        "likes": 517
       }
     },
     {
@@ -13214,8 +13214,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 48357,
-        "likes": 103
+        "downloads": 48417,
+        "likes": 102
       }
     },
     {
@@ -13249,7 +13249,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 101469,
+        "downloads": 83483,
         "likes": 426
       }
     },
@@ -13285,7 +13285,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 18711,
+        "downloads": 17638,
         "likes": 49
       }
     },
@@ -13318,7 +13318,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11939,
+        "downloads": 11972,
         "likes": 14
       }
     },
@@ -13352,7 +13352,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11952,
+        "downloads": 10241,
         "likes": 416
       }
     },
@@ -13422,7 +13422,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7036,
+        "downloads": 7199,
         "likes": 2
       }
     },
@@ -13456,7 +13456,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 874564,
+        "downloads": 947213,
         "likes": 521
       }
     },
@@ -13492,7 +13492,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 21390,
+        "downloads": 2730,
         "likes": 46
       }
     },
@@ -13526,7 +13526,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 598405,
+        "downloads": 656839,
         "likes": 70
       }
     },
@@ -13559,7 +13559,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 18408,
+        "downloads": 16320,
         "likes": 120
       }
     },
@@ -13593,7 +13593,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 470,
+        "downloads": 472,
         "likes": 34
       }
     },
@@ -13627,7 +13627,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5426,
+        "downloads": 4817,
         "likes": 26
       }
     },
@@ -13662,7 +13662,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 198855,
+        "downloads": 165480,
         "likes": 630
       }
     },
@@ -13699,7 +13699,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 187805,
+        "downloads": 186612,
         "likes": 118
       }
     },
@@ -13732,7 +13732,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 86971,
+        "downloads": 94343,
         "likes": 29
       }
     },
@@ -13766,7 +13766,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10409,
+        "downloads": 8583,
         "likes": 205
       }
     },
@@ -13802,7 +13802,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 942,
+        "downloads": 929,
         "likes": 58
       }
     },
@@ -13835,7 +13835,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7639,
+        "downloads": 7294,
         "likes": 14
       }
     },
@@ -13869,7 +13869,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 120010,
+        "downloads": 128440,
         "likes": 262
       }
     },
@@ -13906,7 +13906,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 353010,
+        "downloads": 398270,
         "likes": 55
       }
     },
@@ -13940,7 +13940,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 103823,
+        "downloads": 107492,
         "likes": 24
       }
     },
@@ -13974,7 +13974,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7116,
+        "downloads": 6950,
         "likes": 91
       }
     },
@@ -14008,7 +14008,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 12705,
+        "downloads": 12696,
         "likes": 31
       }
     },
@@ -14042,7 +14042,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7926,
+        "downloads": 8264,
         "likes": 12
       }
     },
@@ -14077,7 +14077,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1109493,
+        "downloads": 1106185,
         "likes": 552
       }
     },
@@ -14113,7 +14113,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 100056,
+        "downloads": 103299,
         "likes": 71
       }
     },
@@ -14148,7 +14148,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 901067,
+        "downloads": 1013912,
         "likes": 94
       }
     },
@@ -14183,7 +14183,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8970,
+        "downloads": 9122,
         "likes": 126
       }
     },
@@ -14219,7 +14219,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 733,
+        "downloads": 735,
         "likes": 34
       }
     },
@@ -14253,7 +14253,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5513,
+        "downloads": 7984,
         "likes": 23
       }
     },
@@ -14289,7 +14289,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2592750,
+        "downloads": 2488130,
         "likes": 1261
       }
     },
@@ -14326,7 +14326,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 532307,
+        "downloads": 518964,
         "likes": 89
       }
     },
@@ -14360,8 +14360,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3119061,
-        "likes": 248
+        "downloads": 3149717,
+        "likes": 249
       }
     },
     {
@@ -14394,7 +14394,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 100274,
+        "downloads": 95209,
         "likes": 230
       }
     },
@@ -14430,7 +14430,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1665,
+        "downloads": 1648,
         "likes": 36
       }
     },
@@ -14463,7 +14463,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 36813,
+        "downloads": 140481,
         "likes": 32
       }
     },
@@ -14500,7 +14500,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 615792,
+        "downloads": 620966,
         "likes": 492
       }
     },
@@ -14536,8 +14536,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 232323,
-        "likes": 507
+        "downloads": 230212,
+        "likes": 508
       }
     },
     {
@@ -14571,7 +14571,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 688384,
+        "downloads": 710901,
         "likes": 232
       }
     },
@@ -14606,7 +14606,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 17931,
+        "downloads": 17397,
         "likes": 177
       }
     },
@@ -14640,8 +14640,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1701175,
-        "likes": 903
+        "downloads": 1679265,
+        "likes": 906
       }
     },
     {
@@ -14670,7 +14670,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 361015,
+        "downloads": 351215,
         "likes": 144
       }
     },
@@ -14701,7 +14701,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 95986,
+        "downloads": 94091,
         "likes": 614
       }
     },
@@ -14733,7 +14733,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 205018,
+        "downloads": 193108,
         "likes": 124
       }
     },
@@ -14764,7 +14764,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10870,
+        "downloads": 10317,
         "likes": 55
       }
     },
@@ -14795,8 +14795,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1410358,
-        "likes": 1099
+        "downloads": 1420187,
+        "likes": 1097
       }
     },
     {
@@ -14829,7 +14829,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 282578,
+        "downloads": 273522,
         "likes": 142
       }
     },
@@ -14860,7 +14860,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7572,
+        "downloads": 10261,
         "likes": 57
       }
     },
@@ -14894,8 +14894,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2199321,
-        "likes": 536
+        "downloads": 2273472,
+        "likes": 539
       }
     },
     {
@@ -14924,7 +14924,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 267452,
+        "downloads": 235799,
         "likes": 107
       }
     },
@@ -14957,8 +14957,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 627477,
-        "likes": 1569
+        "downloads": 626567,
+        "likes": 1568
       }
     },
     {
@@ -14986,7 +14986,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 123319,
+        "downloads": 115796,
         "likes": 160
       }
     },
@@ -15018,7 +15018,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 157084,
+        "downloads": 155970,
         "likes": 161
       }
     },
@@ -15051,7 +15051,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 177737,
+        "downloads": 170907,
         "likes": 94
       }
     },
@@ -15082,8 +15082,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 114848,
-        "likes": 1580
+        "downloads": 111572,
+        "likes": 1579
       }
     },
     {
@@ -15115,7 +15115,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 69252,
+        "downloads": 66131,
         "likes": 188
       }
     },
@@ -15148,7 +15148,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2957,
+        "downloads": 2479,
         "likes": 36
       }
     },
@@ -15182,8 +15182,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3500491,
-        "likes": 1410
+        "downloads": 3440660,
+        "likes": 1420
       }
     },
     {
@@ -15212,7 +15212,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 170931,
+        "downloads": 166279,
         "likes": 135
       }
     },
@@ -15246,8 +15246,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3119097,
-        "likes": 2585
+        "downloads": 3024923,
+        "likes": 2587
       }
     },
     {
@@ -15276,7 +15276,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 215397,
+        "downloads": 217287,
         "likes": 170
       }
     },
@@ -15308,8 +15308,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1178396,
-        "likes": 2343
+        "downloads": 1083408,
+        "likes": 2341
       }
     },
     {
@@ -15342,7 +15342,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 726638,
+        "downloads": 721633,
         "likes": 362
       }
     },
@@ -15374,8 +15374,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3190030,
-        "likes": 3264
+        "downloads": 3102690,
+        "likes": 3263
       }
     },
     {
@@ -15406,7 +15406,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1887759,
+        "downloads": 1818662,
         "likes": 426
       }
     },
@@ -15436,7 +15436,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 24793,
+        "downloads": 24870,
         "likes": 1405
       }
     },
@@ -15468,7 +15468,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6062,
+        "downloads": 5860,
         "likes": 255
       }
     },
@@ -15500,8 +15500,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3282644,
-        "likes": 21624
+        "downloads": 3196974,
+        "likes": 21623
       }
     },
     {
@@ -15532,8 +15532,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2931810,
-        "likes": 975
+        "downloads": 2724391,
+        "likes": 976
       }
     },
     {
@@ -15562,8 +15562,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 207559,
-        "likes": 7546
+        "downloads": 186942,
+        "likes": 7549
       }
     },
     {
@@ -15594,7 +15594,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 236828,
+        "downloads": 203259,
         "likes": 339
       }
     },
@@ -15627,7 +15627,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 171222,
+        "downloads": 168157,
         "likes": 99
       }
     },
@@ -15660,7 +15660,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 22356,
+        "downloads": 22535,
         "likes": 63
       }
     },
@@ -15693,7 +15693,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 24963,
+        "downloads": 24487,
         "likes": 155
       }
     },
@@ -15726,7 +15726,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5557,
+        "downloads": 5592,
         "likes": 50
       }
     },
@@ -15759,7 +15759,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1048,
+        "downloads": 1158,
         "likes": 33
       }
     },
@@ -15792,7 +15792,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 837,
+        "downloads": 855,
         "likes": 53
       }
     },
@@ -15822,8 +15822,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 496288,
-        "likes": 11534
+        "downloads": 536454,
+        "likes": 11686
       }
     },
     {
@@ -15854,8 +15854,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 481460,
-        "likes": 1149
+        "downloads": 506624,
+        "likes": 1153
       }
     },
     {
@@ -15885,7 +15885,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 11425,
+        "downloads": 11052,
         "likes": 140
       }
     },
@@ -15914,7 +15914,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 226,
+        "downloads": 235,
         "likes": 8
       }
     },
@@ -15945,7 +15945,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 25592,
+        "downloads": 24716,
         "likes": 282
       }
     },
@@ -15975,7 +15975,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1996,
+        "downloads": 1961,
         "likes": 50
       }
     },
@@ -16005,7 +16005,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 458,
+        "downloads": 471,
         "likes": 21
       }
     },
@@ -16035,7 +16035,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2077,
+        "downloads": 2025,
         "likes": 31
       }
     },
@@ -16066,7 +16066,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1153,
+        "downloads": 1242,
         "likes": 61
       }
     },
@@ -16098,7 +16098,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1392,
+        "downloads": 1452,
         "likes": 175
       }
     },
@@ -16122,7 +16122,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 8780,
+        "downloads": 9979,
         "likes": 43
       }
     },
@@ -16155,7 +16155,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2243,
+        "downloads": 2197,
         "likes": 78
       }
     },
@@ -16187,7 +16187,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 7896,
+        "downloads": 8004,
         "likes": 742
       }
     },
@@ -16220,7 +16220,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 620,
+        "downloads": 635,
         "likes": 55
       }
     },
@@ -16259,7 +16259,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 10996,
+        "downloads": 10856,
         "likes": 434
       }
     },
@@ -16292,7 +16292,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2277,
+        "downloads": 2225,
         "likes": 120
       }
     },
@@ -16330,7 +16330,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1745,
+        "downloads": 1761,
         "likes": 37
       }
     },
@@ -16357,7 +16357,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1985,
+        "downloads": 1998,
         "likes": 34
       }
     },
@@ -16393,8 +16393,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 14930,
-        "likes": 771
+        "downloads": 14723,
+        "likes": 772
       }
     },
     {
@@ -16428,7 +16428,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 3104,
+        "downloads": 3046,
         "likes": 50
       }
     },
@@ -16469,7 +16469,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1316,
+        "downloads": 1320,
         "likes": 147
       }
     },
@@ -16507,7 +16507,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 17442,
+        "downloads": 17190,
         "likes": 719
       }
     },
@@ -16548,7 +16548,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 50311,
+        "downloads": 50487,
         "likes": 93
       }
     },
@@ -16588,8 +16588,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 44495,
-        "likes": 601
+        "downloads": 42817,
+        "likes": 600
       }
     },
     {
@@ -16628,7 +16628,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 40174,
+        "downloads": 40258,
         "likes": 58
       }
     },
@@ -16668,8 +16668,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 35043,
-        "likes": 828
+        "downloads": 35935,
+        "likes": 826
       }
     },
     {
@@ -16701,7 +16701,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1559,
+        "downloads": 1790,
         "likes": 172
       }
     },
@@ -16735,8 +16735,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 4753,
-        "likes": 97
+        "downloads": 4644,
+        "likes": 96
       }
     },
     {
@@ -16762,7 +16762,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 783,
+        "downloads": 888,
         "likes": 12
       }
     },
@@ -16795,7 +16795,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 21454,
+        "downloads": 24256,
         "likes": 59
       }
     },
@@ -16828,7 +16828,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1352,
+        "downloads": 1328,
         "likes": 40
       }
     },
@@ -16855,7 +16855,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 691,
+        "downloads": 718,
         "likes": 9
       }
     },
@@ -16887,7 +16887,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1524,
+        "downloads": 1477,
         "likes": 85
       }
     },
@@ -16922,7 +16922,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2994,
+        "downloads": 3045,
         "likes": 707
       }
     },
@@ -16956,7 +16956,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1348,
+        "downloads": 1338,
         "likes": 119
       }
     },
@@ -16989,7 +16989,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5530,
+        "downloads": 5446,
         "likes": 125
       }
     },
@@ -17022,8 +17022,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 66890,
-        "likes": 693
+        "downloads": 65988,
+        "likes": 692
       }
     },
     {
@@ -17054,8 +17054,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2079,
-        "likes": 712
+        "downloads": 2134,
+        "likes": 711
       }
     },
     {
@@ -17090,8 +17090,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2142409,
-        "likes": 3356
+        "downloads": 2141002,
+        "likes": 3354
       }
     },
     {
@@ -17126,8 +17126,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 103085,
-        "likes": 1147
+        "downloads": 95325,
+        "likes": 1143
       }
     },
     {
@@ -17152,7 +17152,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 561,
+        "downloads": 574,
         "likes": 14
       }
     },
@@ -17178,7 +17178,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 996,
+        "downloads": 989,
         "likes": 19
       }
     },
@@ -17206,7 +17206,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2720,
+        "downloads": 2699,
         "likes": 66
       }
     },
@@ -17234,7 +17234,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1373,
+        "downloads": 1366,
         "likes": 14
       }
     },
@@ -17265,8 +17265,8 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2150,
-        "likes": 831
+        "downloads": 2133,
+        "likes": 830
       }
     },
     {
@@ -17289,7 +17289,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 8346,
+        "downloads": 8092,
         "likes": 150
       }
     },
@@ -17324,8 +17324,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2384084,
-        "likes": 13742
+        "downloads": 2406721,
+        "likes": 13739
       }
     },
     {
@@ -17359,8 +17359,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 113190,
-        "likes": 2460
+        "downloads": 107742,
+        "likes": 2463
       }
     },
     {
@@ -17390,8 +17390,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 218168,
-        "likes": 1106
+        "downloads": 186289,
+        "likes": 1105
       }
     },
     {
@@ -17422,7 +17422,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 14534,
+        "downloads": 14311,
         "likes": 816
       }
     },
@@ -17454,8 +17454,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 65439,
-        "likes": 893
+        "downloads": 66652,
+        "likes": 892
       }
     },
     {
@@ -17486,7 +17486,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 533809,
+        "downloads": 528810,
         "likes": 1643
       }
     },
@@ -17518,8 +17518,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 46456,
-        "likes": 728
+        "downloads": 45955,
+        "likes": 730
       }
     },
     {
@@ -17550,8 +17550,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 777061,
-        "likes": 1659
+        "downloads": 755156,
+        "likes": 1660
       }
     },
     {
@@ -17582,7 +17582,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 257173,
+        "downloads": 255779,
         "likes": 940
       }
     },
@@ -17615,7 +17615,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 5443,
+        "downloads": 5438,
         "likes": 971
       }
     },
@@ -17649,7 +17649,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6991,
+        "downloads": 6967,
         "likes": 336
       }
     },
@@ -17683,7 +17683,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 28203,
+        "downloads": 27972,
         "likes": 461
       }
     },
@@ -17715,7 +17715,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1526,
+        "downloads": 1586,
         "likes": 180
       }
     },
@@ -17747,7 +17747,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 96122,
+        "downloads": 94326,
         "likes": 192
       }
     },
@@ -17779,7 +17779,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 148880,
+        "downloads": 152073,
         "likes": 146
       }
     },
@@ -17812,7 +17812,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2491,
+        "downloads": 2584,
         "likes": 735
       }
     },
@@ -17844,7 +17844,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1610,
+        "downloads": 1623,
         "likes": 259
       }
     },
@@ -17877,8 +17877,8 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 1090317,
-        "likes": 4092
+        "downloads": 1072338,
+        "likes": 4090
       }
     },
     {
@@ -17911,8 +17911,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 75544,
-        "likes": 3150
+        "downloads": 71062,
+        "likes": 3152
       }
     },
     {
@@ -17938,7 +17938,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3792,
+        "downloads": 3850,
         "likes": 1706
       }
     },
@@ -17975,7 +17975,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 458171,
+        "downloads": 447106,
         "likes": 837
       }
     },
@@ -18008,8 +18008,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 3345,
-        "likes": 1016
+        "downloads": 3278,
+        "likes": 1014
       }
     },
     {
@@ -18044,8 +18044,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 4048,
-        "likes": 369
+        "downloads": 3732,
+        "likes": 368
       }
     },
     {
@@ -18077,8 +18077,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 14072859,
-        "likes": 1544
+        "downloads": 13714879,
+        "likes": 1543
       }
     },
     {
@@ -18110,7 +18110,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 106103,
+        "downloads": 105588,
         "likes": 1002
       }
     },
@@ -18140,7 +18140,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1522,
+        "downloads": 1550,
         "likes": 68
       }
     },
@@ -18172,8 +18172,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2737,
-        "likes": 731
+        "downloads": 2775,
+        "likes": 730
       }
     },
     {
@@ -18205,8 +18205,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 511097,
-        "likes": 2370
+        "downloads": 488550,
+        "likes": 2374
       }
     },
     {
@@ -18239,8 +18239,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 707107,
-        "likes": 3944
+        "downloads": 622751,
+        "likes": 3943
       }
     },
     {
@@ -18264,7 +18264,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 8339,
+        "downloads": 8426,
         "likes": 398
       }
     },
@@ -18295,7 +18295,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 100894,
+        "downloads": 95275,
         "likes": 283
       }
     },
@@ -18327,8 +18327,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 35461,
-        "likes": 906
+        "downloads": 39502,
+        "likes": 907
       }
     },
     {
@@ -18360,8 +18360,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 154003,
-        "likes": 5673
+        "downloads": 158541,
+        "likes": 5667
       }
     },
     {
@@ -18392,7 +18392,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 38180,
+        "downloads": 36979,
         "likes": 877
       }
     },
@@ -18417,7 +18417,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 5734,
+        "downloads": 5758,
         "likes": 377
       }
     },
@@ -18448,7 +18448,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 3038,
+        "downloads": 3128,
         "likes": 544
       }
     },
@@ -18483,8 +18483,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 807715,
-        "likes": 5235
+        "downloads": 826898,
+        "likes": 5236
       }
     },
     {
@@ -18518,8 +18518,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 431589,
-        "likes": 6105
+        "downloads": 413538,
+        "likes": 6101
       }
     },
     {
@@ -18552,8 +18552,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 175509,
-        "likes": 4911
+        "downloads": 210061,
+        "likes": 5079
       }
     },
     {
@@ -18581,7 +18581,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 12929,
+        "downloads": 12607,
         "likes": 118
       }
     },
@@ -18612,7 +18612,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 36546,
+        "downloads": 35693,
         "likes": 199
       }
     },
@@ -18642,7 +18642,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1330,
+        "downloads": 1310,
         "likes": 79
       }
     },
@@ -18673,7 +18673,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2645,
+        "downloads": 2599,
         "likes": 588
       }
     },
@@ -18702,7 +18702,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1009,
+        "downloads": 975,
         "likes": 10
       }
     },
@@ -18732,7 +18732,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 18794,
+        "downloads": 17748,
         "likes": 129
       }
     },
@@ -18763,7 +18763,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 22680,
+        "downloads": 22784,
         "likes": 526
       }
     },
@@ -18792,7 +18792,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1465,
+        "downloads": 1408,
         "likes": 53
       }
     },
@@ -18822,7 +18822,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 4657,
+        "downloads": 3145,
         "likes": 168
       }
     },
@@ -18851,7 +18851,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10382,
+        "downloads": 10302,
         "likes": 134
       }
     },
@@ -18881,7 +18881,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1812,
+        "downloads": 1798,
         "likes": 209
       }
     },
@@ -18910,7 +18910,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 27291,
+        "downloads": 26758,
         "likes": 155
       }
     },
@@ -18940,7 +18940,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 16084,
+        "downloads": 16135,
         "likes": 233
       }
     },
@@ -18970,7 +18970,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2650,
+        "downloads": 2618,
         "likes": 92
       }
     },
@@ -19002,7 +19002,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2048,
+        "downloads": 2007,
         "likes": 157
       }
     },
@@ -19034,7 +19034,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2019,
+        "downloads": 2005,
         "likes": 97
       }
     },
@@ -19063,8 +19063,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 4174,
-        "likes": 156
+        "downloads": 4143,
+        "likes": 155
       }
     },
     {
@@ -19093,7 +19093,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10615,
+        "downloads": 10506,
         "likes": 162
       }
     },
@@ -19121,7 +19121,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 630,
+        "downloads": 637,
         "likes": 57
       }
     },
@@ -19150,7 +19150,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3627,
+        "downloads": 3656,
         "likes": 73
       }
     },
@@ -19178,7 +19178,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 541,
+        "downloads": 549,
         "likes": 66
       }
     },
@@ -19207,7 +19207,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2477,
+        "downloads": 2443,
         "likes": 270
       }
     },
@@ -19236,7 +19236,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1522,
+        "downloads": 1513,
         "likes": 387
       }
     },
@@ -19266,7 +19266,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2636,
+        "downloads": 2596,
         "likes": 181
       }
     },
@@ -19295,7 +19295,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 31895,
+        "downloads": 31785,
         "likes": 255
       }
     },
@@ -19344,7 +19344,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 4057,
+        "downloads": 4124,
         "likes": 177
       }
     },
@@ -19393,7 +19393,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 12,
+        "downloads": 11,
         "likes": 21
       }
     },
@@ -19444,7 +19444,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 7,
+        "downloads": 6,
         "likes": 7
       }
     },
@@ -19518,7 +19518,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 7031,
+        "downloads": 6757,
         "likes": 277
       }
     },
@@ -19567,7 +19567,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 21,
+        "downloads": 20,
         "likes": 22
       }
     },
@@ -19671,7 +19671,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 4787,
+        "downloads": 4452,
         "likes": 209
       }
     },
@@ -19728,7 +19728,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 16268,
+        "downloads": 16242,
         "likes": 576
       }
     },
@@ -19879,7 +19879,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 75039,
+        "downloads": 73187,
         "likes": 796
       }
     },
@@ -19905,7 +19905,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 33,
+        "downloads": 32,
         "likes": 27
       }
     },
@@ -19964,8 +19964,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 221157,
-        "likes": 1652
+        "downloads": 217131,
+        "likes": 1653
       }
     },
     {
@@ -19993,7 +19993,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 24,
+        "downloads": 23,
         "likes": 104
       }
     },
@@ -20076,7 +20076,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 2464,
+        "downloads": 2498,
         "likes": 220
       }
     },
@@ -20232,7 +20232,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 17858,
+        "downloads": 18069,
         "likes": 736
       }
     },
@@ -20289,8 +20289,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 529433,
-        "likes": 957
+        "downloads": 512074,
+        "likes": 956
       }
     },
     {
@@ -20385,7 +20385,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 8,
+        "downloads": 7,
         "likes": 8
       }
     },
@@ -20480,7 +20480,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 23,
+        "downloads": 22,
         "likes": 8
       }
     },
@@ -20535,8 +20535,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 53118,
-        "likes": 1293
+        "downloads": 47101,
+        "likes": 1294
       }
     },
     {
@@ -20589,7 +20589,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 665,
+        "downloads": 658,
         "likes": 0
       }
     },
@@ -20638,7 +20638,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 20,
+        "downloads": 19,
         "likes": 26
       }
     },
@@ -20671,7 +20671,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 64,
+        "downloads": 56,
         "likes": 24
       }
     },
@@ -20778,7 +20778,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 10718,
+        "downloads": 10180,
         "likes": 994
       }
     },
@@ -20827,7 +20827,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 19,
+        "downloads": 18,
         "likes": 26
       }
     },
@@ -20929,7 +20929,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 55,
+        "downloads": 52,
         "likes": 11
       }
     },
@@ -21004,7 +21004,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 62,
+        "downloads": 52,
         "likes": 5
       }
     },
@@ -21030,7 +21030,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 15,
+        "downloads": 14,
         "likes": 10
       }
     },
@@ -21116,8 +21116,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 211162,
-        "likes": 971
+        "downloads": 202073,
+        "likes": 974
       }
     },
     {
@@ -21178,7 +21178,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 57,
+        "downloads": 50,
         "likes": 12
       }
     },
@@ -21237,8 +21237,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 1147,
-        "likes": 315
+        "downloads": 1135,
+        "likes": 314
       }
     },
     {
@@ -21299,8 +21299,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 9131,
-        "likes": 240
+        "downloads": 9331,
+        "likes": 241
       }
     },
     {
@@ -21356,8 +21356,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 297167,
-        "likes": 99
+        "downloads": 296839,
+        "likes": 100
       }
     },
     {
@@ -21414,7 +21414,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 20,
+        "downloads": 15,
         "likes": 25
       }
     },
@@ -21476,8 +21476,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 190784,
-        "likes": 1453
+        "downloads": 179804,
+        "likes": 1456
       }
     },
     {
@@ -21539,7 +21539,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 93,
+        "downloads": 89,
         "likes": 14
       }
     },
@@ -21598,8 +21598,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 814,
-        "likes": 201
+        "downloads": 905,
+        "likes": 202
       }
     },
     {
@@ -21661,7 +21661,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 826,
+        "downloads": 818,
         "likes": 10
       }
     },
@@ -21718,7 +21718,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 26446,
+        "downloads": 27346,
         "likes": 239
       }
     },
@@ -21776,7 +21776,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 44,
+        "downloads": 40,
         "likes": 17
       }
     },
@@ -21843,8 +21843,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 55937,
-        "likes": 1193
+        "downloads": 63857,
+        "likes": 1195
       }
     },
     {
@@ -21914,8 +21914,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 45430,
-        "likes": 777
+        "downloads": 43455,
+        "likes": 778
       }
     },
     {
@@ -21984,7 +21984,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 135,
+        "downloads": 133,
         "likes": 13
       }
     },
@@ -22053,7 +22053,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 72,
+        "downloads": 67,
         "likes": 9
       }
     },
@@ -22115,8 +22115,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 265327,
-        "likes": 2094
+        "downloads": 258518,
+        "likes": 2096
       }
     },
     {
@@ -22174,7 +22174,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 300,
+        "downloads": 262,
         "likes": 412
       }
     },
@@ -22236,7 +22236,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 168,
+        "downloads": 159,
         "likes": 42
       }
     },
@@ -22293,7 +22293,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 7511,
+        "downloads": 7196,
         "likes": 128
       }
     },
@@ -22351,7 +22351,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 16,
+        "downloads": 15,
         "likes": 32
       }
     },
@@ -22413,8 +22413,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 692729,
-        "likes": 1810
+        "downloads": 694893,
+        "likes": 1811
       }
     },
     {
@@ -22475,7 +22475,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 70,
+        "downloads": 61,
         "likes": 10
       }
     },
@@ -22535,8 +22535,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 1509,
-        "likes": 358
+        "downloads": 1504,
+        "likes": 360
       }
     },
     {
@@ -22654,7 +22654,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 98404,
+        "downloads": 96279,
         "likes": 180
       }
     },
@@ -22712,7 +22712,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 58,
+        "downloads": 51,
         "likes": 30
       }
     },
@@ -22763,7 +22763,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 495,
+        "downloads": 477,
         "likes": 106
       }
     },
@@ -22815,8 +22815,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 24144,
-        "likes": 346
+        "downloads": 23494,
+        "likes": 347
       }
     },
     {
@@ -22857,7 +22857,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 2152,
+        "downloads": 2369,
         "likes": 697
       }
     },
@@ -22947,7 +22947,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 641,
+        "downloads": 663,
         "likes": 154
       }
     },
@@ -22999,8 +22999,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 14294,
-        "likes": 949
+        "downloads": 15373,
+        "likes": 948
       }
     },
     {
@@ -23041,7 +23041,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 1967,
+        "downloads": 1978,
         "likes": 638
       }
     },
@@ -23113,7 +23113,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 50323,
+        "downloads": 49622,
         "likes": 923
       }
     },
@@ -23147,7 +23147,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1416364,
+        "downloads": 1408128,
         "likes": 1840
       }
     },
@@ -23177,7 +23177,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 59389,
+        "downloads": 64293,
         "likes": 149
       }
     },
@@ -23208,8 +23208,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1265454,
-        "likes": 493
+        "downloads": 1312835,
+        "likes": 496
       }
     },
     {
@@ -23240,7 +23240,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7562,
+        "downloads": 7680,
         "likes": 105
       }
     },
@@ -23272,7 +23272,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2830,
+        "downloads": 2742,
         "likes": 28
       }
     },
@@ -23305,7 +23305,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 597671,
+        "downloads": 664543,
         "likes": 70
       }
     },
@@ -23334,7 +23334,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 36362,
+        "downloads": 35224,
         "likes": 501
       }
     },
@@ -23369,8 +23369,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2780246,
-        "likes": 1953
+        "downloads": 2715508,
+        "likes": 1956
       }
     },
     {
@@ -23399,7 +23399,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 226437,
+        "downloads": 225273,
         "likes": 205
       }
     },
@@ -23430,8 +23430,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 415821,
-        "likes": 255
+        "downloads": 435114,
+        "likes": 254
       }
     },
     {
@@ -23462,7 +23462,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8758,
+        "downloads": 8746,
         "likes": 64
       }
     },
@@ -23524,7 +23524,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 38563,
+        "downloads": 37991,
         "likes": 642
       }
     },
@@ -23559,8 +23559,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4666919,
-        "likes": 4529
+        "downloads": 4481551,
+        "likes": 4530
       }
     },
     {
@@ -23589,7 +23589,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 67801,
+        "downloads": 66345,
         "likes": 343
       }
     },
@@ -23620,8 +23620,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 200386,
-        "likes": 150
+        "downloads": 220137,
+        "likes": 149
       }
     },
     {
@@ -23652,7 +23652,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5139,
+        "downloads": 4835,
         "likes": 55
       }
     },
@@ -23685,7 +23685,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4083,
+        "downloads": 3974,
         "likes": 27
       }
     },
@@ -23718,7 +23718,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 127992,
+        "downloads": 120459,
         "likes": 99
       }
     },
@@ -23748,8 +23748,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 74921,
-        "likes": 590
+        "downloads": 75048,
+        "likes": 591
       }
     },
     {
@@ -23783,8 +23783,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2340587,
-        "likes": 1232
+        "downloads": 2281015,
+        "likes": 1240
       }
     },
     {
@@ -23813,7 +23813,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3918,
+        "downloads": 3933,
         "likes": 80
       }
     },
@@ -23846,7 +23846,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2249,
+        "downloads": 2391,
         "likes": 31
       }
     },
@@ -23879,7 +23879,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10715,
+        "downloads": 12575,
         "likes": 166
       }
     },
@@ -23910,7 +23910,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 415720,
+        "downloads": 421229,
         "likes": 180
       }
     },
@@ -23942,7 +23942,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 12202,
+        "downloads": 12577,
         "likes": 44
       }
     },
@@ -23974,7 +23974,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 911,
+        "downloads": 899,
         "likes": 21
       }
     },
@@ -24007,7 +24007,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 332241,
+        "downloads": 331971,
         "likes": 14
       }
     },
@@ -24037,8 +24037,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 385868,
-        "likes": 573
+        "downloads": 384119,
+        "likes": 575
       }
     },
     {
@@ -24072,8 +24072,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3231366,
-        "likes": 2154
+        "downloads": 3153405,
+        "likes": 2158
       }
     },
     {
@@ -24102,7 +24102,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6406,
+        "downloads": 6510,
         "likes": 138
       }
     },
@@ -24135,7 +24135,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1658,
+        "downloads": 1734,
         "likes": 33
       }
     },
@@ -24168,7 +24168,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1779,
+        "downloads": 2069,
         "likes": 33
       }
     },
@@ -24198,7 +24198,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 801671,
+        "downloads": 798204,
         "likes": 205
       }
     },
@@ -24230,7 +24230,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 13437,
+        "downloads": 13680,
         "likes": 41
       }
     },
@@ -24262,7 +24262,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1476,
+        "downloads": 1474,
         "likes": 15
       }
     },
@@ -24295,7 +24295,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 160822,
+        "downloads": 142266,
         "likes": 24
       }
     },
@@ -24351,8 +24351,8 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 17110,
-        "likes": 3422
+        "downloads": 16435,
+        "likes": 3424
       }
     },
     {
@@ -24406,7 +24406,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 575,
+        "downloads": 569,
         "likes": 0
       }
     },
@@ -24455,7 +24455,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 15,
+        "downloads": 19,
         "likes": 26
       }
     },
@@ -24488,7 +24488,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 894,
+        "downloads": 884,
         "likes": 48
       }
     },
@@ -24597,7 +24597,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 16311,
+        "downloads": 15920,
         "likes": 1266
       }
     },
@@ -24648,7 +24648,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 21,
+        "downloads": 20,
         "likes": 50
       }
     },
@@ -24750,7 +24750,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 8,
+        "downloads": 7,
         "likes": 6
       }
     },
@@ -24776,7 +24776,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 54,
+        "downloads": 51,
         "likes": 11
       }
     },
@@ -24878,7 +24878,7 @@
         ],
         "license": "gemma",
         "last_modified": null,
-        "downloads": 45,
+        "downloads": 43,
         "likes": 2
       }
     },
@@ -25517,8 +25517,8 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 137474,
-        "likes": 1141
+        "downloads": 135977,
+        "likes": 1140
       }
     },
     {
@@ -25553,7 +25553,7 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 9739,
+        "downloads": 9579,
         "likes": 663
       }
     },
@@ -25652,7 +25652,7 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 2086,
+        "downloads": 2031,
         "likes": 2213
       }
     },
@@ -25688,7 +25688,7 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 6562,
+        "downloads": 6692,
         "likes": 854
       }
     },
@@ -25719,8 +25719,8 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 77,
-        "likes": 4546
+        "downloads": 79,
+        "likes": 4547
       }
     },
     {
@@ -25750,7 +25750,7 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 25,
+        "downloads": 24,
         "likes": 630
       }
     },
@@ -25787,8 +25787,8 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 77959,
-        "likes": 4944
+        "downloads": 73847,
+        "likes": 4945
       }
     },
     {
@@ -25823,8 +25823,8 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 132199,
-        "likes": 2556
+        "downloads": 124258,
+        "likes": 2554
       }
     },
     {
@@ -25866,7 +25866,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 35160,
+        "downloads": 32684,
         "likes": 1002
       }
     },
@@ -25910,7 +25910,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 485153,
+        "downloads": 486471,
         "likes": 124
       }
     },
@@ -25956,7 +25956,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 15368,
+        "downloads": 15321,
         "likes": 612
       }
     },
@@ -26003,7 +26003,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 173,
+        "downloads": 152,
         "likes": 193
       }
     },
@@ -26047,7 +26047,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 14866,
+        "downloads": 14475,
         "likes": 459
       }
     },
@@ -26094,7 +26094,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 491563,
+        "downloads": 492040,
         "likes": 1039
       }
     },
@@ -26138,8 +26138,8 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 357663,
-        "likes": 3052
+        "downloads": 356297,
+        "likes": 3063
       }
     },
     {
@@ -26185,8 +26185,8 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 3374919,
-        "likes": 8507
+        "downloads": 3342075,
+        "likes": 8526
       }
     },
     {
@@ -26229,7 +26229,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 1469,
+        "downloads": 1402,
         "likes": 621
       }
     },
@@ -26274,7 +26274,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 44576,
+        "downloads": 44880,
         "likes": 1702
       }
     },
@@ -26319,8 +26319,8 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 430858,
-        "likes": 2880
+        "downloads": 407675,
+        "likes": 2881
       }
     },
     {
@@ -26365,8 +26365,8 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 1448307,
-        "likes": 2147
+        "downloads": 1433394,
+        "likes": 2152
       }
     },
     {
@@ -26406,7 +26406,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 102,
+        "downloads": 98,
         "likes": 49
       }
     },
@@ -26447,7 +26447,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 98,
+        "downloads": 94,
         "likes": 43
       }
     },
@@ -26492,8 +26492,8 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 320338,
-        "likes": 1189
+        "downloads": 315778,
+        "likes": 1192
       }
     },
     {
@@ -26537,8 +26537,8 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 531975,
-        "likes": 3272
+        "downloads": 516153,
+        "likes": 3279
       }
     },
     {
@@ -26578,7 +26578,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 49,
+        "downloads": 54,
         "likes": 76
       }
     },
@@ -26619,7 +26619,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 89,
+        "downloads": 86,
         "likes": 41
       }
     },
@@ -26663,7 +26663,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 29,
+        "downloads": 24,
         "likes": 135
       }
     },
@@ -26708,7 +26708,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 210,
+        "downloads": 193,
         "likes": 368
       }
     },
@@ -26754,8 +26754,8 @@
         ],
         "license": "llama3.3",
         "last_modified": null,
-        "downloads": 352903,
-        "likes": 3211
+        "downloads": 352232,
+        "likes": 3212
       }
     },
     {
@@ -26852,7 +26852,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 18507,
+        "downloads": 17468,
         "likes": 539
       }
     },
@@ -26904,7 +26904,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5913,
+        "downloads": 6134,
         "likes": 187
       }
     },
@@ -27031,7 +27031,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5,
+        "downloads": 3,
         "likes": 87
       }
     },
@@ -27078,7 +27078,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2056,
+        "downloads": 1936,
         "likes": 283
       }
     },
@@ -27128,7 +27128,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 89126,
+        "downloads": 86837,
         "likes": 1420
       }
     },
@@ -27212,7 +27212,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 5,
+        "downloads": 3,
         "likes": 62
       }
     },
@@ -27260,7 +27260,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 1292,
+        "downloads": 1124,
         "likes": 80
       }
     },
@@ -27308,7 +27308,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 276964,
+        "downloads": 274380,
         "likes": 166
       }
     },
@@ -27351,7 +27351,7 @@
         ],
         "license": "llama3.2",
         "last_modified": null,
-        "downloads": 29,
+        "downloads": 28,
         "likes": 33
       }
     },
@@ -27393,7 +27393,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 40420,
+        "downloads": 35656,
         "likes": 387
       }
     },
@@ -27434,7 +27434,7 @@
         ],
         "license": "llama3.1",
         "last_modified": null,
-        "downloads": 109,
+        "downloads": 94,
         "likes": 38
       }
     },
@@ -27472,8 +27472,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 403215,
-        "likes": 144
+        "downloads": 401988,
+        "likes": 143
       }
     },
     {
@@ -27515,7 +27515,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 9414,
+        "downloads": 6380,
         "likes": 109
       }
     },
@@ -27558,8 +27558,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 101330,
-        "likes": 490
+        "downloads": 102403,
+        "likes": 495
       }
     },
     {
@@ -27596,7 +27596,7 @@
         ],
         "license": "llama2",
         "last_modified": null,
-        "downloads": 2846,
+        "downloads": 2822,
         "likes": 252
       }
     },
@@ -27631,7 +27631,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 919,
+        "downloads": 1016,
         "likes": 101
       }
     },
@@ -27667,7 +27667,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 9626,
+        "downloads": 9739,
         "likes": 421
       }
     },
@@ -27703,7 +27703,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 4007,
+        "downloads": 4033,
         "likes": 391
       }
     },
@@ -27734,8 +27734,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 13218,
-        "likes": 305
+        "downloads": 12690,
+        "likes": 304
       }
     },
     {
@@ -27767,7 +27767,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 154745,
+        "downloads": 140721,
         "likes": 2369
       }
     },
@@ -27799,7 +27799,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 13378,
+        "downloads": 12318,
         "likes": 776
       }
     },
@@ -27831,7 +27831,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 41144,
+        "downloads": 36607,
         "likes": 1718
       }
     },
@@ -27865,8 +27865,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 230322,
-        "likes": 2577
+        "downloads": 218430,
+        "likes": 2576
       }
     },
     {
@@ -27898,7 +27898,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 122101,
+        "downloads": 118975,
         "likes": 1630
       }
     },
@@ -27930,8 +27930,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 67781,
-        "likes": 1419
+        "downloads": 62528,
+        "likes": 1418
       }
     },
     {
@@ -27964,8 +27964,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 339729,
-        "likes": 11906
+        "downloads": 325959,
+        "likes": 11904
       }
     },
     {
@@ -27998,8 +27998,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 193341,
-        "likes": 2606
+        "downloads": 184917,
+        "likes": 2650
       }
     },
     {
@@ -28030,7 +28030,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 6934,
+        "downloads": 7190,
         "likes": 87
       }
     },
@@ -28062,7 +28062,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 28023,
+        "downloads": 39812,
         "likes": 621
       }
     },
@@ -28100,8 +28100,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 34285,
-        "likes": 289
+        "downloads": 33764,
+        "likes": 288
       }
     },
     {
@@ -28134,7 +28134,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 10745,
+        "downloads": 10712,
         "likes": 459
       }
     },
@@ -28168,7 +28168,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 17004,
+        "downloads": 11298,
         "likes": 393
       }
     },
@@ -28204,8 +28204,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1547696,
-        "likes": 5538
+        "downloads": 1457397,
+        "likes": 5547
       }
     },
     {
@@ -28240,8 +28240,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 4958783,
-        "likes": 5365
+        "downloads": 4817723,
+        "likes": 5372
       }
     },
     {
@@ -28275,7 +28275,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 21725,
+        "downloads": 20818,
         "likes": 121
       }
     },
@@ -28310,7 +28310,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 49711,
+        "downloads": 47450,
         "likes": 287
       }
     },
@@ -28343,7 +28343,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 168901,
+        "downloads": 165434,
         "likes": 826
       }
     },
@@ -28374,7 +28374,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3520,
+        "downloads": 3690,
         "likes": 88
       }
     },
@@ -28405,7 +28405,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3820,
+        "downloads": 3953,
         "likes": 43
       }
     },
@@ -28438,7 +28438,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 740,
+        "downloads": 750,
         "likes": 54
       }
     },
@@ -28472,7 +28472,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1387,
+        "downloads": 1411,
         "likes": 146
       }
     },
@@ -28502,7 +28502,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 128,
+        "downloads": 156,
         "likes": 4
       }
     },
@@ -28537,7 +28537,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 17477,
+        "downloads": 17970,
         "likes": 453
       }
     },
@@ -28572,7 +28572,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2490,
+        "downloads": 2389,
         "likes": 23
       }
     },
@@ -28620,8 +28620,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 26920,
-        "likes": 171
+        "downloads": 31451,
+        "likes": 170
       }
     },
     {
@@ -28656,7 +28656,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1980,
+        "downloads": 2012,
         "likes": 67
       }
     },
@@ -28683,7 +28683,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 15385,
+        "downloads": 15619,
         "likes": 186
       }
     },
@@ -28708,7 +28708,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 24647,
+        "downloads": 27470,
         "likes": 56
       }
     },
@@ -28735,7 +28735,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1669,
+        "downloads": 1690,
         "likes": 22
       }
     },
@@ -28768,7 +28768,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3679,
+        "downloads": 3800,
         "likes": 274
       }
     },
@@ -28796,7 +28796,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 382,
+        "downloads": 384,
         "likes": 28
       }
     },
@@ -28824,7 +28824,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 261,
+        "downloads": 255,
         "likes": 21
       }
     },
@@ -28850,7 +28850,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 359,
+        "downloads": 374,
         "likes": 49
       }
     },
@@ -28877,7 +28877,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 369,
+        "downloads": 377,
         "likes": 459
       }
     },
@@ -28904,7 +28904,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3475,
+        "downloads": 3727,
         "likes": 148
       }
     },
@@ -28932,7 +28932,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 491,
+        "downloads": 515,
         "likes": 3
       }
     },
@@ -28999,7 +28999,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2357,
+        "downloads": 2393,
         "likes": 194
       }
     },
@@ -29027,7 +29027,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 399,
+        "downloads": 397,
         "likes": 197
       }
     },
@@ -29089,7 +29089,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 510,
+        "downloads": 515,
         "likes": 240
       }
     },
@@ -29128,7 +29128,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 453,
+        "downloads": 470,
         "likes": 16
       }
     },
@@ -29193,8 +29193,8 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 8107,
-        "likes": 609
+        "downloads": 8312,
+        "likes": 605
       }
     },
     {
@@ -29259,7 +29259,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 209,
+        "downloads": 223,
         "likes": 16
       }
     },
@@ -29322,7 +29322,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 494450,
+        "downloads": 498970,
         "likes": 116
       }
     },
@@ -29389,7 +29389,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 119,
+        "downloads": 115,
         "likes": 16
       }
     },
@@ -29454,7 +29454,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 1203,
+        "downloads": 1438,
         "likes": 162
       }
     },
@@ -29520,7 +29520,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 117,
+        "downloads": 247,
         "likes": 16
       }
     },
@@ -29583,7 +29583,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 136003,
+        "downloads": 144789,
         "likes": 58
       }
     },
@@ -29650,7 +29650,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 90,
+        "downloads": 86,
         "likes": 14
       }
     },
@@ -29680,7 +29680,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 773,
+        "downloads": 814,
         "likes": 456
       }
     },
@@ -29712,8 +29712,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 277,
-        "likes": 154
+        "downloads": 276,
+        "likes": 153
       }
     },
     {
@@ -29764,7 +29764,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 63,
+        "downloads": 58,
         "likes": 34
       }
     },
@@ -29796,7 +29796,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3721,
+        "downloads": 3815,
         "likes": 538
       }
     },
@@ -29835,7 +29835,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 442,
+        "downloads": 434,
         "likes": 318
       }
     },
@@ -29871,7 +29871,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 63,
+        "downloads": 59,
         "likes": 63
       }
     },
@@ -29901,7 +29901,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2426,
+        "downloads": 2327,
         "likes": 62
       }
     },
@@ -29933,7 +29933,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 75,
+        "downloads": 79,
         "likes": 3
       }
     },
@@ -29964,7 +29964,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 83,
+        "downloads": 97,
         "likes": 2
       }
     },
@@ -30024,7 +30024,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 646,
+        "downloads": 663,
         "likes": 10
       }
     },
@@ -30052,7 +30052,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3000,
+        "downloads": 2841,
         "likes": 200
       }
     },
@@ -30084,7 +30084,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 92,
+        "downloads": 93,
         "likes": 3
       }
     },
@@ -30115,7 +30115,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 109,
+        "downloads": 118,
         "likes": 2
       }
     },
@@ -30147,7 +30147,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 91,
+        "downloads": 94,
         "likes": 1
       }
     },
@@ -30175,7 +30175,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 352,
+        "downloads": 349,
         "likes": 11
       }
     },
@@ -30205,7 +30205,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 834,
+        "downloads": 843,
         "likes": 30
       }
     },
@@ -30237,7 +30237,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 94,
+        "downloads": 97,
         "likes": 1
       }
     },
@@ -30268,7 +30268,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 95,
+        "downloads": 102,
         "likes": 3
       }
     },
@@ -30300,7 +30300,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 98,
+        "downloads": 102,
         "likes": 2
       }
     },
@@ -30328,7 +30328,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2845,
+        "downloads": 2974,
         "likes": 8
       }
     },
@@ -30359,7 +30359,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 5527,
+        "downloads": 5512,
         "likes": 90
       }
     },
@@ -30421,7 +30421,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 109,
+        "downloads": 114,
         "likes": 2
       }
     },
@@ -30452,7 +30452,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 121,
+        "downloads": 130,
         "likes": 6
       }
     },
@@ -30484,7 +30484,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 96,
+        "downloads": 94,
         "likes": 6
       }
     },
@@ -30512,7 +30512,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 441,
+        "downloads": 433,
         "likes": 15
       }
     },
@@ -30573,7 +30573,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 93218,
+        "downloads": 91393,
         "likes": 584
       }
     },
@@ -30604,7 +30604,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 491,
+        "downloads": 477,
         "likes": 33
       }
     },
@@ -30631,7 +30631,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 7477,
+        "downloads": 5768,
         "likes": 10
       }
     },
@@ -30665,7 +30665,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 184,
+        "downloads": 189,
         "likes": 52
       }
     },
@@ -30695,7 +30695,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 345,
+        "downloads": 362,
         "likes": 23
       }
     },
@@ -30722,7 +30722,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 346,
+        "downloads": 351,
         "likes": 292
       }
     },
@@ -30750,7 +30750,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2771,
+        "downloads": 2818,
         "likes": 532
       }
     },
@@ -30779,7 +30779,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 165,
+        "downloads": 216,
         "likes": 32
       }
     },
@@ -30844,7 +30844,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 299,
+        "downloads": 369,
         "likes": 93
       }
     },
@@ -30873,7 +30873,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 97,
+        "downloads": 134,
         "likes": 22
       }
     },
@@ -30904,7 +30904,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1494,
+        "downloads": 1602,
         "likes": 317
       }
     },
@@ -30936,8 +30936,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 593924,
-        "likes": 1896
+        "downloads": 618356,
+        "likes": 1895
       }
     },
     {
@@ -30969,8 +30969,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 196410,
-        "likes": 1533
+        "downloads": 199527,
+        "likes": 1539
       }
     },
     {
@@ -30999,7 +30999,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 83793,
+        "downloads": 85458,
         "likes": 165
       }
     },
@@ -31029,8 +31029,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 48623,
-        "likes": 355
+        "downloads": 50999,
+        "likes": 356
       }
     },
     {
@@ -31060,8 +31060,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 7053,
-        "likes": 214
+        "downloads": 6998,
+        "likes": 213
       }
     },
     {
@@ -31093,7 +31093,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 7609,
+        "downloads": 7742,
         "likes": 205
       }
     },
@@ -31151,7 +31151,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 295,
+        "downloads": 298,
         "likes": 357
       }
     },
@@ -31181,7 +31181,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3374,
+        "downloads": 2961,
         "likes": 762
       }
     },
@@ -31209,8 +31209,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2121,
-        "likes": 425
+        "downloads": 2335,
+        "likes": 424
       }
     },
     {
@@ -31237,7 +31237,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1040,
+        "downloads": 1045,
         "likes": 70
       }
     },
@@ -31277,7 +31277,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 479691,
+        "downloads": 448954,
         "likes": 645
       }
     },
@@ -31330,7 +31330,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 18042,
+        "downloads": 18054,
         "likes": 2382
       }
     },
@@ -31362,8 +31362,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2106,
-        "likes": 692
+        "downloads": 2145,
+        "likes": 694
       }
     },
     {
@@ -31418,7 +31418,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2064,
+        "downloads": 2134,
         "likes": 183
       }
     },
@@ -31444,7 +31444,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 368,
+        "downloads": 384,
         "likes": 364
       }
     },
@@ -31470,7 +31470,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 151,
+        "downloads": 154,
         "likes": 57
       }
     },
@@ -31504,8 +31504,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 4615,
-        "likes": 398
+        "downloads": 4547,
+        "likes": 397
       }
     },
     {
@@ -31540,8 +31540,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1751,
-        "likes": 276
+        "downloads": 1769,
+        "likes": 274
       }
     },
     {
@@ -31575,7 +31575,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 505,
+        "downloads": 507,
         "likes": 331
       }
     },
@@ -31608,7 +31608,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 125,
+        "downloads": 122,
         "likes": 12
       }
     },
@@ -31641,7 +31641,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 140,
+        "downloads": 136,
         "likes": 15
       }
     },
@@ -31726,7 +31726,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 97,
+        "downloads": 112,
         "likes": 0
       }
     },
@@ -31954,7 +31954,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 339,
+        "downloads": 348,
         "likes": 55
       }
     },
@@ -31994,7 +31994,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 558,
+        "downloads": 498,
         "likes": 26
       }
     },
@@ -32029,7 +32029,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 93,
+        "downloads": 77,
         "likes": 31
       }
     },
@@ -32065,7 +32065,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 3225,
+        "downloads": 2869,
         "likes": 24
       }
     },
@@ -32134,7 +32134,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 1670,
+        "downloads": 1821,
         "likes": 30
       }
     },
@@ -32200,8 +32200,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 19295,
-        "likes": 473
+        "downloads": 18762,
+        "likes": 472
       }
     },
     {
@@ -32229,7 +32229,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 12374,
+        "downloads": 12933,
         "likes": 50
       }
     },
@@ -32258,7 +32258,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6383,
+        "downloads": 6068,
         "likes": 15
       }
     },
@@ -32287,7 +32287,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 567,
+        "downloads": 523,
         "likes": 15
       }
     },
@@ -32316,7 +32316,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 434790,
+        "downloads": 427000,
         "likes": 264
       }
     },
@@ -32382,7 +32382,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3682,
+        "downloads": 3740,
         "likes": 298
       }
     },
@@ -32411,7 +32411,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1379,
+        "downloads": 1404,
         "likes": 25
       }
     },
@@ -32477,7 +32477,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 20334,
+        "downloads": 21309,
         "likes": 27
       }
     },
@@ -32543,7 +32543,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 13864,
+        "downloads": 8186,
         "likes": 104
       }
     },
@@ -32572,7 +32572,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 729,
+        "downloads": 791,
         "likes": 15
       }
     },
@@ -32601,7 +32601,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1435831,
+        "downloads": 1440151,
         "likes": 105
       }
     },
@@ -32730,8 +32730,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 8937,
-        "likes": 73
+        "downloads": 9206,
+        "likes": 75
       }
     },
     {
@@ -32760,7 +32760,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 776,
+        "downloads": 747,
         "likes": 6
       }
     },
@@ -32791,8 +32791,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 246591,
-        "likes": 81
+        "downloads": 264258,
+        "likes": 83
       }
     },
     {
@@ -32920,8 +32920,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 10153,
-        "likes": 630
+        "downloads": 10105,
+        "likes": 633
       }
     },
     {
@@ -32950,7 +32950,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1144,
+        "downloads": 1560,
         "likes": 11
       }
     },
@@ -32981,7 +32981,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 213833,
+        "downloads": 209042,
         "likes": 684
       }
     },
@@ -33110,7 +33110,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 6470,
+        "downloads": 7057,
         "likes": 46
       }
     },
@@ -33140,7 +33140,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1327,
+        "downloads": 1695,
         "likes": 6
       }
     },
@@ -33171,8 +33171,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 376518,
-        "likes": 67
+        "downloads": 399322,
+        "likes": 69
       }
     },
     {
@@ -33203,7 +33203,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 3220,
+        "downloads": 3153,
         "likes": 320
       }
     },
@@ -33238,7 +33238,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 498,
+        "downloads": 500,
         "likes": 16
       }
     },
@@ -33273,7 +33273,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 11467,
+        "downloads": 10549,
         "likes": 28
       }
     },
@@ -33308,7 +33308,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 17987,
+        "downloads": 17148,
         "likes": 157
       }
     },
@@ -33343,7 +33343,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 85,
+        "downloads": 91,
         "likes": 14
       }
     },
@@ -33408,7 +33408,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 496,
+        "downloads": 474,
         "likes": 52
       }
     },
@@ -33474,7 +33474,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 218,
+        "downloads": 194,
         "likes": 40
       }
     },
@@ -33499,7 +33499,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 5609,
+        "downloads": 2463,
         "likes": 14
       }
     },
@@ -33564,7 +33564,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 292,
+        "downloads": 291,
         "likes": 16
       }
     },
@@ -33630,7 +33630,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 171,
+        "downloads": 165,
         "likes": 5
       }
     },
@@ -33655,7 +33655,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 2730,
+        "downloads": 3565,
         "likes": 13
       }
     },
@@ -33688,7 +33688,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 13591,
+        "downloads": 13084,
         "likes": 978
       }
     },
@@ -33722,7 +33722,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 2435,
+        "downloads": 2206,
         "likes": 70
       }
     },
@@ -33752,7 +33752,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 153032,
+        "downloads": 150419,
         "likes": 313
       }
     },
@@ -33781,7 +33781,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1868,
+        "downloads": 1810,
         "likes": 25
       }
     },
@@ -33818,8 +33818,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 15335,
-        "likes": 202
+        "downloads": 15629,
+        "likes": 204
       }
     },
     {
@@ -33857,7 +33857,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3254,
+        "downloads": 3126,
         "likes": 23
       }
     },
@@ -33893,8 +33893,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2014,
-        "likes": 13
+        "downloads": 1906,
+        "likes": 14
       }
     },
     {
@@ -33929,7 +33929,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 29200,
+        "downloads": 29403,
         "likes": 626
       }
     },
@@ -33966,7 +33966,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3790,
+        "downloads": 3644,
         "likes": 29
       }
     },
@@ -34001,8 +34001,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3135,
-        "likes": 30
+        "downloads": 3999,
+        "likes": 31
       }
     },
     {
@@ -34036,8 +34036,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 7055,
-        "likes": 553
+        "downloads": 6958,
+        "likes": 552
       }
     },
     {
@@ -34073,7 +34073,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 1415,
+        "downloads": 1320,
         "likes": 28
       }
     },
@@ -34108,8 +34108,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6,
-        "likes": 142
+        "downloads": 2967,
+        "likes": 339
       }
     },
     {
@@ -34146,8 +34146,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2,
-        "likes": 11
+        "downloads": 2373,
+        "likes": 34
       }
     },
     {
@@ -34178,8 +34178,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 118687,
-        "likes": 1899
+        "downloads": 100493,
+        "likes": 1902
       }
     },
     {
@@ -34213,8 +34213,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 552678,
-        "likes": 4839
+        "downloads": 530740,
+        "likes": 4885
       }
     },
     {
@@ -34244,8 +34244,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 14564,
-        "likes": 696
+        "downloads": 15945,
+        "likes": 701
       }
     },
     {
@@ -34277,8 +34277,8 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 220708,
-        "likes": 762
+        "downloads": 207596,
+        "likes": 763
       }
     },
     {
@@ -34308,7 +34308,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 5479,
+        "downloads": 5436,
         "likes": 28
       }
     },
@@ -34342,7 +34342,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 78119,
+        "downloads": 60890,
         "likes": 106
       }
     },
@@ -34375,7 +34375,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 94006,
+        "downloads": 76353,
         "likes": 427
       }
     },
@@ -34409,7 +34409,7 @@
         ],
         "license": "apache-2.0",
         "last_modified": null,
-        "downloads": 73067,
+        "downloads": 55585,
         "likes": 99
       }
     },
@@ -34440,7 +34440,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 12362,
+        "downloads": 12203,
         "likes": 488
       }
     },
@@ -34470,7 +34470,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1563,
+        "downloads": 1575,
         "likes": 38
       }
     },
@@ -34501,7 +34501,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 22248,
+        "downloads": 21190,
         "likes": 111
       }
     },
@@ -34536,7 +34536,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2391,
+        "downloads": 2274,
         "likes": 68
       }
     },
@@ -34572,8 +34572,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 33079,
-        "likes": 790
+        "downloads": 33237,
+        "likes": 789
       }
     },
     {
@@ -34606,7 +34606,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 202610,
+        "downloads": 198601,
         "likes": 1406
       }
     },
@@ -34639,8 +34639,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 156214,
-        "likes": 646
+        "downloads": 129292,
+        "likes": 647
       }
     },
     {
@@ -34670,7 +34670,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1832,
+        "downloads": 1793,
         "likes": 47
       }
     },
@@ -34706,7 +34706,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 13754,
+        "downloads": 13019,
         "likes": 82
       }
     },
@@ -34737,7 +34737,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 855,
+        "downloads": 884,
         "likes": 61
       }
     },
@@ -34773,7 +34773,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1154,
+        "downloads": 1129,
         "likes": 78
       }
     },
@@ -34808,7 +34808,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 16503,
+        "downloads": 16156,
         "likes": 728
       }
     },
@@ -34843,7 +34843,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 741,
+        "downloads": 802,
         "likes": 43
       }
     },
@@ -34877,8 +34877,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 12030,
-        "likes": 1231
+        "downloads": 11807,
+        "likes": 1230
       }
     },
     {
@@ -34911,7 +34911,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1567,
+        "downloads": 1565,
         "likes": 97
       }
     },
@@ -34943,7 +34943,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 6553,
+        "downloads": 6767,
         "likes": 399
       }
     },
@@ -34976,7 +34976,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2767,
+        "downloads": 2889,
         "likes": 32
       }
     },
@@ -35009,8 +35009,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 79062,
-        "likes": 635
+        "downloads": 77824,
+        "likes": 633
       }
     },
     {
@@ -35043,8 +35043,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 33198,
-        "likes": 1957
+        "downloads": 32576,
+        "likes": 1958
       }
     },
     {
@@ -35078,8 +35078,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 10142,
-        "likes": 126
+        "downloads": 9756,
+        "likes": 124
       }
     },
     {
@@ -35112,8 +35112,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 588537,
-        "likes": 1865
+        "downloads": 560274,
+        "likes": 1864
       }
     },
     {
@@ -35145,8 +35145,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 111120,
-        "likes": 2017
+        "downloads": 103122,
+        "likes": 2016
       }
     },
     {
@@ -35179,8 +35179,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 23655,
-        "likes": 180
+        "downloads": 21894,
+        "likes": 179
       }
     },
     {
@@ -35212,8 +35212,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 86060,
-        "likes": 1850
+        "downloads": 78747,
+        "likes": 1851
       }
     },
     {
@@ -35247,7 +35247,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 18142,
+        "downloads": 17054,
         "likes": 121
       }
     },
@@ -35281,8 +35281,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 693201,
-        "likes": 5107
+        "downloads": 738342,
+        "likes": 5105
       }
     },
     {
@@ -35317,7 +35317,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 37659,
+        "downloads": 37136,
         "likes": 271
       }
     },
@@ -35352,8 +35352,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 670071,
-        "likes": 2667
+        "downloads": 677020,
+        "likes": 2670
       }
     },
     {
@@ -35384,8 +35384,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 11589,
-        "likes": 73
+        "downloads": 11223,
+        "likes": 74
       }
     },
     {
@@ -35420,7 +35420,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2761530,
+        "downloads": 2534132,
         "likes": 3346
       }
     },
@@ -35452,7 +35452,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 68671,
+        "downloads": 69089,
         "likes": 96
       }
     },
@@ -35485,8 +35485,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 328,
-        "likes": 666
+        "downloads": 9103,
+        "likes": 832
       }
     },
     {
@@ -35517,8 +35517,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 126,
-        "likes": 53
+        "downloads": 5262,
+        "likes": 60
       }
     },
     {
@@ -35550,8 +35550,8 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 345,
-        "likes": 5
+        "downloads": 2709,
+        "likes": 19
       }
     },
     {
@@ -35582,7 +35582,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 17592,
+        "downloads": 17116,
         "likes": 389
       }
     },
@@ -35612,8 +35612,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 28020,
-        "likes": 1103
+        "downloads": 27192,
+        "likes": 1100
       }
     },
     {
@@ -35653,8 +35653,8 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 1901859,
-        "likes": 2258
+        "downloads": 1710052,
+        "likes": 2257
       }
     },
     {
@@ -35689,7 +35689,7 @@
         "license": "mit",
         "last_modified": null,
         "downloads": 1658,
-        "likes": 355
+        "likes": 354
       }
     },
     {
@@ -35720,7 +35720,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 4687,
+        "downloads": 4501,
         "likes": 197
       }
     },
@@ -35752,7 +35752,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 4131,
+        "downloads": 3975,
         "likes": 93
       }
     },
@@ -35783,7 +35783,7 @@
         ],
         "license": "mit",
         "last_modified": null,
-        "downloads": 2601,
+        "downloads": 2542,
         "likes": 118
       }
     },
@@ -35813,7 +35813,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 326,
+        "downloads": 330,
         "likes": 35
       }
     },
@@ -35843,7 +35843,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 262,
+        "downloads": 263,
         "likes": 123
       }
     },
@@ -35873,7 +35873,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 262,
+        "downloads": 260,
         "likes": 17
       }
     },
@@ -35907,7 +35907,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3837,
+        "downloads": 3651,
         "likes": 146
       }
     },
@@ -35939,7 +35939,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 28293,
+        "downloads": 28186,
         "likes": 724
       }
     },
@@ -35971,7 +35971,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 12820,
+        "downloads": 12802,
         "likes": 202
       }
     },
@@ -36005,7 +36005,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 922,
+        "downloads": 906,
         "likes": 14
       }
     },
@@ -36040,7 +36040,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6807,
+        "downloads": 6818,
         "likes": 25
       }
     },
@@ -36096,7 +36096,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 1561,
+        "downloads": 1560,
         "likes": 126
       }
     },
@@ -36118,7 +36118,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 416,
+        "downloads": 423,
         "likes": 18
       }
     },
@@ -36142,7 +36142,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 10516,
+        "downloads": 10446,
         "likes": 17
       }
     },
@@ -36175,7 +36175,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 10341,
+        "downloads": 10240,
         "likes": 269
       }
     },
@@ -36203,7 +36203,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2027,
+        "downloads": 2037,
         "likes": 22
       }
     },
@@ -36233,7 +36233,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 6869,
+        "downloads": 7895,
         "likes": 10
       }
     },
@@ -36261,7 +36261,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 1660,
+        "downloads": 1607,
         "likes": 14
       }
     },
@@ -36291,7 +36291,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 3573,
+        "downloads": 3611,
         "likes": 11
       }
     },
@@ -36320,7 +36320,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 918,
+        "downloads": 911,
         "likes": 18
       }
     },
@@ -36350,7 +36350,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 4698,
+        "downloads": 5801,
         "likes": 20
       }
     },
@@ -36379,7 +36379,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 785,
+        "downloads": 780,
         "likes": 17
       }
     },
@@ -36409,7 +36409,7 @@
         ],
         "license": "other",
         "last_modified": null,
-        "downloads": 2271,
+        "downloads": 2256,
         "likes": 13
       }
     },
@@ -36439,7 +36439,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 337,
+        "downloads": 353,
         "likes": 35
       }
     },
@@ -36469,7 +36469,7 @@
         ],
         "license": null,
         "last_modified": null,
-        "downloads": 255,
+        "downloads": 258,
         "likes": 6
       }
     }

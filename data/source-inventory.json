@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "e3d79afc035a0e3361e7052020103c12b7655736fdc40d1d1eca0d7c82a75be6",
+      "snapshot_sha256": "b55549a4dd700a312f220362330600388ece2bd322565b3594045860cf579f35",
       "snapshot_record_count": 330
     },
     {
@@ -52,9 +52,9 @@
       "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json",
       "snapshot_status": "current",
-      "snapshot_sha256": "9bb36f57e3775fb7b8233b74c765e58b8f1b512320e87b12a4bcfba9295546a1",
-      "snapshot_record_count": 2408,
-      "last_successful_retrieval": "2026-12-24T09:00:36+00:00"
+      "snapshot_sha256": "77022850d85539b7851a932b2ab21cd3314c46b66d828898d97435d34552d460",
+      "snapshot_record_count": 2409,
+      "last_successful_retrieval": "2026-12-25T15:50:29+00:00"
     },
     {
       "id": "openrouter",
@@ -74,9 +74,9 @@
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
-      "snapshot_record_count": 489,
-      "last_successful_retrieval": "2026-12-25T06:31:54+00:00"
+      "snapshot_sha256": "78b8b818190f42f3f4b36b85f34a761465666d2c75f5f26a19e5eb53cc86c2ac",
+      "snapshot_record_count": 490,
+      "last_successful_retrieval": "2026-12-25T15:50:30+00:00"
     },
     {
       "id": "litellm",
@@ -133,9 +133,9 @@
   ],
   "route_record_counts": {
     "models.dev_allowlisted_observations": 410,
-    "models.dev_exact_id_fallback_candidates": 740,
+    "models.dev_exact_id_fallback_candidates": 741,
     "models.dev_route_limit_caps": 19,
-    "openrouter": 489,
+    "openrouter": 490,
     "litellm": 7774
   },
   "artifact_record_counts": {

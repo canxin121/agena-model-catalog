@@ -3,9 +3,9 @@
   "source": {
     "id": "openrouter",
     "status": "current",
-    "sha256": "1391cbf35e5d18fd70ea39488fb60545e214995291953504016f01219e91f8bb",
-    "record_count": 490,
-    "retrieved_at": "2026-12-26T02:27:07+00:00"
+    "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
+    "record_count": 491,
+    "retrieved_at": "2026-12-26T11:07:40+00:00"
   },
   "scope": "openrouter_api_route",
   "records": [
@@ -23003,8 +23003,8 @@
         "context_length_tokens": 262144,
         "max_input_tokens": null,
         "max_output_tokens": 16384,
-        "input_usd_per_million_tokens": "0.089",
-        "output_usd_per_million_tokens": "0.148",
+        "input_usd_per_million_tokens": "0.069",
+        "output_usd_per_million_tokens": "0.116",
         "supports_verbosity": null,
         "supported_parameters": [
           "frequency_penalty",
@@ -23052,9 +23052,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000089",
-          "completion": "0.000000148",
-          "input_cache_read": "0.000000044"
+          "prompt": "0.000000069",
+          "completion": "0.000000116",
+          "input_cache_read": "0.000000034"
         },
         "top_provider": {
           "context_length": 262144,
@@ -61303,6 +61303,132 @@
           "tool_choice",
           "tools",
           "top_k",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/tencent/hy4.1-flash-20261224/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [
+            {
+              "arena": "models",
+              "category": "gamedev",
+              "elo": 1213,
+              "win_rate": 42.3,
+              "rank": 45
+            }
+          ]
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": true,
+          "supported_efforts": [
+            "high",
+            "none"
+          ],
+          "default_effort": "high"
+        }
+      }
+    },
+    {
+      "route_id": "tencent/hy4.1-flash:tee",
+      "scope": "openrouter_api_route",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 50,
+        "limits": 90,
+        "capabilities": 90,
+        "semantics": 90,
+        "pricing": 90
+      },
+      "fields": {
+        "context_length_tokens": 1048576,
+        "max_input_tokens": null,
+        "max_output_tokens": 65536,
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.6",
+        "supports_verbosity": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ]
+      },
+      "raw": {
+        "id": "tencent/hy4.1-flash:tee",
+        "canonical_slug": "tencent/hy4.1-flash-20261224",
+        "hugging_face_id": "tencent/Hy4.1-flash",
+        "is_open_weight": true,
+        "name": "Tencent: Hy4.1 flash (TEE)",
+        "created": 1798084902,
+        "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000015"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 65536,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
           "top_p"
         ],
         "default_parameters": {},

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "91f89ce477d53dfd51344838be22d57b0afc7003384b286ce42c6d90dbea086b",
+    "sha256": "bb9dd063e4201f746a4387378311b62b916efa4bc0440358528095f7f7a3e0a9",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2783,9 +2783,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.8,
-          "output": 2.4,
-          "cache_read": 0.045
+          "input": 1.3,
+          "output": 2.6,
+          "cache_read": 0.1
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813"
       }
@@ -8441,9 +8441,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.55,
+          "input": 0.5625,
           "output": 1.8,
-          "cache_read": 0.1
+          "cache_read": 0.105
         },
         "canonical_model_id": "zhipuai/glm-5.2"
       }
@@ -8635,9 +8635,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 0.8,
-          "cache_read": 0.03
+          "input": 0.0774,
+          "output": 1.554,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -21897,8 +21897,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.17,
-          "output": 0.34
+          "input": 0.12,
+          "output": 0.24
         },
         "canonical_model_id": "alibaba/qwen3-14b"
       }
@@ -23595,8 +23595,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.32,
-          "output": 3.2
+          "input": 0.45,
+          "output": 3.2,
+          "cache_read": 0.1
         },
         "canonical_model_id": "alibaba/qwen3.6-27b"
       }

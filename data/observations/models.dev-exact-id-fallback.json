@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "bb9dd063e4201f746a4387378311b62b916efa4bc0440358528095f7f7a3e0a9",
+    "sha256": "396d190aa21034d5c368c53b59910c162510b93b9265092b42ccb86d0deef974",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -44258,7 +44258,7 @@
       "raw": {
         "id": "umans-coder",
         "name": "Umans Coder",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -44282,8 +44282,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -44303,7 +44303,7 @@
           "output": 0.6,
           "cache_read": 0.028
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -44329,7 +44329,7 @@
       "raw": {
         "id": "umans-coder",
         "name": "Umans Coder",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -44353,8 +44353,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -44375,7 +44375,7 @@
           "cache_read": 0,
           "cache_write": 0
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -44544,7 +44544,7 @@
       "raw": {
         "id": "umans-flash",
         "name": "Umans Flash",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -44568,8 +44568,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -44581,7 +44581,7 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 262144,
+          "context": 1048576,
           "output": 32768
         },
         "cost": {
@@ -44589,7 +44589,7 @@
           "output": 0.6,
           "cache_read": 0.028
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {
@@ -44615,7 +44615,7 @@
       "raw": {
         "id": "umans-flash",
         "name": "Umans Flash",
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
         "family": "deepseek-flash",
         "attachment": true,
         "reasoning": true,
@@ -44639,8 +44639,8 @@
         "structured_output": true,
         "temperature": true,
         "knowledge": "2025-05",
-        "release_date": "2026-10-17",
-        "last_updated": "2026-10-17",
+        "release_date": "2026-12-14",
+        "last_updated": "2026-12-14",
         "modalities": {
           "input": [
             "text",
@@ -44652,7 +44652,7 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 262144,
+          "context": 1048576,
           "output": 32768
         },
         "cost": {
@@ -44661,7 +44661,7 @@
           "cache_read": 0,
           "cache_write": 0
         },
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
     {

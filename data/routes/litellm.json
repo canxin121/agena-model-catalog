@@ -3,9 +3,9 @@
   "source": {
     "id": "litellm",
     "status": "current",
-    "sha256": "50ce0cc916f76939847f4d8bea15fa6d15ccce9d5d9fce0a90b1bd02367fbfbd",
-    "record_count": 7918,
-    "retrieved_at": "2026-12-25T21:23:28+00:00"
+    "sha256": "c1f83d219c606758da6660773ed40493aa3568111a9d00deceab9175695c5e93",
+    "record_count": 7919,
+    "retrieved_at": "2026-12-26T22:06:45+00:00"
   },
   "scope": "provider_route_reference",
   "records": [
@@ -117443,7 +117443,7 @@
         "max_output_tokens": 131072,
         "input_usd_per_million_tokens": "1.4",
         "output_usd_per_million_tokens": "4.4",
-        "cache_read_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": "0.26",
         "cache_write_usd_per_million_tokens": null,
         "source_url": "https://empiriolabs.ai/models/glm-5-2"
       },
@@ -117454,6 +117454,7 @@
         "max_output_tokens": 131072,
         "input_cost_per_token": 1.4e-06,
         "output_cost_per_token": 4.4e-06,
+        "cache_read_input_token_cost": 2.6e-07,
         "supports_system_messages": true,
         "supports_reasoning": true,
         "supports_web_search": true,
@@ -117462,6 +117463,7 @@
           "search_context_size_medium": 0.033,
           "search_context_size_high": 0.033
         },
+        "supports_prompt_caching": true,
         "supports_function_calling": true,
         "supports_response_schema": true,
         "source": "https://empiriolabs.ai/models/glm-5-2"
@@ -117605,7 +117607,7 @@
         "max_output_tokens": 131072,
         "input_usd_per_million_tokens": "0.075",
         "output_usd_per_million_tokens": "0.25",
-        "cache_read_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": "0.0675",
         "cache_write_usd_per_million_tokens": null,
         "source_url": "https://empiriolabs.ai/models/glm-5-3-flash"
       },
@@ -117616,6 +117618,7 @@
         "max_output_tokens": 131072,
         "input_cost_per_token": 7.5e-08,
         "output_cost_per_token": 2.5e-07,
+        "cache_read_input_token_cost": 6.75e-08,
         "supports_system_messages": true,
         "supports_vision": true,
         "supports_reasoning": true,
@@ -117625,6 +117628,7 @@
           "search_context_size_medium": 0.033,
           "search_context_size_high": 0.033
         },
+        "supports_prompt_caching": true,
         "supports_function_calling": true,
         "supports_response_schema": true,
         "source": "https://empiriolabs.ai/models/glm-5-3-flash"
@@ -117723,7 +117727,7 @@
         "max_output_tokens": 131072,
         "input_usd_per_million_tokens": "0.95",
         "output_usd_per_million_tokens": "4",
-        "cache_read_usd_per_million_tokens": "0.22",
+        "cache_read_usd_per_million_tokens": "0.19",
         "cache_write_usd_per_million_tokens": null,
         "source_url": "https://empiriolabs.ai/models/kimi-k2-7-code"
       },
@@ -117734,15 +117738,15 @@
         "max_output_tokens": 131072,
         "input_cost_per_token": 9.5e-07,
         "output_cost_per_token": 4e-06,
-        "cache_read_input_token_cost": 2.2e-07,
+        "cache_read_input_token_cost": 1.9e-07,
         "supports_system_messages": true,
         "supports_vision": true,
         "supports_reasoning": true,
         "supports_web_search": true,
         "search_context_cost_per_query": {
-          "search_context_size_low": 0.015,
-          "search_context_size_medium": 0.015,
-          "search_context_size_high": 0.015
+          "search_context_size_low": 0.013,
+          "search_context_size_medium": 0.013,
+          "search_context_size_high": 0.013
         },
         "supports_prompt_caching": true,
         "supports_function_calling": true,
@@ -118431,6 +118435,11 @@
         "supports_vision": true,
         "supports_reasoning": true,
         "supports_web_search": true,
+        "search_context_cost_per_query": {
+          "search_context_size_low": 0.00825,
+          "search_context_size_medium": 0.00825,
+          "search_context_size_high": 0.00825
+        },
         "supports_prompt_caching": true,
         "supports_function_calling": true,
         "supports_response_schema": true,
@@ -118469,6 +118478,11 @@
         "supports_vision": true,
         "supports_reasoning": true,
         "supports_web_search": true,
+        "search_context_cost_per_query": {
+          "search_context_size_low": 0.00825,
+          "search_context_size_medium": 0.00825,
+          "search_context_size_high": 0.00825
+        },
         "supports_prompt_caching": true,
         "supports_function_calling": true,
         "supports_response_schema": true,
@@ -118507,6 +118521,11 @@
         "supports_vision": true,
         "supports_reasoning": true,
         "supports_web_search": true,
+        "search_context_cost_per_query": {
+          "search_context_size_low": 0.00825,
+          "search_context_size_medium": 0.00825,
+          "search_context_size_high": 0.00825
+        },
         "supports_prompt_caching": true,
         "supports_function_calling": true,
         "supports_response_schema": true,
@@ -186034,6 +186053,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-omni-flash"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "deprecation_date": "2026-12-10",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "input_cost_per_audio_token": 1.5e-06,
@@ -186084,7 +186104,7 @@
           "supports_function_call_id": true,
           "supports_integer_enums": true,
           "supports_media_in_tool_response": null,
-          "supports_part_media_resolution": null,
+          "supports_part_media_resolution": false,
           "supports_penalty_parameters": false,
           "supports_response_json_schema": true,
           "uses_thinking_level": true
@@ -186114,6 +186134,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "input_cost_per_image_token": 1.5e-06,
         "input_cost_per_token": 1.5e-06,
         "cache_read_input_token_cost_batches": 0.0,
@@ -186162,7 +186183,7 @@
           "supports_function_call_id": true,
           "supports_integer_enums": true,
           "supports_media_in_tool_response": null,
-          "supports_part_media_resolution": null,
+          "supports_part_media_resolution": false,
           "supports_penalty_parameters": false,
           "supports_response_json_schema": true,
           "uses_thinking_level": true
@@ -186192,6 +186213,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "input_cost_per_audio_token": 1.5e-06,
         "input_cost_per_token": 1.5e-06,
         "input_cost_per_audio_token_batches": 7.5e-07,
@@ -186242,7 +186264,7 @@
           "supports_function_call_id": true,
           "supports_integer_enums": true,
           "supports_media_in_tool_response": null,
-          "supports_part_media_resolution": null,
+          "supports_part_media_resolution": false,
           "supports_penalty_parameters": false,
           "supports_response_json_schema": true,
           "uses_thinking_level": true
@@ -186919,6 +186941,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "input_cost_per_token": 0,
         "litellm_provider": "gemini",
         "max_input_tokens": 131072,
@@ -186963,6 +186986,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "input_cost_per_token": 0,
         "litellm_provider": "gemini",
         "max_input_tokens": 131072,
@@ -187008,6 +187032,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "input_cost_per_token": 0,
         "litellm_provider": "gemini",
         "max_input_tokens": 131072,
@@ -187140,6 +187165,7 @@
         "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "raw": {
+        "supports_part_media_resolution": false,
         "input_cost_per_token": 0.0,
         "litellm_provider": "gemini",
         "max_input_tokens": 1048576,
@@ -220457,6 +220483,42 @@
       }
     },
     {
+      "route_id": "lyceum/z-ai/glm-5.4",
+      "provider": "lyceum",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "glm-5.4",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_usd_per_million_tokens": "1.4",
+        "output_usd_per_million_tokens": "4.4",
+        "cache_read_usd_per_million_tokens": "0.3",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://lyceum.technology/models/"
+      },
+      "raw": {
+        "cache_read_input_token_cost": 3e-07,
+        "input_cost_per_token": 1.4e-06,
+        "litellm_provider": "lyceum",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "mode": "chat",
+        "output_cost_per_token": 4.4e-06,
+        "source": "https://lyceum.technology/models/",
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+      }
+    },
+    {
       "route_id": "max-x-max/50-steps/stability.stable-diffusion-xl-v0",
       "provider": "bedrock",
       "scope": "provider_route_reference",
@@ -224079,12 +224141,19 @@
         "mode": "chat",
         "output_cost_per_token": 4.4e-06,
         "output_cost_per_token_batches": 2.2e-06,
+        "reasoning_effort_levels": [
+          "low",
+          "high",
+          "max"
+        ],
         "source": "https://docs.mistral.ai/models/zai-glm-5-3",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
         "supports_logprobs": true,
         "supports_prompt_caching": true,
-        "supports_response_schema": true
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true
       }
     },
     {
@@ -239881,7 +239950,7 @@
         "pricing": 40
       },
       "fields": {
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "input_usd_per_million_tokens": "0.4",
         "output_usd_per_million_tokens": "1.2",
@@ -239893,7 +239962,7 @@
         "cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 4e-07,
         "litellm_provider": "oathbreaker",
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "mode": "chat",
         "output_cost_per_token": 1.2e-06,
@@ -239925,7 +239994,7 @@
         "pricing": 40
       },
       "fields": {
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "input_usd_per_million_tokens": "0.4",
         "output_usd_per_million_tokens": "1.2",
@@ -239937,7 +240006,7 @@
         "cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 4e-07,
         "litellm_provider": "oathbreaker",
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "mode": "chat",
         "output_cost_per_token": 1.2e-06,
@@ -239969,7 +240038,7 @@
         "pricing": 40
       },
       "fields": {
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "input_usd_per_million_tokens": "0.5",
         "output_usd_per_million_tokens": "1.5",
@@ -239981,7 +240050,7 @@
         "cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 5e-07,
         "litellm_provider": "oathbreaker",
-        "max_input_tokens": 524288,
+        "max_input_tokens": 1048576,
         "max_output_tokens": 32768,
         "mode": "chat",
         "output_cost_per_token": 1.5e-06,
@@ -241396,6 +241465,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 3e-06,
         "litellm_provider": "oci",
         "max_input_tokens": 131072,
@@ -241428,6 +241500,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 5e-06,
         "litellm_provider": "oci",
         "max_input_tokens": 131072,
@@ -241460,6 +241535,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 3e-07,
         "litellm_provider": "oci",
         "max_input_tokens": 131072,
@@ -241492,6 +241570,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 6e-07,
         "litellm_provider": "oci",
         "max_input_tokens": 131072,
@@ -241524,6 +241605,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 3e-06,
         "litellm_provider": "oci",
         "max_input_tokens": 128000,
@@ -241556,6 +241640,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 5e-06,
         "litellm_provider": "oci",
         "max_input_tokens": 131072,
@@ -241587,6 +241674,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 5e-06,
         "litellm_provider": "oci",
         "token_count_tool_template": "grok-4.1",
@@ -241830,6 +241920,9 @@
         "source_url": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
       },
       "raw": {
+        "deprecation_date": "2026-08-15",
+        "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+        "successor_model": "oci/xai.grok-4.3",
         "input_cost_per_token": 5e-06,
         "litellm_provider": "oci",
         "max_input_tokens": 131072,
@@ -250730,6 +250823,7 @@
         "supports_reasoning": true,
         "reasoning_effort_levels": [
           "low",
+          "medium",
           "high",
           "max"
         ],
@@ -251028,6 +251122,7 @@
         "supports_reasoning": true,
         "reasoning_effort_levels": [
           "low",
+          "medium",
           "high",
           "max"
         ],
@@ -251166,6 +251261,7 @@
         "supports_reasoning": true,
         "reasoning_effort_levels": [
           "low",
+          "medium",
           "high",
           "max"
         ],
@@ -251500,6 +251596,8 @@
         "supports_reasoning": true,
         "reasoning_effort_levels": [
           "none",
+          "low",
+          "medium",
           "high"
         ],
         "supports_vision": true,
@@ -251544,6 +251642,8 @@
         "supports_reasoning": true,
         "reasoning_effort_levels": [
           "none",
+          "low",
+          "medium",
           "high"
         ],
         "supports_response_schema": true,
@@ -251708,6 +251808,9 @@
         "supports_function_calling": true,
         "supports_reasoning": true,
         "reasoning_effort_levels": [
+          "low",
+          "medium",
+          "high",
           "max"
         ],
         "supports_response_schema": true,
@@ -251756,6 +251859,7 @@
         "supports_reasoning": true,
         "reasoning_effort_levels": [
           "low",
+          "medium",
           "high",
           "max"
         ],
@@ -283141,7 +283245,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283149,6 +283253,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -283181,7 +283286,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283189,6 +283294,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -283224,7 +283330,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283232,6 +283338,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -283267,7 +283374,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283275,6 +283382,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -283307,7 +283415,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283315,6 +283423,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -283350,7 +283459,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283358,6 +283467,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -283393,7 +283503,7 @@
       "fields": {
         "max_input_tokens": null,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": null,
+        "input_usd_per_million_tokens": "4",
         "output_usd_per_million_tokens": null,
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
@@ -283401,6 +283511,7 @@
       },
       "raw": {
         "input_cost_per_second": 3.333e-05,
+        "input_cost_per_token": 4e-06,
         "litellm_provider": "soniox",
         "metadata": {
           "calculation": "$0.12/3600 seconds = $0.00003333 per second",

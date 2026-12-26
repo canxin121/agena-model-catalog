@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "bb9dd063e4201f746a4387378311b62b916efa4bc0440358528095f7f7a3e0a9",
+      "snapshot_sha256": "396d190aa21034d5c368c53b59910c162510b93b9265092b42ccb86d0deef974",
       "snapshot_record_count": 330
     },
     {
@@ -94,9 +94,9 @@
       "published_snapshot": "data/routes/litellm.json",
       "selection": "route-level price and limit cross-check; no global fallback without explicit route mapping",
       "snapshot_status": "current",
-      "snapshot_sha256": "50ce0cc916f76939847f4d8bea15fa6d15ccce9d5d9fce0a90b1bd02367fbfbd",
-      "snapshot_record_count": 7918,
-      "last_successful_retrieval": "2026-12-25T21:23:28+00:00"
+      "snapshot_sha256": "c1f83d219c606758da6660773ed40493aa3568111a9d00deceab9175695c5e93",
+      "snapshot_record_count": 7919,
+      "last_successful_retrieval": "2026-12-26T22:06:45+00:00"
     },
     {
       "id": "codex-client",
@@ -136,7 +136,7 @@
     "models.dev_exact_id_fallback_candidates": 742,
     "models.dev_route_limit_caps": 19,
     "openrouter": 493,
-    "litellm": 7918
+    "litellm": 7919
   },
   "artifact_record_counts": {
     "huggingface": 1030

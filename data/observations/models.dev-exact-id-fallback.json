@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "e2376d8ca76876d873aef73a6eeb9e7adaffb87709353e66d3d5e71b13a252da",
+    "sha256": "9efb2713961bb2bdb0518fffff9b83346702c1f1fb14825301650b44b399e618",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -32655,7 +32655,7 @@
         "name": "Nemotron 3 Super 120B A12B",
         "description": "Nemotron middle tier for collaborative agents and high-volume reasoning workloads",
         "family": "nemotron-super",
-        "attachment": false,
+        "attachment": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -32674,6 +32674,7 @@
         "last_updated": "2026-03-11",
         "modalities": {
           "input": [
+            "pdf",
             "text"
           ],
           "output": [
@@ -33006,7 +33007,7 @@
         "name": "Nemotron 3 Ultra 550B A55B",
         "description": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy",
         "family": "nemotron-ultra",
-        "attachment": false,
+        "attachment": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -33025,6 +33026,7 @@
         "last_updated": "2026-06-04",
         "modalities": {
           "input": [
+            "pdf",
             "text"
           ],
           "output": [

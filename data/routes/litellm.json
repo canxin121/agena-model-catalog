@@ -3,9 +3,9 @@
   "source": {
     "id": "litellm",
     "status": "current",
-    "sha256": "c1f83d219c606758da6660773ed40493aa3568111a9d00deceab9175695c5e93",
-    "record_count": 7919,
-    "retrieved_at": "2026-12-26T22:06:45+00:00"
+    "sha256": "6036a2ae50374953462680cedfa414a172b7448e22923017cadec1ee62b724c3",
+    "record_count": 7932,
+    "retrieved_at": "2026-12-27T22:29:14+00:00"
   },
   "scope": "provider_route_reference",
   "records": [
@@ -4716,7 +4716,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -4855,7 +4856,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -9399,7 +9401,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -9491,7 +9494,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -40145,7 +40149,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -40239,7 +40244,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -40407,7 +40413,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -40458,7 +40465,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42170,7 +42178,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42264,7 +42273,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42309,7 +42319,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42360,7 +42371,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42460,7 +42472,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42554,7 +42567,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42599,7 +42613,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -42650,7 +42665,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -44556,7 +44572,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -44650,7 +44667,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -44695,7 +44713,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -44746,7 +44765,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -44846,7 +44866,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -44940,7 +44961,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -46568,7 +46590,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -46619,7 +46642,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -46670,7 +46694,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -46770,7 +46795,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -46925,7 +46951,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -47083,7 +47110,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -49195,7 +49223,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -49289,7 +49318,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -50380,7 +50410,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -50474,7 +50505,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -50619,7 +50651,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -50713,7 +50746,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -51307,7 +51341,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -51401,7 +51436,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -51547,7 +51583,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -51641,7 +51678,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53118,7 +53156,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53212,7 +53251,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53315,7 +53355,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53409,7 +53450,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53567,7 +53609,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53661,7 +53704,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53807,7 +53851,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -53901,7 +53946,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -55660,7 +55706,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -55750,7 +55797,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -57585,7 +57633,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -57679,7 +57728,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -57782,7 +57832,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -57876,7 +57927,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -58383,7 +58435,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -58477,7 +58530,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -58522,7 +58576,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -58573,7 +58628,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -59420,7 +59476,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -59514,7 +59571,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -59565,7 +59623,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -61677,7 +61736,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -61771,7 +61831,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -62490,7 +62551,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -62584,7 +62646,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -62885,7 +62948,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -64623,7 +64687,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -64713,7 +64778,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -66580,7 +66646,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -66628,7 +66695,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -66855,7 +66923,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -66903,7 +66972,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -67319,7 +67389,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -67413,7 +67484,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -89886,7 +89958,8 @@
         "supports_prompt_caching": true,
         "supports_response_schema": true,
         "supports_tool_choice": true,
-        "supports_vision": true
+        "supports_vision": true,
+        "supports_video_input": true
       }
     },
     {
@@ -116576,20 +116649,21 @@
       "fields": {
         "max_input_tokens": 512,
         "max_output_tokens": null,
-        "input_usd_per_million_tokens": "100",
+        "input_usd_per_million_tokens": "0.1",
         "output_usd_per_million_tokens": "0",
         "cache_read_usd_per_million_tokens": null,
         "cache_write_usd_per_million_tokens": null,
-        "source_url": null
+        "source_url": "https://web.archive.org/web/20241101/https://cohere.com/pricing"
       },
       "raw": {
-        "input_cost_per_token": 0.0001,
+        "input_cost_per_token": 1e-07,
         "litellm_provider": "cohere",
         "max_input_tokens": 512,
         "mode": "embedding",
         "output_cost_per_token": 0.0,
         "output_vector_size": 384,
-        "supports_embedding_image_input": true
+        "supports_embedding_image_input": true,
+        "source": "https://web.archive.org/web/20241101/https://cohere.com/pricing"
       }
     },
     {
@@ -120978,7 +121052,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -121071,7 +121146,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -123053,7 +123129,8 @@
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-pixtral-large.md",
         "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {
@@ -221495,7 +221572,8 @@
           "code"
         ],
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {
@@ -221538,7 +221616,8 @@
           "code"
         ],
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {
@@ -223616,7 +223695,8 @@
         "source": "https://aws.amazon.com/bedrock/pricing/",
         "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {
@@ -246358,6 +246438,94 @@
       }
     },
     {
+      "route_id": "opencode/gemini-decision-1",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 262144,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 0.0,
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_vision": true,
+        "supports_audio_input": true,
+        "supports_video_input": true,
+        "supports_pdf_input": true,
+        "supported_modalities": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
+      "route_id": "opencode/gemini-decision-2",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 262144,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 0.0,
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_vision": true,
+        "supports_audio_input": true,
+        "supports_video_input": true,
+        "supports_pdf_input": true,
+        "supported_modalities": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
       "route_id": "opencode/gemini-embedding-001",
       "provider": "opencode",
       "scope": "provider_route_reference",
@@ -248009,6 +248177,73 @@
       }
     },
     {
+      "route_id": "opencode/gpt-6-luna-decision",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_usd_per_million_tokens": "0.1",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": "0.01",
+        "cache_write_usd_per_million_tokens": "0.125",
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 0.0,
+        "cache_read_input_token_cost": 1e-08,
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_creation_input_token_cost_above_12hr": 2.5e-07,
+        "tiered_pricing": [
+          {
+            "range": [
+              0,
+              272000
+            ],
+            "input_cost_per_token": 1e-07,
+            "output_cost_per_token": 0.0,
+            "cache_read_input_token_cost": 1e-08,
+            "cache_creation_input_token_cost": 1.25e-07,
+            "cache_creation_input_token_cost_above_12hr": 2.5e-07
+          },
+          {
+            "range": [
+              272000,
+              1050000
+            ],
+            "input_cost_per_token": 2e-07,
+            "output_cost_per_token": 0.0,
+            "cache_read_input_token_cost": 2e-08,
+            "cache_creation_input_token_cost": 2.5e-07,
+            "cache_creation_input_token_cost_above_12hr": 5e-07
+          }
+        ],
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_vision": true,
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
       "route_id": "opencode/gpt-6-sol",
       "provider": "opencode",
       "scope": "provider_route_reference",
@@ -248974,6 +249209,166 @@
         "supports_vision": false,
         "supported_modalities": [
           "text"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
+      "route_id": "opencode/jev-1.13",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 64000,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.042",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 64000,
+        "input_cost_per_token": 4.2e-08,
+        "output_cost_per_token": 0.0,
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_response_schema": true,
+        "supports_vision": true,
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
+      "route_id": "opencode/jev-1.13-free",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 64000,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 64000,
+        "input_cost_per_token": 0.0,
+        "output_cost_per_token": 0.0,
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_response_schema": true,
+        "supports_vision": true,
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
+      "route_id": "opencode/jev-1.14",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 64000,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.042",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 64000,
+        "input_cost_per_token": 4.2e-08,
+        "output_cost_per_token": 0.0,
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_response_schema": true,
+        "supports_vision": true,
+        "supported_modalities": [
+          "text",
+          "image"
+        ],
+        "source": "https://opencode.ai/inference/v1/models"
+      }
+    },
+    {
+      "route_id": "opencode/jev-1.16",
+      "provider": "opencode",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 64000,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.021",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://opencode.ai/inference/v1/models"
+      },
+      "raw": {
+        "litellm_provider": "opencode",
+        "mode": "decisions",
+        "supported_endpoints": [
+          "/v1/decisions",
+          "/v1/systemone"
+        ],
+        "max_input_tokens": 64000,
+        "input_cost_per_token": 2.1e-08,
+        "output_cost_per_token": 0.0,
+        "supports_function_calling": false,
+        "supports_reasoning": false,
+        "supports_response_schema": true,
+        "supports_vision": true,
+        "supported_modalities": [
+          "text",
+          "image"
         ],
         "source": "https://opencode.ai/inference/v1/models"
       }
@@ -254159,7 +254554,7 @@
         "input_usd_per_million_tokens": "1",
         "output_usd_per_million_tokens": "5",
         "cache_read_usd_per_million_tokens": "0.1",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "1.25",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254171,7 +254566,8 @@
         "input_cost_per_token": 1e-06,
         "output_cost_per_token": 5e-06,
         "cache_read_input_token_cost": 1e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 1.25e-06
       }
     },
     {
@@ -254226,7 +254622,7 @@
         "input_usd_per_million_tokens": "5",
         "output_usd_per_million_tokens": "25",
         "cache_read_usd_per_million_tokens": "0.5",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "6.25",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254239,7 +254635,8 @@
         "input_cost_per_token": 5e-06,
         "output_cost_per_token": 2.5e-05,
         "cache_read_input_token_cost": 5e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 6.25e-06
       }
     },
     {
@@ -254258,7 +254655,7 @@
         "input_usd_per_million_tokens": "5",
         "output_usd_per_million_tokens": "25",
         "cache_read_usd_per_million_tokens": "0.5",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "6.25",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254273,7 +254670,8 @@
         "input_cost_per_token": 5e-06,
         "output_cost_per_token": 2.5e-05,
         "cache_read_input_token_cost": 5e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 6.25e-06
       }
     },
     {
@@ -254292,7 +254690,7 @@
         "input_usd_per_million_tokens": "5",
         "output_usd_per_million_tokens": "25",
         "cache_read_usd_per_million_tokens": "0.5",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "6.25",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254306,7 +254704,8 @@
         "input_cost_per_token": 5e-06,
         "output_cost_per_token": 2.5e-05,
         "cache_read_input_token_cost": 5e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 6.25e-06
       }
     },
     {
@@ -254325,7 +254724,7 @@
         "input_usd_per_million_tokens": "5",
         "output_usd_per_million_tokens": "25",
         "cache_read_usd_per_million_tokens": "0.5",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "6.25",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254337,7 +254736,8 @@
         "input_cost_per_token": 5e-06,
         "output_cost_per_token": 2.5e-05,
         "cache_read_input_token_cost": 5e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 6.25e-06
       }
     },
     {
@@ -254356,7 +254756,7 @@
         "input_usd_per_million_tokens": "5",
         "output_usd_per_million_tokens": "25",
         "cache_read_usd_per_million_tokens": "0.5",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "6.25",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254369,7 +254769,8 @@
         "input_cost_per_token": 5e-06,
         "output_cost_per_token": 2.5e-05,
         "cache_read_input_token_cost": 5e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 6.25e-06
       }
     },
     {
@@ -254404,6 +254805,37 @@
       }
     },
     {
+      "route_id": "perplexity/anthropic/claude-opus-5-6",
+      "provider": "perplexity",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "claude-opus-5-6",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "4",
+        "output_usd_per_million_tokens": "20",
+        "cache_read_usd_per_million_tokens": "0.2",
+        "cache_write_usd_per_million_tokens": "5",
+        "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
+      },
+      "raw": {
+        "supports_web_search": true,
+        "supports_function_calling": true,
+        "litellm_provider": "perplexity",
+        "mode": "responses",
+        "input_cost_per_token": 4e-06,
+        "output_cost_per_token": 2e-05,
+        "cache_read_input_token_cost": 2e-07,
+        "cache_creation_input_token_cost": 5e-06,
+        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+      }
+    },
+    {
       "route_id": "perplexity/anthropic/claude-sonnet-4-5",
       "provider": "perplexity",
       "scope": "provider_route_reference",
@@ -254419,7 +254851,7 @@
         "input_usd_per_million_tokens": "3",
         "output_usd_per_million_tokens": "15",
         "cache_read_usd_per_million_tokens": "0.3",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "3.75",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254431,7 +254863,8 @@
         "input_cost_per_token": 3e-06,
         "output_cost_per_token": 1.5e-05,
         "cache_read_input_token_cost": 3e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 3.75e-06
       }
     },
     {
@@ -254450,7 +254883,7 @@
         "input_usd_per_million_tokens": "3",
         "output_usd_per_million_tokens": "15",
         "cache_read_usd_per_million_tokens": "0.3",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "3.75",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254461,7 +254894,8 @@
         "input_cost_per_token": 3e-06,
         "output_cost_per_token": 1.5e-05,
         "cache_read_input_token_cost": 3e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 3.75e-06
       }
     },
     {
@@ -254480,7 +254914,7 @@
         "input_usd_per_million_tokens": "2",
         "output_usd_per_million_tokens": "10",
         "cache_read_usd_per_million_tokens": "0.2",
-        "cache_write_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": "2.5",
         "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
       },
       "raw": {
@@ -254492,7 +254926,8 @@
         "input_cost_per_token": 2e-06,
         "output_cost_per_token": 1e-05,
         "cache_read_input_token_cost": 2e-07,
-        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+        "source": "https://docs.perplexity.ai/docs/agent-api/models",
+        "cache_creation_input_token_cost": 2.5e-06
       }
     },
     {
@@ -255034,6 +255469,87 @@
         "supported_endpoints": [
           "/v1/responses"
         ]
+      }
+    },
+    {
+      "route_id": "perplexity/google/gemini-helium",
+      "provider": "perplexity",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "gemini-helium",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "1.5",
+        "output_usd_per_million_tokens": "7.5",
+        "cache_read_usd_per_million_tokens": "0.075",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
+      },
+      "raw": {
+        "supports_web_search": true,
+        "supports_function_calling": true,
+        "litellm_provider": "perplexity",
+        "mode": "responses",
+        "input_cost_per_token": 1.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "cache_read_input_token_cost": 7.5e-08,
+        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+      }
+    },
+    {
+      "route_id": "perplexity/guardian-1-decider",
+      "provider": "perplexity",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "0.02",
+        "output_usd_per_million_tokens": "0",
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.perplexity.ai/docs/decisions/guardian"
+      },
+      "raw": {
+        "input_cost_per_token": 2e-08,
+        "litellm_provider": "perplexity",
+        "max_input_tokens": 262144,
+        "mode": "decisions",
+        "output_cost_per_token": 0.0,
+        "source": "https://docs.perplexity.ai/docs/decisions/guardian"
+      }
+    },
+    {
+      "route_id": "perplexity/guardian-decider-latest",
+      "provider": null,
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": null,
+        "output_usd_per_million_tokens": null,
+        "cache_read_usd_per_million_tokens": null,
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": null
+      },
+      "raw": {
+        "alias_of": "perplexity/guardian-1-decider"
       }
     },
     {
@@ -255835,6 +256351,41 @@
       }
     },
     {
+      "route_id": "perplexity/openai/gpt-6.3-astra",
+      "provider": "perplexity",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": "gpt-6.3-astra",
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "input_usd_per_million_tokens": "8",
+        "output_usd_per_million_tokens": "40",
+        "cache_read_usd_per_million_tokens": "0.4",
+        "cache_write_usd_per_million_tokens": "10",
+        "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
+      },
+      "raw": {
+        "supports_web_search": true,
+        "litellm_provider": "perplexity",
+        "mode": "responses",
+        "supports_function_calling": true,
+        "input_cost_per_token": 8e-06,
+        "output_cost_per_token": 4e-05,
+        "cache_read_input_token_cost": 4e-07,
+        "cache_creation_input_token_cost": 1e-05,
+        "input_cost_per_token_above_272k_tokens": 1.6e-05,
+        "output_cost_per_token_above_272k_tokens": 6e-05,
+        "cache_read_input_token_cost_above_272k_tokens": 8e-07,
+        "cache_creation_input_token_cost_above_272k_tokens": 2e-05,
+        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+      }
+    },
+    {
       "route_id": "perplexity/perplexity/deepseek-v4-flash-0731",
       "provider": "perplexity",
       "scope": "provider_route_reference",
@@ -255983,6 +256534,38 @@
         "input_cost_per_token": 1.5e-07,
         "output_cost_per_token": 5e-07,
         "cache_read_input_token_cost": 3e-08,
+        "source": "https://docs.perplexity.ai/docs/agent-api/models"
+      }
+    },
+    {
+      "route_id": "perplexity/perplexity/hydra-1-flash",
+      "provider": "perplexity",
+      "scope": "provider_route_reference",
+      "catalog_model_id_candidate": null,
+      "priority": {
+        "identity": 20,
+        "limits": 40,
+        "pricing": 40
+      },
+      "fields": {
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "input_usd_per_million_tokens": "0.15",
+        "output_usd_per_million_tokens": "0.5",
+        "cache_read_usd_per_million_tokens": "0.03",
+        "cache_write_usd_per_million_tokens": null,
+        "source_url": "https://docs.perplexity.ai/docs/agent-api/models"
+      },
+      "raw": {
+        "supports_web_search": true,
+        "supports_function_calling": true,
+        "litellm_provider": "perplexity",
+        "mode": "responses",
+        "input_cost_per_token": 1.5e-07,
+        "output_cost_per_token": 5e-07,
+        "cache_read_input_token_cost": 3e-08,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
         "source": "https://docs.perplexity.ai/docs/agent-api/models"
       }
     },
@@ -295241,7 +295824,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -295331,7 +295915,8 @@
         "supports_tool_choice": true,
         "bedrock_provider_config": {
           "supports_tool_cache_point": false
-        }
+        },
+        "supports_video_input": true
       }
     },
     {
@@ -298009,7 +298594,8 @@
           "code"
         ],
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {
@@ -298052,7 +298638,8 @@
           "code"
         ],
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {
@@ -298092,7 +298679,8 @@
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-pixtral-large.md",
         "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
-        "supports_tool_choice": false
+        "supports_tool_choice": false,
+        "supports_vision": true
       }
     },
     {

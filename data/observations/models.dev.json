@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5d31be514fc4864ddee953faf2dee5845f34e0819623b6a43d1dd58db0906f9c",
+    "sha256": "e2376d8ca76876d873aef73a6eeb9e7adaffb87709353e66d3d5e71b13a252da",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -6365,9 +6365,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.098,
-          "output": 0.164,
-          "cache_read": 0.049
+          "input": 0.069,
+          "output": 0.116,
+          "cache_read": 0.034
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -8635,9 +8635,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 0.8,
-          "cache_read": 0.03
+          "input": 0.0774,
+          "output": 1.554,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }

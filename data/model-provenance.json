@@ -27357,7 +27357,7 @@
       "context_window_tokens": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": 131072,
+        "value": 163840,
         "source": {
           "upstream": "models.dev",
           "provider": "huggingface",

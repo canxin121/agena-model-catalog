@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "396d190aa21034d5c368c53b59910c162510b93b9265092b42ccb86d0deef974",
+    "sha256": "2eba9f0cf14ca04ce7f1b94541598cf8269d7b7e20f251eee4cd9f63cb849c2c",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2243,13 +2243,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 131072,
+          "context": 163840,
           "output": 65536
         },
         "cost": {
-          "input": 0.63,
-          "output": 1.12,
-          "cache_read": 0.07
+          "input": 0.26,
+          "output": 0.38,
+          "cache_read": 0.13
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -6365,9 +6365,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.069,
-          "output": 0.116,
-          "cache_read": 0.034
+          "input": 0.049,
+          "output": 0.082,
+          "cache_read": 0.025
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -8635,9 +8635,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 0.8,
-          "cache_read": 0.03
+          "input": 0.0774,
+          "output": 1.554,
+          "cache_read": 0.0765
         },
         "canonical_model_id": "zhipuai/glm-5.3"
       }
@@ -15426,9 +15426,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.65,
-          "output": 4.234,
-          "cache_read": 0.081
+          "input": 0.66,
+          "output": 4.01,
+          "cache_read": 0.059
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }

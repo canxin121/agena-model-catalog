@@ -14706,7 +14706,7 @@
       "lifecycle": "deprecated",
       "context_window_tokens": 163840,
       "max_input_tokens": 163840,
-      "max_output_tokens": 65536,
+      "max_output_tokens": 32768,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
       "release_date": "2025-12-01",
@@ -44992,6 +44992,76 @@
       },
       "max_input_tokens": 1048576
     },
+    "kimi-k3.2-flash": {
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "release_date": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "open_weights": false,
+      "display_name": "Kimi K3.2 Flash",
+      "origin": "Moonshot AI",
+      "context_window_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "input": {
+        "supported": [
+          "image",
+          "text",
+          "video"
+        ]
+      },
+      "features": {
+        "supported": [
+          "reasoning",
+          "structured_output",
+          "tool_calling"
+        ],
+        "unsupported": [
+          "temperature"
+        ]
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "assistant_reasoning_interleaved": true,
+      "assistant_reasoning_field": "reasoning_content",
+      "pricing": {
+        "input_usd_per_million_tokens": "0.3",
+        "output_usd_per_million_tokens": "1.2",
+        "cache_read_usd_per_million_tokens": "0.006",
+        "cache_write_usd_per_million_tokens": "0.3"
+      },
+      "provider_sources": [
+        "moonshotai",
+        "moonshotai-cn"
+      ],
+      "thinking_modes": {
+        "low": {
+          "display_name": "Think Low",
+          "strategy": "effort",
+          "effort": "low"
+        },
+        "medium": {
+          "display_name": "Think Medium",
+          "strategy": "effort",
+          "effort": "medium"
+        },
+        "high": {
+          "display_name": "Think High",
+          "strategy": "effort",
+          "effort": "high"
+        },
+        "xhigh": {
+          "display_name": "Think Xhigh",
+          "strategy": "effort",
+          "effort": "xhigh"
+        },
+        "max": {
+          "display_name": "Think Max",
+          "strategy": "effort",
+          "effort": "max"
+        }
+      },
+      "max_input_tokens": 1048576
+    },
     "kimi-k3.256k": {
       "context_window_tokens": 262144,
       "max_output_tokens": 65536,
@@ -67172,10 +67242,7 @@
         "supported": [
           "text"
         ]
-      },
-      "provider_sources": [
-        "huggingface"
-      ]
+      }
     },
     "qwen3.30b-a3b-thinking-2507": {
       "context_window_tokens": 81920,

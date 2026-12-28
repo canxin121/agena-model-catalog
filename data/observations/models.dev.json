@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "68db9eaff372543e5cf51192a04b0e2600a701875b269199763cf266f9f8a8df",
+    "sha256": "73e6f853443ed91badac40702319203c1f6f1651ad524c04f48ab3db7adf7fbf",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2241,7 +2241,7 @@
         "open_weights": true,
         "limit": {
           "context": 163840,
-          "output": 65536
+          "output": 32768
         },
         "cost": {
           "input": 0.26,
@@ -2579,7 +2579,7 @@
         "open_weights": true,
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 262144
         },
         "cost": {
           "input": 0.2156,
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.05625,
-          "output": 0.16875,
-          "cache_read": 0.028125
+          "input": 0.0455,
+          "output": 0.221,
+          "cache_read": 0.02275
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6362,9 +6362,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.049,
-          "output": 0.082,
-          "cache_read": 0.025
+          "input": 0.08,
+          "output": 0.133,
+          "cache_read": 0.04
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -15567,6 +15567,146 @@
       }
     },
     {
+      "canonical_model_id": "kimi-k3.2-flash",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "moonshotai",
+        "source_id": "kimi-k3.2-flash",
+        "priority": 70,
+        "policy_rank": 8
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash",
+        "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+        "family": "kimi-flash",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "structured_output": true,
+        "temperature": false,
+        "release_date": "2026-12-22",
+        "last_updated": "2026-12-22",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006,
+          "cache_write": 0.3
+        },
+        "canonical_model_id": "moonshotai/kimi-k3.2-flash"
+      }
+    },
+    {
+      "canonical_model_id": "kimi-k3.2-flash",
+      "scope": "publisher_api_model",
+      "source": {
+        "upstream": "models.dev",
+        "provider": "moonshotai-cn",
+        "source_id": "kimi-k3.2-flash",
+        "priority": 70,
+        "policy_rank": 23
+      },
+      "field_priorities": {
+        "identity": 70,
+        "descriptive": 70,
+        "limits": 70,
+        "capabilities": 70,
+        "semantics": 70,
+        "pricing": 70,
+        "modes": 70
+      },
+      "raw": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash",
+        "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+        "family": "kimi-flash",
+        "attachment": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "tool_call": true,
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "structured_output": true,
+        "temperature": false,
+        "release_date": "2026-12-22",
+        "last_updated": "2026-12-22",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": false,
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 0.2991,
+          "output": 1.1966,
+          "cache_read": 0.006,
+          "cache_write": 0.2991
+        },
+        "canonical_model_id": "moonshotai/kimi-k3.2-flash"
+      }
+    },
+    {
       "canonical_model_id": "llama-3.1-70b-instruct",
       "scope": "publisher_api_model",
       "source": {
@@ -17856,9 +17996,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.0975,
-          "output": 0.39,
-          "cache_read": 0.00975
+          "input": 0.09,
+          "output": 0.38,
+          "cache_read": 0.009
         },
         "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
       }
@@ -22001,58 +22141,6 @@
           "output": 0.5
         },
         "canonical_model_id": "alibaba/qwen3-30b-a3b"
-      }
-    },
-    {
-      "canonical_model_id": "qwen3.30b-a3b-instruct-2507",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "huggingface",
-        "source_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-        "priority": 70,
-        "policy_rank": 27
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-        "name": "Qwen3 30B-A3B Instruct 2507",
-        "description": "Updated compact Qwen3 MoE instruct model for multilingual chat, coding, and tool use",
-        "family": "qwen",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-07-28",
-        "last_updated": "2025-07-28",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 16384
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.3,
-          "cache_read": 0.1
-        },
-        "canonical_model_id": "alibaba/qwen3-30b-a3b-instruct-2507"
       }
     },
     {

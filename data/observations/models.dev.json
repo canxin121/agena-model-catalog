@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5a598612532078a4c5dc87f4c93c8d97b394bec9f0bc95080af2a04eeffd0d83",
+    "sha256": "ac78e5a3fc5498f0adba8d9dc658e48615c8d743af4b2eda2ecb4fd43f01f8fb",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2240,13 +2240,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 163840,
+          "context": 131072,
           "output": 32768
         },
         "cost": {
-          "input": 0.26,
-          "output": 0.38,
-          "cache_read": 0.13
+          "input": 0.63,
+          "output": 1.12,
+          "cache_read": 0.07
         },
         "canonical_model_id": "deepseek/deepseek-v3.2"
       }
@@ -2717,7 +2717,7 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.89,
+          "input": 0.87894,
           "output": 1.5069,
           "cache_read": 0.2
         },
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0455,
-          "output": 0.221,
-          "cache_read": 0.02275
+          "input": 0.056,
+          "output": 0.203,
+          "cache_read": 0.028
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -25575,8 +25575,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.02,
-          "output": 0.15
+          "input": 0.03,
+          "output": 0.18,
+          "cache_read": 0.003
         },
         "canonical_model_id": "alibaba/qwen4-35b-a3b"
       }

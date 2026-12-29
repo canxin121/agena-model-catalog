@@ -1901,7 +1901,7 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.89",
+            "input_usd_per_million_tokens": "0.87894",
             "output_usd_per_million_tokens": "1.5069",
             "cache_read_usd_per_million_tokens": "0.2"
           },
@@ -2963,9 +2963,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.0455",
-            "output_usd_per_million_tokens": "0.221",
-            "cache_read_usd_per_million_tokens": "0.02275"
+            "input_usd_per_million_tokens": "0.056",
+            "output_usd_per_million_tokens": "0.203",
+            "cache_read_usd_per_million_tokens": "0.028"
           },
           "source": {
             "upstream": "models.dev",
@@ -20659,8 +20659,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.02",
-            "output_usd_per_million_tokens": "0.15"
+            "input_usd_per_million_tokens": "0.03",
+            "output_usd_per_million_tokens": "0.18",
+            "cache_read_usd_per_million_tokens": "0.003"
           },
           "source": {
             "upstream": "models.dev",
@@ -21404,43 +21405,6 @@
             "upstream": "models.dev",
             "provider": "umans-ai-coding-plan",
             "source_id": "umans-coder",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        }
-      ],
-      "resolution": "highest field priority, then source policy order"
-    },
-    {
-      "model_id": "umans-deepseek-v4-flash-0731",
-      "field": "origin",
-      "winner": {
-        "value": "Umans AI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "umans-ai",
-          "source_id": "umans-deepseek-v4-flash-0731",
-          "priority": 20,
-          "policy_rank": 0
-        }
-      },
-      "candidates": [
-        {
-          "value": "Umans AI",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "umans-ai",
-            "source_id": "umans-deepseek-v4-flash-0731",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Umans AI Coding Plan",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "umans-ai-coding-plan",
-            "source_id": "umans-deepseek-v4-flash-0731",
             "priority": 20,
             "policy_rank": 0
           }

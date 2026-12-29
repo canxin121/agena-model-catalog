@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "5a598612532078a4c5dc87f4c93c8d97b394bec9f0bc95080af2a04eeffd0d83",
+    "sha256": "ac78e5a3fc5498f0adba8d9dc658e48615c8d743af4b2eda2ecb4fd43f01f8fb",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -15950,9 +15950,9 @@
         "tool_call": true,
         "structured_output": true,
         "temperature": true,
-        "knowledge": "2023-12",
-        "release_date": "2023-11-06",
-        "last_updated": "2024-04-09",
+        "knowledge": "2021-09",
+        "release_date": "2023-03-14",
+        "last_updated": "2023-06-13",
         "modalities": {
           "input": [
             "text"
@@ -15996,7 +15996,7 @@
       "raw": {
         "id": "gpt-4-turbo",
         "name": "GPT-4 Turbo",
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
+        "description": "Older high-intelligence GPT-4 model with vision for chat, coding, and tool use",
         "family": "gpt",
         "attachment": true,
         "reasoning": false,
@@ -16053,7 +16053,7 @@
       "raw": {
         "id": "gpt-4-turbo",
         "name": "GPT-4 Turbo",
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
+        "description": "Older high-intelligence GPT-4 model with vision for chat, coding, and tool use",
         "family": "gpt",
         "attachment": true,
         "reasoning": false,
@@ -25350,9 +25350,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.132,
-          "output": 0.528,
-          "cache_read": 0.033
+          "input": 0.14,
+          "output": 0.58,
+          "cache_read": 0.035
         },
         "canonical_model_id": "tencent/hy3"
       }
@@ -39880,16 +39880,17 @@
       },
       "raw": {
         "id": "qwen-3-6-plus",
-        "name": "Qwen 3.6 Plus Uncensored",
+        "name": "Qwen 3.6 Plus Unrestricted",
         "description": "Uncensored variant of Qwen3.6 Plus for coding, reasoning, and multimodal agent tasks",
-        "family": "qwen",
+        "family": "qwen-plus",
         "attachment": true,
         "reasoning": true,
         "reasoning_options": [],
         "tool_call": true,
         "structured_output": true,
-        "release_date": "2026-04-06",
-        "last_updated": "2026-11-13",
+        "temperature": true,
+        "release_date": "2026-04-02",
+        "last_updated": "2026-04-02",
         "modalities": {
           "input": [
             "text",
@@ -39928,7 +39929,8 @@
             "cache_read": 0.03125,
             "cache_write": 0.39
           }
-        }
+        },
+        "canonical_model_id": "alibaba/qwen3.6-plus"
       }
     },
     {
@@ -44390,149 +44392,6 @@
       }
     },
     {
-      "catalog_model_id": "umans-deepseek-v4-flash-0731",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "umans-ai",
-        "source_id": "umans-deepseek-v4-flash-0731",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "umans-deepseek-v4-flash-0731",
-        "name": "DeepSeek V4 Flash",
-        "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
-        "family": "deepseek-flash",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2025-05",
-        "release_date": "2026-07-31",
-        "last_updated": "2026-07-31",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 1048576,
-          "output": 393215
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.14,
-          "output": 0.28,
-          "cache_read": 0.028
-        },
-        "canonical_model_id": "deepseek/deepseek-v4-flash-0731"
-      }
-    },
-    {
-      "catalog_model_id": "umans-deepseek-v4-flash-0731",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "umans-ai-coding-plan",
-        "source_id": "umans-deepseek-v4-flash-0731",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "umans-deepseek-v4-flash-0731",
-        "name": "DeepSeek V4 Flash",
-        "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
-        "family": "deepseek-flash",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2025-05",
-        "release_date": "2026-07-31",
-        "last_updated": "2026-07-31",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 1048576,
-          "output": 393215
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "canonical_model_id": "deepseek/deepseek-v4-flash-0731"
-      }
-    },
-    {
       "catalog_model_id": "umans-flash",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -44816,78 +44675,6 @@
           "cache_write": 0
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
-      }
-    },
-    {
-      "catalog_model_id": "umans-qwen3.6-35b-a3b",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "umans-ai-coding-plan",
-        "source_id": "umans-qwen3.6-35b-a3b",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "umans-qwen3.6-35b-a3b",
-        "name": "Qwen3.6 35B A3B",
-        "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
-        "family": "qwen",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": false,
-        "release_date": "2026-04-17",
-        "last_updated": "2026-04-17",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
       }
     },
     {

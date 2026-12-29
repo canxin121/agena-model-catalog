@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "29d93638ec2a4170bc3a3a43af125efd7e7b6223e52f0bc9e1fd2bc40644bc28",
+      "snapshot_sha256": "5a598612532078a4c5dc87f4c93c8d97b394bec9f0bc95080af2a04eeffd0d83",
       "snapshot_record_count": 330
     },
     {
@@ -74,9 +74,9 @@
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "7c386bd66c4a49140c9a00a7e61aa157c141c25aaf948ce37fb98bb7a7f851b5",
+      "snapshot_sha256": "56ef9320c29b52b17c998f3930c750a2f41ff960067ea164e3296fd160aca6b0",
       "snapshot_record_count": 491,
-      "last_successful_retrieval": "2026-12-29T03:03:57+00:00"
+      "last_successful_retrieval": "2026-12-29T12:50:23+00:00"
     },
     {
       "id": "litellm",

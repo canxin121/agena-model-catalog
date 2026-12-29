@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "73e6f853443ed91badac40702319203c1f6f1651ad524c04f48ab3db7adf7fbf",
+    "sha256": "29d93638ec2a4170bc3a3a43af125efd7e7b6223e52f0bc9e1fd2bc40644bc28",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2717,8 +2717,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.89,
-          "output": 1.5069,
+          "input": 0.85866,
+          "output": 1.5217,
           "cache_read": 0.2
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro"
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0455,
-          "output": 0.221,
-          "cache_read": 0.02275
+          "input": 0.06375,
+          "output": 0.19125,
+          "cache_read": 0.031875
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6362,9 +6362,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.133,
-          "cache_read": 0.04
+          "input": 0.113,
+          "output": 0.189,
+          "cache_read": 0.056
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }

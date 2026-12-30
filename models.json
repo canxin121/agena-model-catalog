@@ -14704,8 +14704,8 @@
     },
     "deepseek-v3.2": {
       "lifecycle": "deprecated",
-      "context_window_tokens": 131072,
-      "max_input_tokens": 131072,
+      "context_window_tokens": 163840,
+      "max_input_tokens": 163840,
       "max_output_tokens": 32768,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
@@ -14718,9 +14718,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.63",
-        "output_usd_per_million_tokens": "1.12",
-        "cache_read_usd_per_million_tokens": "0.07",
+        "input_usd_per_million_tokens": "0.26",
+        "output_usd_per_million_tokens": "0.38",
+        "cache_read_usd_per_million_tokens": "0.13",
         "cache_write_usd_per_million_tokens": "0.375"
       },
       "display_name": "DeepSeek-V3.2",
@@ -15588,9 +15588,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1.3",
+        "input_usd_per_million_tokens": "0.9",
         "output_usd_per_million_tokens": "2.6",
-        "cache_read_usd_per_million_tokens": "0.1"
+        "cache_read_usd_per_million_tokens": "0.0873"
       },
       "display_name": "DeepSeek V4 Pro 0813",
       "origin": "DeepSeek",
@@ -16000,7 +16000,7 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.05",
+        "input_usd_per_million_tokens": "0.03",
         "output_usd_per_million_tokens": "0.15",
         "cache_read_usd_per_million_tokens": "0.018"
       },
@@ -41537,9 +41537,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.834",
-        "output_usd_per_million_tokens": "2.501",
-        "cache_read_usd_per_million_tokens": "0.042"
+        "input_usd_per_million_tokens": "0.417",
+        "output_usd_per_million_tokens": "1.2505",
+        "cache_read_usd_per_million_tokens": "0.021"
       },
       "provider_sources": [
         "huggingface"
@@ -41673,9 +41673,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.056",
-        "output_usd_per_million_tokens": "0.2248",
-        "cache_read_usd_per_million_tokens": "0.0024"
+        "input_usd_per_million_tokens": "0.055",
+        "output_usd_per_million_tokens": "0.165",
+        "cache_read_usd_per_million_tokens": "0.00165"
       },
       "provider_sources": [
         "huggingface"
@@ -49514,9 +49514,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.14",
-        "output_usd_per_million_tokens": "0.28",
-        "cache_read_usd_per_million_tokens": "0.0028"
+        "input_usd_per_million_tokens": "0.07",
+        "output_usd_per_million_tokens": "0.14",
+        "cache_read_usd_per_million_tokens": "0.0014"
       },
       "provider_sources": [
         "huggingface"

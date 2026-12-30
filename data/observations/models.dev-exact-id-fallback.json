@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "bec14434f007401628c1f4ada89ba9a31e21e8137fd4e543bb60aeb4db604bf1",
+    "sha256": "45fec648dc2789f43541863a3c0b54861d50e73743fa67a3ad42e5b4f6e758a1",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -9165,8 +9165,8 @@
         "attachment": true,
         "reasoning": true,
         "reasoning_options": [],
-        "tool_call": true,
-        "structured_output": true,
+        "tool_call": false,
+        "structured_output": false,
         "temperature": true,
         "knowledge": "2024-07",
         "release_date": "2025-01-20",
@@ -9182,12 +9182,12 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 163840,
+          "context": 128000,
           "output": 32768
         },
         "cost": {
-          "input": 0.7,
-          "output": 2.4
+          "input": 1.35,
+          "output": 5.4
         },
         "canonical_model_id": "deepseek/deepseek-r1"
       }
@@ -24631,112 +24631,6 @@
       }
     },
     {
-      "catalog_model_id": "hermes-3-llama-3.1-405b",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "hermes-3-llama-3.1-405b",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "hermes-3-llama-3.1-405b",
-        "name": "Hermes 3 405B Instruct",
-        "description": "Open Llama instruction model for multilingual chat, reasoning, and coding",
-        "family": "hermes",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2023-12-31",
-        "release_date": "2024-08-16",
-        "last_updated": "2024-08-16",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 16384
-        },
-        "cost": {
-          "input": 1,
-          "output": 1
-        },
-        "canonical_model_id": "nousresearch/hermes-3-llama-3.1-405b"
-      }
-    },
-    {
-      "catalog_model_id": "hermes-3-llama-3.1-70b",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "hermes-3-llama-3.1-70b",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "hermes-3-llama-3.1-70b",
-        "name": "Hermes 3 70B Instruct",
-        "description": "Open Llama instruction model for multilingual chat, reasoning, and coding",
-        "family": "hermes",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2023-12-31",
-        "release_date": "2024-08-18",
-        "last_updated": "2024-08-18",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 16384
-        },
-        "cost": {
-          "input": 0.7,
-          "output": 0.7
-        },
-        "canonical_model_id": "nousresearch/hermes-3-llama-3.1-70b"
-      }
-    },
-    {
       "catalog_model_id": "hermes-high",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -25279,12 +25173,13 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 262144,
+          "context": 256000,
+          "input": 192000,
           "output": 128000
         },
         "cost": {
-          "input": 0.13,
-          "output": 0.53,
+          "input": 0.132,
+          "output": 0.528,
           "cache_read": 0.033
         },
         "canonical_model_id": "tencent/hy3"
@@ -25674,8 +25569,7 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 1048576,
-          "input": 983040,
+          "context": 1000000,
           "output": 65536
         },
         "cost": {
@@ -25880,75 +25774,6 @@
           "cache_read": 0.034
         },
         "canonical_model_id": "tencent/hy4-preview"
-      }
-    },
-    {
-      "catalog_model_id": "inkling-small",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "inkling-small",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "inkling-small",
-        "name": "Inkling Small",
-        "description": "Multimodal MoE reasoning model (276B total, 12B active) for text, image, and audio",
-        "family": "inkling-small",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "minimal",
-              "low",
-              "medium",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2026-04",
-        "release_date": "2026-07-30",
-        "last_updated": "2026-07-30",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 524288,
-          "output": 524288
-        },
-        "cost": {
-          "input": 0.45,
-          "output": 1.2,
-          "cache_read": 0.1
-        },
-        "canonical_model_id": "thinkingmachines/inkling-small"
       }
     },
     {
@@ -26654,58 +26479,6 @@
           "output": 2.31884058
         },
         "canonical_model_id": "moonshotai/kimi-k2"
-      }
-    },
-    {
-      "catalog_model_id": "kimi-k2-instruct",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "kimi-k2-instruct",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "kimi-k2-instruct",
-        "name": "Kimi K2 Instruct",
-        "description": "Non-thinking Kimi K2 MoE instruction model for coding and tool-using agents",
-        "family": "kimi",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-07-11",
-        "last_updated": "2025-07-11",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.5,
-          "output": 2
-        },
-        "canonical_model_id": "moonshotai/kimi-k2-instruct"
       }
     },
     {
@@ -27425,112 +27198,6 @@
       }
     },
     {
-      "catalog_model_id": "llama-3.1-nemotron-70b-instruct",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "llama-3.1-nemotron-70b-instruct",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "llama-3.1-nemotron-70b-instruct",
-        "name": "Llama 3.1 Nemotron 70B Instruct",
-        "description": "Nemotron model for efficient reasoning, coding, and specialized AI agents",
-        "family": "nemotron",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-04-15",
-        "last_updated": "2025-04-15",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 8192
-        },
-        "cost": {
-          "input": 0.6,
-          "output": 0.6
-        },
-        "canonical_model_id": "nvidia/llama-3.1-nemotron-70b-instruct"
-      }
-    },
-    {
-      "catalog_model_id": "llama-3.2-11b-vision-instruct",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "llama-3.2-11b-vision-instruct",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "llama-3.2-11b-vision-instruct",
-        "name": "Llama-3.2-11B-Vision-Instruct",
-        "description": "Open multimodal Llama model for image understanding, captioning, and visual QA",
-        "family": "llama",
-        "attachment": true,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2023-12",
-        "release_date": "2024-09-25",
-        "last_updated": "2024-09-25",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 4096
-        },
-        "cost": {
-          "input": 0.345,
-          "output": 0.345
-        },
-        "canonical_model_id": "meta/llama-3.2-11b-vision-instruct"
-      }
-    },
-    {
       "catalog_model_id": "llama-4-maverick",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -27792,8 +27459,8 @@
           "output": 4096
         },
         "cost": {
-          "input": 0.055,
-          "output": 0.055
+          "input": 0.484,
+          "output": 0.03
         },
         "canonical_model_id": "meta/llama-guard-3-8b"
       }
@@ -31158,7 +30825,7 @@
         "attachment": false,
         "reasoning": false,
         "tool_call": false,
-        "structured_output": true,
+        "structured_output": false,
         "temperature": true,
         "release_date": "2023-12-11",
         "last_updated": "2023-12-11",
@@ -31172,12 +30839,12 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 32768,
-          "output": 32768
+          "context": 32000,
+          "output": 32000
         },
         "cost": {
-          "input": 0.4,
-          "output": 0.4
+          "input": 0.49,
+          "output": 0.76
         },
         "canonical_model_id": "mistral/mixtral-8x7b-instruct-v0.1"
       }
@@ -31998,58 +31665,6 @@
       }
     },
     {
-      "catalog_model_id": "mythomax-l2-13b",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "mythomax-l2-13b",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "mythomax-l2-13b",
-        "name": "MythoMax L2 13B",
-        "description": "Llama 2 merge combining MythoLogic and Huginn for creative writing and roleplay",
-        "family": "mythomax",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": false,
-        "temperature": true,
-        "release_date": "2023-08-10",
-        "last_updated": "2023-08-10",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 4096,
-          "output": 3200
-        },
-        "cost": {
-          "input": 0.4,
-          "output": 0.4
-        },
-        "canonical_model_id": "gryphe/mythomax-l2-13b"
-      }
-    },
-    {
       "catalog_model_id": "nano-gpt-help",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -32150,61 +31765,6 @@
         "limit": {
           "context": 262144,
           "output": 228000
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.2,
-          "cache_read": 0.025
-        },
-        "canonical_model_id": "nvidia/nemotron-3-nano-30b-a3b"
-      }
-    },
-    {
-      "catalog_model_id": "nemotron-3-nano-30b-a3b",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "nemotron-3-nano-30b-a3b",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "nemotron-3-nano-30b-a3b",
-        "name": "Nemotron 3 Nano 30B A3B",
-        "description": "Small Nemotron 3 MoE for efficient coding, math, and long-context agents",
-        "family": "nemotron-nano",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2025-06-25",
-        "release_date": "2025-12-15",
-        "last_updated": "2025-12-15",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
         },
         "cost": {
           "input": 0.05,
@@ -32899,7 +32459,7 @@
         "name": "Nemotron 3 Ultra 550B A55B",
         "description": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy",
         "family": "nemotron-ultra",
-        "attachment": true,
+        "attachment": false,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -32919,8 +32479,7 @@
         "last_updated": "2026-06-04",
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -40682,58 +40241,6 @@
       }
     },
     {
-      "catalog_model_id": "qwen2.5-7b-instruct",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "qwen2.5-7b-instruct",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "qwen2.5-7b-instruct",
-        "name": "Qwen2.5 7B Instruct",
-        "description": "Small open Qwen2.5 instruction model for chat, structured output, and tool use",
-        "family": "qwen",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2024-09-19",
-        "last_updated": "2024-09-19",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 32768,
-          "output": 8192
-        },
-        "cost": {
-          "input": 0.04,
-          "output": 0.1
-        },
-        "canonical_model_id": "alibaba/qwen2.5-7b-instruct"
-      }
-    },
-    {
       "catalog_model_id": "qwen2.5-coder-7b-fast",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -41063,59 +40570,6 @@
               }
             }
           ]
-        },
-        "canonical_model_id": "alibaba/qwen3-max"
-      }
-    },
-    {
-      "catalog_model_id": "qwen3-max",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "qwen3-max",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "qwen3-max",
-        "name": "Qwen3 Max",
-        "description": "Flagship Qwen3 model for coding agents, complex reasoning, and tool use",
-        "family": "qwen-max",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-09-23",
-        "last_updated": "2025-09-23",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 256000,
-          "output": 65536
-        },
-        "cost": {
-          "input": 1.2,
-          "output": 6,
-          "cache_read": 0.24
         },
         "canonical_model_id": "alibaba/qwen3-max"
       }
@@ -45394,58 +44848,6 @@
           "npm": "@ai-sdk/openai"
         },
         "canonical_model_id": "openai/whisper-large-v3-turbo"
-      }
-    },
-    {
-      "catalog_model_id": "wizardlm-2-8x22b",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "wizardlm-2-8x22b",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "wizardlm-2-8x22b",
-        "name": "WizardLM 2 8x22B",
-        "description": "Microsoft WizardLM instruction-tuned Mixtral MoE for multilingual dialogue and complex tasks",
-        "family": "wizardlm",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2024-04-15",
-        "last_updated": "2024-04-15",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 65536,
-          "output": 8000
-        },
-        "cost": {
-          "input": 0.48,
-          "output": 0.48
-        },
-        "canonical_model_id": "microsoft/wizardlm-2-8x22b"
       }
     },
     {

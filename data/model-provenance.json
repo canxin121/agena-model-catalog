@@ -85743,16 +85743,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Open Llama instruction model for multilingual chat, reasoning, and coding",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-405b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85764,16 +85755,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2023-12-31",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-405b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85785,16 +85767,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-405b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85814,16 +85787,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Open Llama instruction model for multilingual chat, reasoning, and coding",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-70b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85832,28 +85796,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2023-12-31",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-70b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2024-08-18",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-70b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -85874,16 +85820,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2024-08-18",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "hermes-3-llama-3.1-70b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "hermes-4-405b": {
@@ -89271,7 +89208,7 @@
         "value": {
           "input_usd_per_million_tokens": "0.3",
           "output_usd_per_million_tokens": "1",
-          "cache_read_usd_per_million_tokens": "0.03"
+          "cache_read_usd_per_million_tokens": "0.029"
         },
         "source": {
           "upstream": "models.dev",
@@ -89379,16 +89316,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Inkling Small",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "inkling-small",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -89397,28 +89325,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2026-04",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "inkling-small",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2026-07-30",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "inkling-small",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -89427,16 +89337,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "inkling-small",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -89448,16 +89349,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2026-07-30",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "inkling-small",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "verified_curated_patch",
@@ -91182,16 +91074,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-07-11",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "kimi-k2-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -91200,16 +91083,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "kimi-k2-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -91221,16 +91095,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-07-11",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "kimi-k2-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "kimi-k2-instruct-0711": {
@@ -97066,43 +96931,16 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Nemotron model for efficient reasoning, coding, and specialized AI agents",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.1-nemotron-70b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Llama 3.1 Nemotron 70B Instruct",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.1-nemotron-70b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-04-15",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.1-nemotron-70b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -97111,16 +96949,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.1-nemotron-70b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -97132,16 +96961,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-04-15",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.1-nemotron-70b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       }
     },
     "llama-3.1-nemotron-70b-instruct-hf": {
@@ -97568,16 +97388,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "knowledge_cutoff": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2023-12",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.2-11b-vision-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -97589,16 +97400,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "llama-3.2-11b-vision-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -104977,9 +104779,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.07",
-          "output_usd_per_million_tokens": "0.14",
-          "cache_read_usd_per_million_tokens": "0.0014"
+          "input_usd_per_million_tokens": "0.25",
+          "output_usd_per_million_tokens": "0.8",
+          "cache_read_usd_per_million_tokens": "0.05"
         },
         "source": {
           "upstream": "models.dev",
@@ -119984,28 +119786,10 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "description": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Small Nemotron 3 MoE for efficient coding, math, and long-context agents",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "nemotron-3-nano-30b-a3b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Nemotron 3 Nano 30B A3B",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "nemotron-3-nano-30b-a3b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -120017,16 +119801,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "last_updated": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-12-15",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "nemotron-3-nano-30b-a3b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "max_input_tokens": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -120035,16 +119810,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "nemotron-3-nano-30b-a3b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -120056,16 +119822,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "release_date": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "2025-12-15",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "nemotron-3-nano-30b-a3b",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "thinking_modes": {
         "kind": "verified_curated_patch",
@@ -135821,16 +135578,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "display_name": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": "Qwen2.5 7B Instruct",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "qwen2.5-7b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "features": {
         "kind": "existing_catalog_or_pipeline_value"
@@ -135854,16 +135602,7 @@
         "kind": "existing_catalog_or_pipeline_value"
       },
       "open_weights": {
-        "kind": "upstream_field_observation",
-        "scope": "legacy_exact_id_fallback",
-        "value": true,
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "qwen2.5-7b-instruct",
-          "priority": 20,
-          "policy_rank": 0
-        }
+        "kind": "existing_catalog_or_pipeline_value"
       },
       "origin": {
         "kind": "existing_catalog_or_pipeline_value"

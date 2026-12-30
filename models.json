@@ -14536,7 +14536,7 @@
     "deepseek-v3.0324": {
       "context_window_tokens": 131072,
       "max_input_tokens": 131072,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 32768,
       "description": "March 2025 checkpoint of DeepSeek-V3 with improved reasoning and coding",
       "knowledge_cutoff": "2024-07",
       "release_date": "2025-03-24",
@@ -16000,7 +16000,7 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.03",
+        "input_usd_per_million_tokens": "0.028",
         "output_usd_per_million_tokens": "0.15",
         "cache_read_usd_per_million_tokens": "0.018"
       },
@@ -42129,7 +42129,7 @@
     "inkling": {
       "context_window_tokens": 1048576,
       "max_input_tokens": 1048000,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 262144,
       "description": "Multimodal model for analyzing text, images, documents, and rich media",
       "release_date": "2026-07-15",
       "last_updated": "2026-07-15",
@@ -42289,7 +42289,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "0.3",
         "output_usd_per_million_tokens": "1",
-        "cache_read_usd_per_million_tokens": "0.029"
+        "cache_read_usd_per_million_tokens": "0.03"
       },
       "provider_sources": [
         "huggingface"
@@ -49434,7 +49434,7 @@
       "display_name": "MiMo-V2.6-Flash-MOPD",
       "origin": "Xiaomi",
       "context_window_tokens": 1048576,
-      "max_output_tokens": 131072,
+      "max_output_tokens": 32768,
       "input": {
         "supported": [
           "text"
@@ -49514,9 +49514,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.25",
-        "output_usd_per_million_tokens": "0.8",
-        "cache_read_usd_per_million_tokens": "0.05"
+        "input_usd_per_million_tokens": "0.07",
+        "output_usd_per_million_tokens": "0.14",
+        "cache_read_usd_per_million_tokens": "0.0014"
       },
       "provider_sources": [
         "huggingface"
@@ -69701,9 +69701,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.04",
-        "output_usd_per_million_tokens": "1.35",
-        "cache_read_usd_per_million_tokens": "0.018"
+        "input_usd_per_million_tokens": "0.2",
+        "output_usd_per_million_tokens": "1.1",
+        "cache_read_usd_per_million_tokens": "0.15"
       },
       "input": {
         "supported": [

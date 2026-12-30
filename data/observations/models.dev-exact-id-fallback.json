@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "45fec648dc2789f43541863a3c0b54861d50e73743fa67a3ad42e5b4f6e758a1",
+    "sha256": "07979a772ec92cb72f67a04e88312cb5db60751e8e7f67e9a7f54139c664035c",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -9818,59 +9818,6 @@
       }
     },
     {
-      "catalog_model_id": "devstral-medium-latest",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "devstral-medium-latest",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "devstral-medium-latest",
-        "name": "Devstral 2 (latest)",
-        "description": "Mistral coding agent model for repository tasks and software engineering workflows",
-        "family": "devstral-medium",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2025-12",
-        "release_date": "2025-12-02",
-        "last_updated": "2025-12-02",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
-        },
-        "cost": {
-          "input": 0.4,
-          "output": 2
-        },
-        "canonical_model_id": "mistral/devstral-medium-latest"
-      }
-    },
-    {
       "catalog_model_id": "doubao-1.5-pro-32k",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -15544,59 +15491,6 @@
       }
     },
     {
-      "catalog_model_id": "gpt-3.5-turbo",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "gpt-3.5-turbo",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-3.5-turbo",
-        "name": "GPT-3.5-turbo",
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
-        "family": "gpt",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2021-09-01",
-        "release_date": "2023-03-01",
-        "last_updated": "2023-11-06",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 4097,
-          "output": 4096
-        },
-        "cost": {
-          "input": 0.5,
-          "output": 1.5
-        },
-        "canonical_model_id": "openai/gpt-3.5-turbo"
-      }
-    },
-    {
       "catalog_model_id": "gpt-3.5-turbo-0125",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -15918,59 +15812,6 @@
           "input": 1.5,
           "output": 2
         }
-      }
-    },
-    {
-      "catalog_model_id": "gpt-4",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "gpt-4",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-4",
-        "name": "GPT-4",
-        "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
-        "family": "gpt",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2021-09",
-        "release_date": "2023-03-14",
-        "last_updated": "2023-06-13",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 8191,
-          "output": 8191
-        },
-        "cost": {
-          "input": 30,
-          "output": 60
-        },
-        "canonical_model_id": "openai/gpt-4"
       }
     },
     {
@@ -17343,78 +17184,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "neon",
-        "source_id": "gpt-5",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-5",
-        "name": "GPT-5",
-        "description": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
-        "family": "gpt",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2024-09-30",
-        "release_date": "2025-08-07",
-        "last_updated": "2025-08-07",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "provider": {
-          "npm": "@ai-sdk/openai",
-          "api": "${NEON_AI_GATEWAY_BASE_URL}/openai/v1",
-          "shape": "responses"
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "canonical_model_id": "openai/gpt-5"
-      }
-    },
-    {
-      "catalog_model_id": "gpt-5",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "opencode",
         "source_id": "gpt-5",
         "priority": 20,
@@ -18537,78 +18306,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "neon",
-        "source_id": "gpt-5-mini",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
-        "family": "gpt-mini",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2024-05-31",
-        "release_date": "2025-08-07",
-        "last_updated": "2025-08-07",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "provider": {
-          "npm": "@ai-sdk/openai",
-          "api": "${NEON_AI_GATEWAY_BASE_URL}/openai/v1",
-          "shape": "responses"
-        },
-        "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
-        },
-        "canonical_model_id": "openai/gpt-5-mini"
-      }
-    },
-    {
-      "catalog_model_id": "gpt-5-mini",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "qihang-ai",
         "source_id": "gpt-5-mini",
         "priority": 20,
@@ -19254,78 +18951,6 @@
           "input": 0.05,
           "output": 0.4,
           "cache_read": 0.005
-        },
-        "canonical_model_id": "openai/gpt-5-nano"
-      }
-    },
-    {
-      "catalog_model_id": "gpt-5-nano",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "neon",
-        "source_id": "gpt-5-nano",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "gpt-5-nano",
-        "name": "GPT-5 Nano",
-        "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
-        "family": "gpt-nano",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2024-05-31",
-        "release_date": "2025-08-07",
-        "last_updated": "2025-08-07",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "provider": {
-          "npm": "@ai-sdk/openai",
-          "api": "${NEON_AI_GATEWAY_BASE_URL}/openai/v1",
-          "shape": "responses"
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.4,
-          "cache_read": 0.01
         },
         "canonical_model_id": "openai/gpt-5-nano"
       }
@@ -23290,69 +22915,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "grok-4-fast-non-reasoning",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "grok-4-fast-non-reasoning",
-        "name": "Grok 4 Fast (Non-Reasoning)",
-        "description": "Fast Grok model for responsive chat, reasoning, and tool-assisted work",
-        "family": "grok",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-09-19",
-        "last_updated": "2025-09-19",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 2000000,
-          "output": 30000
-        },
-        "cost": {
-          "input": 0.2,
-          "output": 0.5,
-          "cache_read": 0.05,
-          "tiers": [
-            {
-              "input": 0.4,
-              "output": 1,
-              "tier": {
-                "type": "context",
-                "size": 128000
-              }
-            }
-          ]
-        },
-        "canonical_model_id": "xai/grok-4-fast-non-reasoning"
-      }
-    },
-    {
-      "catalog_model_id": "grok-4-fast-non-reasoning",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "helicone",
         "source_id": "grok-4-fast-non-reasoning",
         "priority": 20,
@@ -25126,70 +24688,6 @@
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
         "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "hy3",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "hy3",
-        "name": "Hy3",
-        "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-        "family": "hy",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "low",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2026-07-06",
-        "last_updated": "2026-07-06",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 256000,
-          "input": 192000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.132,
-          "output": 0.528,
-          "cache_read": 0.033
-        },
-        "canonical_model_id": "tencent/hy3"
-      }
-    },
-    {
-      "catalog_model_id": "hy3",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
         "provider": "llmgateway",
         "source_id": "hy3",
         "priority": 20,
@@ -25513,69 +25011,6 @@
           "input": 0.845,
           "output": 2.535,
           "cache_read": 0.04225
-        },
-        "canonical_model_id": "tencent/hy4-preview"
-      }
-    },
-    {
-      "catalog_model_id": "hy4-preview",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "hy4-preview",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "hy4-preview",
-        "name": "Hy4 preview",
-        "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-        "family": "hy",
-        "attachment": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "low",
-              "high"
-            ]
-          }
-        ],
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2026-08-28",
-        "last_updated": "2026-08-28",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 1000000,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
         },
         "canonical_model_id": "tencent/hy4-preview"
       }
@@ -28937,61 +28372,6 @@
       }
     },
     {
-      "catalog_model_id": "mistral-large-2407",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "mistral-large-2407",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "mistral-large-2407",
-        "name": "Mistral Large 2407",
-        "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
-        "family": "mistral-large",
-        "attachment": true,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2024-03-31",
-        "release_date": "2024-07-24",
-        "last_updated": "2024-07-24",
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 104857
-        },
-        "cost": {
-          "input": 2,
-          "output": 6,
-          "cache_read": 0.2
-        },
-        "canonical_model_id": "mistral/mistral-large-2407"
-      }
-    },
-    {
       "catalog_model_id": "mistral-large-2411",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -29805,59 +29185,6 @@
           "output": 8.41125
         },
         "canonical_model_id": "mistral/mistral-medium-2604"
-      }
-    },
-    {
-      "catalog_model_id": "mistral-nemo",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "edenai",
-        "source_id": "mistral-nemo",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "mistral-nemo",
-        "name": "Mistral Nemo",
-        "description": "Efficient Mistral-NVIDIA open model for multilingual chat and local deployment",
-        "family": "mistral-nemo",
-        "attachment": false,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "knowledge": "2024-07",
-        "release_date": "2024-07-18",
-        "last_updated": "2024-07-18",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 131072,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.3,
-          "output": 0.3
-        },
-        "canonical_model_id": "mistral/mistral-nemo"
       }
     },
     {
@@ -32741,7 +32068,7 @@
         },
         "cost": {
           "input": 0.061,
-          "output": 0.245,
+          "output": 0.246,
           "cache_read": 0.031
         },
         "canonical_model_id": "nvidia/nemotron-3.5-lightning"
@@ -41574,8 +40901,8 @@
       },
       "raw": {
         "id": "qwen3.6-35b",
-        "name": "Qwen3.6 35B",
-        "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
+        "name": "Qwen3.6 35B (Qwen4 35B alias)",
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
         "family": "qwen",
         "attachment": true,
         "reasoning": true,
@@ -41584,7 +40911,9 @@
             "type": "effort",
             "values": [
               "none",
-              "high"
+              "low",
+              "high",
+              "xhigh"
             ]
           },
           {
@@ -41595,8 +40924,8 @@
         "interleaved": true,
         "structured_output": true,
         "temperature": true,
-        "release_date": "2026-04-17",
-        "last_updated": "2026-04-17",
+        "release_date": "2026-12-04",
+        "last_updated": "2026-12-04",
         "modalities": {
           "input": [
             "text",
@@ -41608,15 +40937,16 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 262128,
-          "output": 131056
+          "context": 1048560,
+          "output": 262144
         },
+        "status": "deprecated",
         "cost": {
-          "input": 0.29,
-          "output": 1.15,
-          "cache_read": 0.029
+          "input": 0.06,
+          "output": 0.36,
+          "cache_read": 0.003
         },
-        "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
+        "canonical_model_id": "alibaba/qwen4-35b-a3b"
       }
     },
     {
@@ -41641,16 +40971,31 @@
       },
       "raw": {
         "id": "qwen3.6-35b-fast",
-        "name": "Qwen3.6 35B Fast",
-        "description": "Efficient model for low-latency assistance, extraction, and routine automation",
+        "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
         "family": "qwen",
         "attachment": true,
-        "reasoning": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "xhigh"
+            ]
+          },
+          {
+            "type": "budget_tokens"
+          }
+        ],
         "tool_call": true,
+        "interleaved": true,
         "structured_output": true,
         "temperature": true,
-        "release_date": "2026-04-17",
-        "last_updated": "2026-04-17",
+        "release_date": "2026-12-04",
+        "last_updated": "2026-12-04",
         "modalities": {
           "input": [
             "text",
@@ -41662,15 +41007,16 @@
         },
         "open_weights": true,
         "limit": {
-          "context": 262128,
-          "output": 131056
+          "context": 1048560,
+          "output": 262144
         },
+        "status": "deprecated",
         "cost": {
-          "input": 0.29,
-          "output": 1.15,
-          "cache_read": 0.029
+          "input": 0.06,
+          "output": 0.36,
+          "cache_read": 0.003
         },
-        "canonical_model_id": "alibaba/qwen3.6-35b-a3b"
+        "canonical_model_id": "alibaba/qwen4-35b-a3b"
       }
     },
     {

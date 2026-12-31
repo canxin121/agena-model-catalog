@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "d5507fe09474e37afeaf671e1099c9f0a1aea81a38faed60bc2ce8a9a2c574e6",
+    "sha256": "b2b5b7fa5843872ded5ed2efceb610515ec39e3fe00f125f6fee8b135f592799",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -6319,60 +6319,6 @@
       }
     },
     {
-      "catalog_model_id": "codestral",
-      "scope": "legacy_exact_id_fallback_candidate",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "concentrate",
-        "source_id": "codestral",
-        "priority": 20,
-        "policy_rank": 0
-      },
-      "field_priorities": {
-        "identity": 20,
-        "descriptive": 20,
-        "limits": 0,
-        "capabilities": 0,
-        "semantics": 0,
-        "pricing": 0,
-        "modes": 0,
-        "artifact": 0
-      },
-      "raw": {
-        "id": "codestral",
-        "name": "Codestral 25.08",
-        "description": "Mistral code model for low-latency completion, fill-in-the-middle, and code generation",
-        "family": "codestral",
-        "attachment": true,
-        "reasoning": false,
-        "tool_call": true,
-        "structured_output": true,
-        "temperature": true,
-        "release_date": "2025-07-30",
-        "last_updated": "2025-07-30",
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "limit": {
-          "context": 128000,
-          "output": 8192
-        },
-        "cost": {
-          "input": 0.3,
-          "output": 0.9,
-          "cache_read": 0.03
-        },
-        "canonical_model_id": "mistral/codestral-2508"
-      }
-    },
-    {
       "catalog_model_id": "codestral-2501",
       "scope": "legacy_exact_id_fallback_candidate",
       "source": {
@@ -12488,7 +12434,8 @@
             "image"
           ],
           "output": [
-            "text"
+            "text",
+            "image"
           ]
         },
         "open_weights": false,

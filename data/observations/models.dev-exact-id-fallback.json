@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "b2b5b7fa5843872ded5ed2efceb610515ec39e3fe00f125f6fee8b135f592799",
+    "sha256": "a802d8f6ad08d8a6ca6554ec7c1d61cff0f73ecf3acd2a151f9cca1aec8485e2",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -24823,6 +24823,7 @@
           "input": 192000,
           "output": 128000
         },
+        "status": "deprecated",
         "canonical_model_id": "tencent/hy3"
       }
     },
@@ -24885,6 +24886,7 @@
           "input": 192000,
           "output": 128000
         },
+        "status": "deprecated",
         "cost": {
           "input": 0.132,
           "output": 0.528,
@@ -28210,7 +28212,7 @@
         "cost": {
           "input": 0.4,
           "output": 2,
-          "cache_read": 0.2
+          "cache_read": 0.04
         }
       }
     },
@@ -32014,8 +32016,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.061,
-          "output": 0.246,
+          "input": 0.062,
+          "output": 0.247,
           "cache_read": 0.031
         },
         "canonical_model_id": "nvidia/nemotron-3.5-lightning"

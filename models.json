@@ -16000,9 +16000,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.028",
-        "output_usd_per_million_tokens": "0.15",
-        "cache_read_usd_per_million_tokens": "0.018"
+        "input_usd_per_million_tokens": "0.03",
+        "output_usd_per_million_tokens": "0.1",
+        "cache_read_usd_per_million_tokens": "0.0036"
       },
       "provider_sources": [
         "huggingface"
@@ -42289,7 +42289,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "0.3",
         "output_usd_per_million_tokens": "1",
-        "cache_read_usd_per_million_tokens": "0.03"
+        "cache_read_usd_per_million_tokens": "0.029"
       },
       "provider_sources": [
         "huggingface"
@@ -44037,9 +44037,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.95",
-        "output_usd_per_million_tokens": "4",
-        "cache_read_usd_per_million_tokens": "0.16",
+        "input_usd_per_million_tokens": "0.9711",
+        "output_usd_per_million_tokens": "4.0337",
+        "cache_read_usd_per_million_tokens": "0.1643",
         "cache_write_usd_per_million_tokens": "0"
       },
       "display_name": "Kimi K2.6",
@@ -44080,7 +44080,6 @@
       },
       "provider_sources": [
         "huggingface",
-        "moonshotai",
         "moonshotai-cn"
       ]
     },
@@ -44266,9 +44265,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.95",
-        "output_usd_per_million_tokens": "4",
-        "cache_read_usd_per_million_tokens": "0.19",
+        "input_usd_per_million_tokens": "0.9711",
+        "output_usd_per_million_tokens": "4.0337",
+        "cache_read_usd_per_million_tokens": "0.1942",
         "cache_write_usd_per_million_tokens": "0"
       },
       "display_name": "Kimi K2.7 Code",
@@ -44306,7 +44305,6 @@
       },
       "provider_sources": [
         "huggingface",
-        "moonshotai",
         "moonshotai-cn"
       ]
     },
@@ -44411,9 +44409,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "1.9",
-        "output_usd_per_million_tokens": "8",
-        "cache_read_usd_per_million_tokens": "0.38"
+        "input_usd_per_million_tokens": "1.9421",
+        "output_usd_per_million_tokens": "8.0673",
+        "cache_read_usd_per_million_tokens": "0.3884"
       },
       "display_name": "Kimi K2.7 Code HighSpeed",
       "origin": "Moonshot AI",
@@ -44449,7 +44447,6 @@
         ]
       },
       "provider_sources": [
-        "moonshotai",
         "moonshotai-cn"
       ],
       "lifecycle": "deprecated"
@@ -69701,9 +69698,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.2",
+        "input_usd_per_million_tokens": "0.1",
         "output_usd_per_million_tokens": "1.1",
-        "cache_read_usd_per_million_tokens": "0.15"
+        "cache_read_usd_per_million_tokens": "0.02"
       },
       "input": {
         "supported": [

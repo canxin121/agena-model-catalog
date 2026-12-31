@@ -2963,9 +2963,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.033",
-            "output_usd_per_million_tokens": "0.117",
-            "cache_read_usd_per_million_tokens": "0.016"
+            "input_usd_per_million_tokens": "0.0455",
+            "output_usd_per_million_tokens": "0.221",
+            "cache_read_usd_per_million_tokens": "0.02275"
           },
           "source": {
             "upstream": "models.dev",
@@ -3010,9 +3010,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.076",
-            "output_usd_per_million_tokens": "0.127",
-            "cache_read_usd_per_million_tokens": "0.038"
+            "input_usd_per_million_tokens": "0.059",
+            "output_usd_per_million_tokens": "0.098",
+            "cache_read_usd_per_million_tokens": "0.029"
           },
           "source": {
             "upstream": "models.dev",
@@ -10613,23 +10613,13 @@
         "value": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
         "source": {
           "upstream": "models.dev",
-          "provider": "moonshotai",
+          "provider": "moonshotai-cn",
           "source_id": "kimi-k2.6",
           "priority": 70,
-          "policy_rank": 8
+          "policy_rank": 23
         }
       },
       "candidates": [
-        {
-          "value": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai",
-            "source_id": "kimi-k2.6",
-            "priority": 70,
-            "policy_rank": 8
-          }
-        },
         {
           "value": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
           "source": {
@@ -10660,23 +10650,13 @@
         "value": "Kimi K2.6",
         "source": {
           "upstream": "models.dev",
-          "provider": "moonshotai",
+          "provider": "moonshotai-cn",
           "source_id": "kimi-k2.6",
           "priority": 70,
-          "policy_rank": 8
+          "policy_rank": 23
         }
       },
       "candidates": [
-        {
-          "value": "Kimi K2.6",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai",
-            "source_id": "kimi-k2.6",
-            "priority": 70,
-            "policy_rank": 8
-          }
-        },
         {
           "value": "Kimi K2.6",
           "source": {
@@ -10707,23 +10687,13 @@
         "value": "unsupported",
         "source": {
           "upstream": "models.dev",
-          "provider": "moonshotai",
+          "provider": "moonshotai-cn",
           "source_id": "kimi-k2.6",
           "priority": 70,
-          "policy_rank": 8
+          "policy_rank": 23
         }
       },
       "candidates": [
-        {
-          "value": "unsupported",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai",
-            "source_id": "kimi-k2.6",
-            "priority": 70,
-            "policy_rank": 8
-          }
-        },
         {
           "value": "unsupported",
           "source": {
@@ -10752,33 +10722,19 @@
       "field": "pricing",
       "winner": {
         "value": {
-          "input_usd_per_million_tokens": "0.95",
-          "output_usd_per_million_tokens": "4",
-          "cache_read_usd_per_million_tokens": "0.16"
+          "input_usd_per_million_tokens": "0.9711",
+          "output_usd_per_million_tokens": "4.0337",
+          "cache_read_usd_per_million_tokens": "0.1643"
         },
         "source": {
           "upstream": "models.dev",
-          "provider": "moonshotai",
+          "provider": "moonshotai-cn",
           "source_id": "kimi-k2.6",
           "priority": 70,
-          "policy_rank": 8
+          "policy_rank": 23
         }
       },
       "candidates": [
-        {
-          "value": {
-            "input_usd_per_million_tokens": "0.95",
-            "output_usd_per_million_tokens": "4",
-            "cache_read_usd_per_million_tokens": "0.16"
-          },
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai",
-            "source_id": "kimi-k2.6",
-            "priority": 70,
-            "policy_rank": 8
-          }
-        },
         {
           "value": {
             "input_usd_per_million_tokens": "0.9711",
@@ -10815,33 +10771,19 @@
       "field": "pricing",
       "winner": {
         "value": {
-          "input_usd_per_million_tokens": "0.95",
-          "output_usd_per_million_tokens": "4",
-          "cache_read_usd_per_million_tokens": "0.19"
+          "input_usd_per_million_tokens": "0.9711",
+          "output_usd_per_million_tokens": "4.0337",
+          "cache_read_usd_per_million_tokens": "0.1942"
         },
         "source": {
           "upstream": "models.dev",
-          "provider": "moonshotai",
+          "provider": "moonshotai-cn",
           "source_id": "kimi-k2.7-code",
           "priority": 70,
-          "policy_rank": 8
+          "policy_rank": 23
         }
       },
       "candidates": [
-        {
-          "value": {
-            "input_usd_per_million_tokens": "0.95",
-            "output_usd_per_million_tokens": "4",
-            "cache_read_usd_per_million_tokens": "0.19"
-          },
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai",
-            "source_id": "kimi-k2.7-code",
-            "priority": 70,
-            "policy_rank": 8
-          }
-        },
         {
           "value": {
             "input_usd_per_million_tokens": "0.9711",
@@ -10868,55 +10810,6 @@
             "source_id": "moonshotai/Kimi-K2.7-Code",
             "priority": 70,
             "policy_rank": 30
-          }
-        }
-      ],
-      "resolution": "highest field priority, then source policy order"
-    },
-    {
-      "model_id": "kimi-k2.7-code-highspeed",
-      "field": "pricing",
-      "winner": {
-        "value": {
-          "input_usd_per_million_tokens": "1.9",
-          "output_usd_per_million_tokens": "8",
-          "cache_read_usd_per_million_tokens": "0.38"
-        },
-        "source": {
-          "upstream": "models.dev",
-          "provider": "moonshotai",
-          "source_id": "kimi-k2.7-code-highspeed",
-          "priority": 70,
-          "policy_rank": 8
-        }
-      },
-      "candidates": [
-        {
-          "value": {
-            "input_usd_per_million_tokens": "1.9",
-            "output_usd_per_million_tokens": "8",
-            "cache_read_usd_per_million_tokens": "0.38"
-          },
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai",
-            "source_id": "kimi-k2.7-code-highspeed",
-            "priority": 70,
-            "policy_rank": 8
-          }
-        },
-        {
-          "value": {
-            "input_usd_per_million_tokens": "1.9421",
-            "output_usd_per_million_tokens": "8.0673",
-            "cache_read_usd_per_million_tokens": "0.3884"
-          },
-          "source": {
-            "upstream": "models.dev",
-            "provider": "moonshotai-cn",
-            "source_id": "kimi-k2.7-code-highspeed",
-            "priority": 70,
-            "policy_rank": 23
           }
         }
       ],
@@ -11020,9 +10913,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.517",
-            "output_usd_per_million_tokens": "10.656",
-            "cache_read_usd_per_million_tokens": "0.243"
+            "input_usd_per_million_tokens": "1.5",
+            "output_usd_per_million_tokens": "7.5",
+            "cache_read_usd_per_million_tokens": "0.15"
           },
           "source": {
             "upstream": "models.dev",

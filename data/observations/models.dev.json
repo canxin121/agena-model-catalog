@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "b2b5b7fa5843872ded5ed2efceb610515ec39e3fe00f125f6fee8b135f592799",
+    "sha256": "a802d8f6ad08d8a6ca6554ec7c1d61cff0f73ecf3acd2a151f9cca1aec8485e2",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2975,9 +2975,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.028,
-          "output": 0.15,
-          "cache_read": 0.018
+          "input": 0.03,
+          "output": 0.1,
+          "cache_read": 0.0036
         },
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
       }
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.033,
-          "output": 0.117,
-          "cache_read": 0.016
+          "input": 0.0455,
+          "output": 0.221,
+          "cache_read": 0.02275
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6362,9 +6362,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.076,
-          "output": 0.127,
-          "cache_read": 0.038
+          "input": 0.059,
+          "output": 0.098,
+          "cache_read": 0.029
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -14488,7 +14488,7 @@
         "cost": {
           "input": 0.3,
           "output": 1,
-          "cache_read": 0.03
+          "cache_read": 0.029
         },
         "canonical_model_id": "thinkingmachines/inkling-2-small"
       }
@@ -14549,70 +14549,6 @@
           "cache_read": 0.1
         },
         "canonical_model_id": "moonshotai/kimi-k2.5"
-      }
-    },
-    {
-      "canonical_model_id": "kimi-k2.6",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "moonshotai",
-        "source_id": "kimi-k2.6",
-        "priority": 70,
-        "policy_rank": 8
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "kimi-k2.6",
-        "name": "Kimi K2.6",
-        "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
-        "family": "kimi",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2025-01",
-        "release_date": "2026-04-20",
-        "last_updated": "2026-04-20",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.95,
-          "output": 4,
-          "cache_read": 0.16
-        },
-        "canonical_model_id": "moonshotai/kimi-k2.6"
       }
     },
     {
@@ -14742,66 +14678,6 @@
       "scope": "publisher_api_model",
       "source": {
         "upstream": "models.dev",
-        "provider": "moonshotai",
-        "source_id": "kimi-k2.7-code",
-        "priority": 70,
-        "policy_rank": 8
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "kimi-k2.7-code",
-        "name": "Kimi K2.7 Code",
-        "description": "Coding-focused Kimi model, stronger on long-horizon repo work with less overthinking",
-        "family": "kimi-code",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2025-01",
-        "release_date": "2026-06-12",
-        "last_updated": "2026-06-12",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 0.95,
-          "output": 4,
-          "cache_read": 0.19
-        },
-        "canonical_model_id": "moonshotai/kimi-k2.7-code"
-      }
-    },
-    {
-      "canonical_model_id": "kimi-k2.7-code",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
         "provider": "moonshotai-cn",
         "source_id": "kimi-k2.7-code",
         "priority": 70,
@@ -14910,66 +14786,6 @@
           "cache_read": 0.12
         },
         "canonical_model_id": "moonshotai/kimi-k2.7-code"
-      }
-    },
-    {
-      "canonical_model_id": "kimi-k2.7-code-highspeed",
-      "scope": "publisher_api_model",
-      "source": {
-        "upstream": "models.dev",
-        "provider": "moonshotai",
-        "source_id": "kimi-k2.7-code-highspeed",
-        "priority": 70,
-        "policy_rank": 8
-      },
-      "field_priorities": {
-        "identity": 70,
-        "descriptive": 70,
-        "limits": 70,
-        "capabilities": 70,
-        "semantics": 70,
-        "pricing": 70,
-        "modes": 70
-      },
-      "raw": {
-        "id": "kimi-k2.7-code-highspeed",
-        "name": "Kimi K2.7 Code HighSpeed",
-        "description": "Lower-latency Kimi Code variant for interactive edits and coding-agent loops",
-        "family": "kimi-code",
-        "attachment": true,
-        "reasoning": true,
-        "reasoning_options": [],
-        "tool_call": true,
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "structured_output": true,
-        "temperature": false,
-        "knowledge": "2025-01",
-        "release_date": "2026-06-12",
-        "last_updated": "2026-06-12",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "limit": {
-          "context": 262144,
-          "output": 262144
-        },
-        "status": "deprecated",
-        "cost": {
-          "input": 1.9,
-          "output": 8,
-          "cache_read": 0.38
-        },
-        "canonical_model_id": "moonshotai/kimi-k2.7-code-highspeed"
       }
     },
     {
@@ -15224,9 +15040,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.517,
-          "output": 10.656,
-          "cache_read": 0.243
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "canonical_model_id": "moonshotai/kimi-k3"
       }
@@ -24769,9 +24585,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.2,
+          "input": 0.1,
           "output": 1.1,
-          "cache_read": 0.15
+          "cache_read": 0.02
         },
         "canonical_model_id": "alibaba/qwen3.8-27b"
       }

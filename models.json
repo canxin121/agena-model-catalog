@@ -42289,7 +42289,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "0.3",
         "output_usd_per_million_tokens": "1",
-        "cache_read_usd_per_million_tokens": "0.029"
+        "cache_read_usd_per_million_tokens": "0.03"
       },
       "provider_sources": [
         "huggingface"
@@ -69698,9 +69698,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.118",
-        "output_usd_per_million_tokens": "1.078",
-        "cache_read_usd_per_million_tokens": "0.025"
+        "input_usd_per_million_tokens": "0.11",
+        "output_usd_per_million_tokens": "1.24",
+        "cache_read_usd_per_million_tokens": "0.033"
       },
       "input": {
         "supported": [

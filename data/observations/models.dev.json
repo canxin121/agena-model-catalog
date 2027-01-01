@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "99a19651e94e3a00e6f86a78fb6b1abf5639cd1f853254b67cd5a7865e40d1d6",
+    "sha256": "43b09a1403d7af1b11db2f4c598eaeffcf0de07cc8c3339459d29ec1a39f7dfd",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.049,
-          "output": 0.177,
-          "cache_read": 0.025
+          "input": 0.035,
+          "output": 0.125,
+          "cache_read": 0.017
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6362,9 +6362,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.079,
-          "output": 0.132,
-          "cache_read": 0.039
+          "input": 0.059,
+          "output": 0.098,
+          "cache_read": 0.029
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -14488,7 +14488,7 @@
         "cost": {
           "input": 0.3,
           "output": 1,
-          "cache_read": 0.029
+          "cache_read": 0.03
         },
         "canonical_model_id": "thinkingmachines/inkling-2-small"
       }
@@ -24585,9 +24585,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.118,
-          "output": 1.078,
-          "cache_read": 0.025
+          "input": 0.11,
+          "output": 1.24,
+          "cache_read": 0.033
         },
         "canonical_model_id": "alibaba/qwen3.8-27b"
       }

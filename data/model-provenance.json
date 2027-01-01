@@ -27521,7 +27521,7 @@
       "max_output_tokens": {
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
-        "value": 32768,
+        "value": 64000,
         "source": {
           "upstream": "models.dev",
           "provider": "huggingface",
@@ -104674,9 +104674,9 @@
         "kind": "upstream_field_observation",
         "scope": "publisher_api_model",
         "value": {
-          "input_usd_per_million_tokens": "0.07",
-          "output_usd_per_million_tokens": "0.14",
-          "cache_read_usd_per_million_tokens": "0.0014"
+          "input_usd_per_million_tokens": "0.25",
+          "output_usd_per_million_tokens": "0.8",
+          "cache_read_usd_per_million_tokens": "0.05"
         },
         "source": {
           "upstream": "models.dev",

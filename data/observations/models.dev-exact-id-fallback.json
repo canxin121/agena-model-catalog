@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "43b09a1403d7af1b11db2f4c598eaeffcf0de07cc8c3339459d29ec1a39f7dfd",
+    "sha256": "06e60e44432fde1d9494a0b56acbb030751fb96da6690213b662eff88bcd100e",
     "record_count": 330
   },
   "scope": "exact_id_low_priority_descriptive_fallback_candidates",
@@ -14019,7 +14019,7 @@
         "open_weights": true,
         "limit": {
           "context": 202745,
-          "output": 128000
+          "output": 131072
         },
         "cost": {
           "input": 0.99,
@@ -16810,7 +16810,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -17861,7 +17862,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -18581,7 +18583,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -19175,7 +19178,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 272000
         },
         "cost": {
@@ -19795,7 +19799,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -20265,7 +20270,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -20600,7 +20606,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -21198,7 +21205,8 @@
         },
         "open_weights": false,
         "limit": {
-          "context": 272000,
+          "context": 400000,
+          "input": 272000,
           "output": 128000
         },
         "cost": {
@@ -41561,7 +41569,7 @@
         "open_weights": false,
         "limit": {
           "context": 229096,
-          "output": 128000
+          "output": 131072
         },
         "cost": {
           "input": 0.55,
@@ -41641,7 +41649,7 @@
         "open_weights": false,
         "limit": {
           "context": 229093,
-          "output": 65536
+          "output": 229093
         },
         "cost": {
           "input": 0.55,

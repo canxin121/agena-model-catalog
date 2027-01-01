@@ -14706,7 +14706,7 @@
       "lifecycle": "deprecated",
       "context_window_tokens": 163840,
       "max_input_tokens": 163840,
-      "max_output_tokens": 32768,
+      "max_output_tokens": 64000,
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "knowledge_cutoff": "2024-07",
       "release_date": "2025-12-01",
@@ -49511,9 +49511,9 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.07",
-        "output_usd_per_million_tokens": "0.14",
-        "cache_read_usd_per_million_tokens": "0.0014"
+        "input_usd_per_million_tokens": "0.25",
+        "output_usd_per_million_tokens": "0.8",
+        "cache_read_usd_per_million_tokens": "0.05"
       },
       "provider_sources": [
         "huggingface"

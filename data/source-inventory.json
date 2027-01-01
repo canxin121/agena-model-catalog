@@ -19,7 +19,7 @@
       },
       "selection": "curation/sources.json first-party provider policy",
       "snapshot_status": "current",
-      "snapshot_sha256": "43b09a1403d7af1b11db2f4c598eaeffcf0de07cc8c3339459d29ec1a39f7dfd",
+      "snapshot_sha256": "06e60e44432fde1d9494a0b56acbb030751fb96da6690213b662eff88bcd100e",
       "snapshot_record_count": 330
     },
     {
@@ -52,9 +52,9 @@
       "refresh_interval_seconds": 86400,
       "published_snapshot": "data/observations/huggingface.json",
       "snapshot_status": "current",
-      "snapshot_sha256": "d9b113a0cb52a60f86ce8895e247e69f4f2f66efa42cf5a6381d753bb658bf84",
+      "snapshot_sha256": "83bb494c0e4c1046b88b85851a8ae13c0a38d91b9a363a3bfaf98e4cad78d0ff",
       "snapshot_record_count": 2410,
-      "last_successful_retrieval": "2026-12-31T17:58:18+00:00"
+      "last_successful_retrieval": "2027-01-01T23:52:56+00:00"
     },
     {
       "id": "openrouter",
@@ -74,9 +74,9 @@
       "published_snapshot": "data/routes/openrouter.json",
       "selection": "exact OpenRouter route only; never merged into provider-global model fields",
       "snapshot_status": "current",
-      "snapshot_sha256": "429c13cbbd754bf54436272470766ebdcc7d430a03850a6775e022f14586bb1f",
+      "snapshot_sha256": "d689848a7c339dd799adaf92d322bdc8433df8d117027045ff611fbed9556176",
       "snapshot_record_count": 490,
-      "last_successful_retrieval": "2027-01-01T16:49:41+00:00"
+      "last_successful_retrieval": "2027-01-01T23:52:56+00:00"
     },
     {
       "id": "litellm",
@@ -94,9 +94,9 @@
       "published_snapshot": "data/routes/litellm.json",
       "selection": "route-level price and limit cross-check; no global fallback without explicit route mapping",
       "snapshot_status": "current",
-      "snapshot_sha256": "6f99520376c828784901b5f54678c9f83b49d70ab1c3ec3b96d5dbc65c057b03",
-      "snapshot_record_count": 7959,
-      "last_successful_retrieval": "2026-12-31T17:58:18+00:00"
+      "snapshot_sha256": "e18eaae05a8ccf5fb8a4475b21d97c9e7f88354e5c225f06e0001fd3ed8d9bfb",
+      "snapshot_record_count": 8027,
+      "last_successful_retrieval": "2027-01-01T23:52:56+00:00"
     },
     {
       "id": "codex-client",
@@ -136,7 +136,7 @@
     "models.dev_exact_id_fallback_candidates": 712,
     "models.dev_route_limit_caps": 19,
     "openrouter": 490,
-    "litellm": 7959
+    "litellm": 8027
   },
   "artifact_record_counts": {
     "huggingface": 1030

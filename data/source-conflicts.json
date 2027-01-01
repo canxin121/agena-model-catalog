@@ -1020,154 +1020,6 @@
       "resolution": "highest field priority, then source policy order"
     },
     {
-      "model_id": "deep-research-max-preview-04-2026",
-      "field": "display_name",
-      "winner": {
-        "value": "Deep Research Max Preview",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "deep-research-max-preview-04-2026",
-          "priority": 20,
-          "policy_rank": 0
-        }
-      },
-      "candidates": [
-        {
-          "value": "Deep Research Max Preview",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "edenai",
-            "source_id": "deep-research-max-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Deep Research Max Preview (Apr-21-2026)",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "google",
-            "source_id": "deep-research-max-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        }
-      ],
-      "resolution": "highest field priority, then source policy order"
-    },
-    {
-      "model_id": "deep-research-max-preview-04-2026",
-      "field": "origin",
-      "winner": {
-        "value": "Eden AI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "deep-research-max-preview-04-2026",
-          "priority": 20,
-          "policy_rank": 0
-        }
-      },
-      "candidates": [
-        {
-          "value": "Eden AI",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "edenai",
-            "source_id": "deep-research-max-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Google",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "google",
-            "source_id": "deep-research-max-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        }
-      ],
-      "resolution": "highest field priority, then source policy order"
-    },
-    {
-      "model_id": "deep-research-preview-04-2026",
-      "field": "display_name",
-      "winner": {
-        "value": "Gemini Deep Research Preview",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "deep-research-preview-04-2026",
-          "priority": 20,
-          "policy_rank": 0
-        }
-      },
-      "candidates": [
-        {
-          "value": "Gemini Deep Research Preview",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "edenai",
-            "source_id": "deep-research-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Deep Research Preview (Apr-21-2026)",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "google",
-            "source_id": "deep-research-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        }
-      ],
-      "resolution": "highest field priority, then source policy order"
-    },
-    {
-      "model_id": "deep-research-preview-04-2026",
-      "field": "origin",
-      "winner": {
-        "value": "Eden AI",
-        "source": {
-          "upstream": "models.dev",
-          "provider": "edenai",
-          "source_id": "deep-research-preview-04-2026",
-          "priority": 20,
-          "policy_rank": 0
-        }
-      },
-      "candidates": [
-        {
-          "value": "Eden AI",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "edenai",
-            "source_id": "deep-research-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Google",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "google",
-            "source_id": "deep-research-preview-04-2026",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        }
-      ],
-      "resolution": "highest field priority, then source policy order"
-    },
-    {
       "model_id": "deepseek-chat",
       "field": "display_name",
       "winner": {
@@ -2963,9 +2815,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.043",
-            "output_usd_per_million_tokens": "0.156",
-            "cache_read_usd_per_million_tokens": "0.022"
+            "input_usd_per_million_tokens": "0.049",
+            "output_usd_per_million_tokens": "0.177",
+            "cache_read_usd_per_million_tokens": "0.025"
           },
           "source": {
             "upstream": "models.dev",
@@ -3010,9 +2862,9 @@
         },
         {
           "value": {
-            "input_usd_per_million_tokens": "0.059",
-            "output_usd_per_million_tokens": "0.098",
-            "cache_read_usd_per_million_tokens": "0.029"
+            "input_usd_per_million_tokens": "0.079",
+            "output_usd_per_million_tokens": "0.132",
+            "cache_read_usd_per_million_tokens": "0.039"
           },
           "source": {
             "upstream": "models.dev",
@@ -16211,16 +16063,6 @@
           "source": {
             "upstream": "models.dev",
             "provider": "azure-cognitive-services",
-            "source_id": "phi-4",
-            "priority": 20,
-            "policy_rank": 0
-          }
-        },
-        {
-          "value": "Eden AI",
-          "source": {
-            "upstream": "models.dev",
-            "provider": "edenai",
             "source_id": "phi-4",
             "priority": 20,
             "policy_rank": 0

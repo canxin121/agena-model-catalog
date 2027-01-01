@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "9a191a9f9840f2aa61932671cb95bba2fd25b69f4e7b83a01cc12acc077f8106",
+    "sha256": "99a19651e94e3a00e6f86a78fb6b1abf5639cd1f853254b67cd5a7865e40d1d6",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.043,
-          "output": 0.156,
-          "cache_read": 0.022
+          "input": 0.049,
+          "output": 0.177,
+          "cache_read": 0.025
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6362,9 +6362,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.059,
-          "output": 0.098,
-          "cache_read": 0.029
+          "input": 0.079,
+          "output": 0.132,
+          "cache_read": 0.039
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -24585,9 +24585,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.09,
-          "output": 1.15,
-          "cache_read": 0.027
+          "input": 0.118,
+          "output": 1.078,
+          "cache_read": 0.025
         },
         "canonical_model_id": "alibaba/qwen3.8-27b"
       }

@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "06e60e44432fde1d9494a0b56acbb030751fb96da6690213b662eff88bcd100e",
+    "sha256": "f93e487e5a16ce55178251dd174c4a389d2f0fcaa973e29a69507318c1823cf2",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0455,
-          "output": 0.221,
-          "cache_read": 0.02275
+          "input": 0.049,
+          "output": 0.175,
+          "cache_read": 0.024
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -8834,7 +8834,7 @@
         },
         "cost": {
           "input": 0.05,
-          "output": 0.1,
+          "output": 0.12,
           "cache_read": 0.03
         },
         "canonical_model_id": "zhipuai/glm-5.3-flash"
@@ -15240,9 +15240,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1,
-          "output": 5,
-          "cache_read": 0.1
+          "input": 1.2,
+          "output": 4.5,
+          "cache_read": 0.15
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -16476,9 +16476,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
-          "output": 0.8,
-          "cache_read": 0.05
+          "input": 0.07,
+          "output": 0.14,
+          "cache_read": 0.0014
         },
         "canonical_model_id": "xiaomi/mimo-v2.6-flash"
       }

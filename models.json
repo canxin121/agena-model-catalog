@@ -15589,8 +15589,8 @@
       ],
       "pricing": {
         "input_usd_per_million_tokens": "0.9",
-        "output_usd_per_million_tokens": "2.6",
-        "cache_read_usd_per_million_tokens": "0.0873"
+        "output_usd_per_million_tokens": "2.08",
+        "cache_read_usd_per_million_tokens": "0.1135"
       },
       "display_name": "DeepSeek V4 Pro 0813",
       "origin": "DeepSeek",
@@ -42289,7 +42289,7 @@
       "pricing": {
         "input_usd_per_million_tokens": "0.3",
         "output_usd_per_million_tokens": "1",
-        "cache_read_usd_per_million_tokens": "0.03"
+        "cache_read_usd_per_million_tokens": "0.029"
       },
       "provider_sources": [
         "huggingface"
@@ -46690,8 +46690,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_million_tokens": "0.1",
-        "output_usd_per_million_tokens": "0.32",
+        "input_usd_per_million_tokens": "0.22",
+        "output_usd_per_million_tokens": "0.5",
         "cache_read_usd_per_million_tokens": "0.11",
         "cache_write_usd_per_million_tokens": "0.299"
       },

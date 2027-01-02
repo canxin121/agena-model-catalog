@@ -3,7 +3,7 @@
   "source": {
     "id": "models.dev",
     "status": "current",
-    "sha256": "f93e487e5a16ce55178251dd174c4a389d2f0fcaa973e29a69507318c1823cf2",
+    "sha256": "f064f014f88378aa872b1d3adaabd4dd08f540ad84c422a7cc49ebca8b2a3718",
     "record_count": 330
   },
   "scope": "allowlisted_publisher_api_model_observation",
@@ -2781,8 +2781,8 @@
         },
         "cost": {
           "input": 0.9,
-          "output": 2.6,
-          "cache_read": 0.0873
+          "output": 2.08,
+          "cache_read": 0.1135
         },
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813"
       }
@@ -6250,9 +6250,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.049,
-          "output": 0.175,
-          "cache_read": 0.024
+          "input": 0.036,
+          "output": 0.129,
+          "cache_read": 0.018
         },
         "canonical_model_id": "google/gemma-4-26b-a4b-it"
       }
@@ -6362,9 +6362,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.059,
-          "output": 0.098,
-          "cache_read": 0.029
+          "input": 0.083,
+          "output": 0.14,
+          "cache_read": 0.042
         },
         "canonical_model_id": "google/gemma-4-31b-it"
       }
@@ -9310,9 +9310,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1.12,
-          "output": 0.9,
-          "cache_read": 0.18
+          "input": 0.7,
+          "output": 1.05,
+          "cache_read": 0.145
         },
         "canonical_model_id": "zhipuai/glm-5.4"
       }
@@ -14489,7 +14489,7 @@
         "cost": {
           "input": 0.3,
           "output": 1,
-          "cache_read": 0.03
+          "cache_read": 0.029
         },
         "canonical_model_id": "thinkingmachines/inkling-2-small"
       }
@@ -15240,9 +15240,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.2,
-          "output": 4.5,
-          "cache_read": 0.15
+          "input": 1,
+          "output": 5,
+          "cache_read": 0.1
         },
         "canonical_model_id": "moonshotai/kimi-k3.1-pro"
       }
@@ -15724,8 +15724,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.32
+          "input": 0.22,
+          "output": 0.5,
+          "cache_read": 0.11
         },
         "canonical_model_id": "meta/llama-3.3-70b-instruct"
       }
